@@ -98,6 +98,9 @@ All themes are licensed under Creative Commons Attribution Share-Alike 4.0
 
 ### Frequently Asked Questions
 
+#### Why does the loading spinner never disappear?
+Check whether the game's JavaScript and CSS requests return 404. Asset URLs are resolved from the installed plugin directory, so renaming that directory is supported. If requests still fail after updating the plugin and reloading, include the failing request URL when reporting the issue.
+
 #### How to get started?
 Just follow the short tutorial and the advice of the **Upgrade Advisor**.
 The Codex is also available to learn more about how the game works (**Settings** > **Codex**).
