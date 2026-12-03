@@ -56,17 +56,17 @@ Design your own platformer mini-levels and play games created by others to earn 
 The game can be played on any mobile device in landscape mode and on the desktop.
 It functions as a progressive web application, handling offline mode and file requests in a way that mimics truly native applications.
 
-### Optimized CPU usage
+### Optimized CPU Usage
 All game resource and queue changes, convoy updates and robot actions are computed on-demand with time-lapse procedures that are optimized for speed and memory usage.
 Database interactions are optimized with minimal and fast select queries and multi-insert and multi-update queries in order provide a seamless real-time experience for all players.
 Optional performance optimizations are available in the Game Mechanics.
 
-### Optimized bandwidt
+### Optimized Bandwidth
 Using progressive web apps, game assets are automatically stored in the browser **cache storage** via service workers.
 This results in 2ms fetch times and no requests made to your server, minimizing band width and drastically improving player experience.
 Image sprites are used to reduce the number of requests to your server further and all PNG files have been compressed with pngquant.
 
-### Game masters
+### Game Masters
 You can promote players to the rank of game master, allowing them to moderate platformer games, access the Admin Console and more.
 Game admins (WordPress site super-admins) cannot be demoted and implicitly have game master abilities.
 
