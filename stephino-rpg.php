@@ -5,8 +5,8 @@
  *
  * Plugin Name: WP RPG
  * Description: Host a stunning browser-based multiplayer RPG (Role-Playing Game) for the first time ever on WordPress
- * Author:      Mark Jivko
- * Author URI:  https://stephino.com
+ * Author:      BudComSol
+ * Author URI:  https://github.com/BudComSol
  * Version:     0.4.5
  * Text Domain: stephino-rpg
  * Domain Path: /languages
