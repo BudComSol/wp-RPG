@@ -149,7 +149,7 @@ The most requested feature gets implemented in the next release (usually).
 
 == Changelog ==
 
-= [0.4.1] 2021-07-05 =
+= [0.4.5] 2021-07-05 =
 * Enhancements
   * Desktop Client available for free on [Steam](https://store.steampowered.com/app/909060) and [GitHub](https://github.com/Stephino/RPG-Client-Desktop)
 * Bug fixes
