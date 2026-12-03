@@ -1,4 +1,4 @@
-=== Stephino RPG (Game) ===
+=== WP RPG (Game) ===
 Contributors: stephino
 Plugin link: https://stephino.com
 Donate link: https://gum.co/stephino-rpg
@@ -16,7 +16,7 @@ Host a stunning browser-based multiplayer RPG (Role-Playing Game) for the first 
 
 [youtube https://youtu.be/KABh8CwpSM4]
 
-Stephino RPG is a browser-based multi-player strategy role-playing game.
+WP RPG is a browser-based multi-player strategy role-playing game.
 
 The main goal is to expand your empire and complete research activities in order to uncover the history of your species.
 
@@ -56,7 +56,7 @@ System messages are translated just-in-time, meaning users can switch their lang
 Game language settings are separate from your WordPress language options.
 
 = WordPress Multi-site ready =
-You can enable Stephino RPG on your entire network and run different games on each sub-site, similar to the concept of "realms". 
+You can enable WP RPG on your entire network and run different games on each sub-site, similar to the concept of "realms".
 
 = Platformers =
 Design your own platformer mini-levels and play games created by others to earn gems!
@@ -107,16 +107,8 @@ All themes are licensed under Creative Commons Attribution Share-Alike 4.0
 
 == Installation ==
 
-1. Visit 'Plugins > Add New'
-2. Search for 'Stephino RPG'
-3. Install 'Stephino RPG' once it appears
-4. Activate 'Stephino RPG' from your Plugins page
-5. Go to 'after activation' below
-
-= Manually =
-
 1. Upload the `stephino-rpg` folder to the `/wp-content/plugins/` directory
-2. Activate the 'Stephino RPG' plugin through the 'Plugins' menu in WordPress
+2. Activate the 'WP RPG' plugin through the 'Plugins' menu in WordPress
 3. Go to 'after activation' below
 
 = After activation =
@@ -136,7 +128,7 @@ You can also click on the question mark (?) symbols to learn more.
 For more information and real-time support from other players, please head on to [Discord](https://discord.gg/32gFsSm).
 
 = How do I embed this? =
-You can use either the **[stephino-rpg]** shortcode or the **Stephino RPG** Gutenberg block anywhere you want.
+You can use either the **[stephino-rpg]** shortcode or the **WP RPG** Gutenberg block anywhere you want.
 Unauthenticated players will be greeted with a login page.
 
 = Where is the music? =
