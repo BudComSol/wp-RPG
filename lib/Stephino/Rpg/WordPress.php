@@ -76,7 +76,7 @@ class Stephino_Rpg_WordPress {
                         
                         // Prepare the PWA Manifest and shortcut icon
                         echo '<link rel="manifest" id="stephino_rpg_manifest" />';
-                        echo '<link rel="shortcut icon" type="image/png" href="' . esc_attr(Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_UI_IMG . '/icon.png') . '" />';
+                        echo '<link rel="icon" type="image/svg+xml" href="' . esc_attr(Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_UI_IMG . '/logo.svg') . '" />';
                     }, 1);
 
                     // Game Title
@@ -90,7 +90,7 @@ class Stephino_Rpg_WordPress {
                 case Stephino_Rpg::PLUGIN_SLUG . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_DASHBOARD:
                     // Metadata
                     add_action('admin_head', function() {
-                        echo '<link rel="shortcut icon" type="image/png" href="' . esc_attr(Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_UI_IMG . '/icon.png') . '" />';
+                        echo '<link rel="icon" type="image/svg+xml" href="' . esc_attr(Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_UI_IMG . '/logo.svg') . '" />';
                     });
                     break;
             }
@@ -235,7 +235,7 @@ class Stephino_Rpg_WordPress {
                 // Game
                 $wp_admin_bar->add_node(array(
                     'id'    => Stephino_Rpg::PLUGIN_SLUG,
-                    'title' => '<img class="ab-icon" style="margin-top: 2px;" src="' . Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_UI_IMG . '/icon.svg"/>' 
+                    'title' => '<img class="ab-icon" style="margin-top: 2px;" src="' . Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_UI_IMG . '/logo.svg"/>'
                         . esc_html__('Play', 'stephino-rpg') . ' <span>' . esc_html(Stephino_Rpg_Utils_Lingo::getGameName()) . '</span>',
                     'href'  => Stephino_Rpg_Utils_Media::getAdminUrl(!is_user_logged_in()),
                 ));

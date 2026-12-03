@@ -28,5 +28,5 @@
 <div class="framed p-3">
     <h4><?php echo esc_html__('Credits', 'stephino-rpg');?></h4>
     <?php echo $about[0];?>
-    <a rel="noreferrer" target="_blank" href="https://twitter.com/markjivko"><div data-effect="sign"></div></a>
+    <div data-effect="sign"></div>
 </div>
