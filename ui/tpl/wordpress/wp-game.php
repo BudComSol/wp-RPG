@@ -31,7 +31,7 @@
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="theme-color" content="#e0d3a5" />
-        <meta name="author" content="Mark Jivko" />
+        <meta name="author" content="BudComSol" />
         <meta name="copyright" content="(c) 2021, Stephino" />
         <meta name="generator" content="<?php echo Stephino_Rpg::PLUGIN_SLUG;?>" />
         <meta name="version" content="<?php echo Stephino_Rpg::PLUGIN_VERSION;?>" />
