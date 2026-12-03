@@ -36,7 +36,7 @@ if (!is_array($userRatings)) {
 <html <?php language_attributes(); ?>>
     <head>
         <?php wp_head(); ?>
-        <link rel="shortcut icon" type="image/png" href="<?php echo esc_attr(Stephino_Rpg_Utils_Media::getPluginsUrl() . '/ui/img/icon.png'); ?>" />
+        <link rel="icon" type="image/svg+xml" href="<?php echo esc_attr(Stephino_Rpg_Utils_Media::getPluginsUrl() . '/ui/img/logo.svg'); ?>" />
         <link rel="apple-touch-icon" href="<?php echo esc_attr(Stephino_Rpg_Utils_Themes::getActive()->getFileUrl(Stephino_Rpg_Theme::FOLDER_IMG_UI . '/192.png')); ?>">
         <!--[if lt IE 10]><meta http-equiv="refresh" content="0; url=<?php echo esc_attr(get_dashboard_url());?>"><![endif]-->
         <meta charset="utf-8" />

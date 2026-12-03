@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">WP RPG</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b3555"/>
+      <stop offset="1" stop-color="#101a2b"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#42d6c5"/>
+      <stop offset="1" stop-color="#2589b7"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="236" height="236" rx="56" fill="url(#background)"/>
+  <path d="M128 32 207 64v54c0 52-31 89-79 111-48-22-79-59-79-111V64z" fill="#e9b957"/>
+  <path d="m128 43 68 27v48c0 43-25 75-68 96-43-21-68-53-68-96V70z" fill="url(#shield)"/>
+  <path d="M77 174v-57h17V98h19v19h15V82h19v35h15V98h19v19h17v57z" fill="#f7f3e8"/>
+  <path d="M111 174v-36c0-10 8-18 17-18s17 8 17 18v36z" fill="#183450"/>
+  <path d="M128 132v42" fill="none" stroke="#e9b957" stroke-width="5"/>
+  <path d="M128 59v10m-5-5h10" stroke="#fff1bd" stroke-linecap="round" stroke-width="4"/>
+</svg>

@@ -148,9 +148,7 @@ JS;
                 // Offline resources
                 $urlRoot . '/ui/img/badge-error.gif',
                 $urlRoot . '/ui/img/badge-success.gif',
-                $urlRoot . '/ui/img/icon.png',
-                $urlRoot . '/ui/img/icon.svg',
-                $urlRoot . '/ui/img/signature.png',
+                $urlRoot . '/ui/img/logo.svg',
             );
             
             // Just-in-time PWA cache disabled
