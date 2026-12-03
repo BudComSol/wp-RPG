@@ -2,7 +2,7 @@
 
 <p align="center">
     <a href="https://www.youtube.com/watch?v=KABh8CwpSM4">
-        <img src="https://repository-images.githubusercontent.com/330349397/ae90842e-d5aa-4326-a23c-7ff7e7a835cb"/>
+        <img src="ui/img/readme-banner.png"/>
     </a>
 </p>
 
