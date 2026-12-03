@@ -19,7 +19,7 @@
     );
     
     blocks.registerBlockType('stephino-rpg/game', {
-        title: 'Stephino RPG',
+        title: 'WP RPG',
         category: 'embed',
         icon: svgIcon,
         edit: function() {
@@ -27,7 +27,7 @@
                 el(
                     'div', {className: 'components-placeholder'},
                     svgIcon,
-                    el('h2', {}, 'Stephino RPG'),
+                    el('h2', {}, 'WP RPG'),
                 )
             );
         },

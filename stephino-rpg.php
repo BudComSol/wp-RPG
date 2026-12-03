@@ -3,7 +3,7 @@
 /**
  * The first-ever Multi-Player Online Role-Playing Game for WordPress!
  *
- * Plugin Name: Stephino RPG
+ * Plugin Name: WP RPG
  * Description: Host a stunning browser-based multiplayer RPG (Role-Playing Game) for the first time ever on WordPress
  * Author:      Mark Jivko
  * Author URI:  https://stephino.com

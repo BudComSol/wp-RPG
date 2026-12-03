@@ -1,4 +1,4 @@
-# Strategy Role-Playing Game
+# WP RPG
 
 <p align="center">
     <a href="https://www.youtube.com/watch?v=KABh8CwpSM4">
@@ -10,7 +10,7 @@ Host a stunning browser-based multiplayer RPG (Role-Playing Game) for the first 
 
 ## Description
 
-RPG is a browser-based multi-player strategy role-playing game.
+WP RPG is a browser-based multi-player strategy role-playing game.
 
 The main goal is to expand your empire and complete research activities in order to uncover the history of your species.
 
@@ -107,5 +107,5 @@ The Codex is also available to learn more about how the game works (**Settings**
 You can also click on the question mark (?) symbols to learn more.
 
 #### How do I embed this?
-You can use either the **[rpg]** shortcode or the **Role-playing game** Gutenberg block anywhere you want.
+You can use either the **[stephino-rpg]** shortcode or the **WP RPG** Gutenberg block anywhere you want.
 Unauthenticated players will be greeted with a login page.

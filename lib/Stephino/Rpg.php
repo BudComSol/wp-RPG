@@ -16,7 +16,7 @@ class Stephino_Rpg {
     const PLUGIN_SLUG             = 'stephino-rpg';
     
     // Plugin name
-    const PLUGIN_NAME             = 'Stephino RPG';
+    const PLUGIN_NAME             = 'WP RPG';
     
     // Plugin variable name
     const PLUGIN_VARNAME          = 'stephino_rpg';
