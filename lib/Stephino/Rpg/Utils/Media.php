@@ -232,10 +232,15 @@ class Stephino_Rpg_Utils_Media {
     public static function getPluginsUrl($proVersion = false) {
         // Cache check
         if (null === self::$_cachePluginsUrl) {
-            self::$_cachePluginsUrl = plugins_url('', STEPHINO_RPG_ROOT) . '/' . Stephino_Rpg::PLUGIN_SLUG;
+            self::$_cachePluginsUrl = plugins_url('', STEPHINO_RPG_ROOT . '/stephino-rpg.php');
         }
         
-        return self::$_cachePluginsUrl . ($proVersion ? '-pro' : '');
+        return $proVersion
+            ? plugins_url('', (defined('STEPHINO_RPG_PRO_ROOT')
+                ? STEPHINO_RPG_PRO_ROOT
+                : dirname(STEPHINO_RPG_ROOT) . '/' . Stephino_Rpg::PLUGIN_SLUG . '-pro'
+            ) . '/stephino-rpg-pro.php')
+            : self::$_cachePluginsUrl;
     }
     
     /**
