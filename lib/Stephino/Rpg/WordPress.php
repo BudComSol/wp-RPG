@@ -171,7 +171,9 @@ class Stephino_Rpg_WordPress {
                 'read', // Subscriber
                 Stephino_Rpg::PLUGIN_SLUG, 
                 array(Stephino_Rpg_Renderer::class, Stephino_Rpg_Renderer::INTERFACE_HTML),
-                Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_UI_IMG . '/logo.svg'
+                'data:image/svg+xml;base64,' . base64_encode(
+                    file_get_contents(STEPHINO_RPG_ROOT . '/' . Stephino_Rpg::FOLDER_UI_IMG . '/admin-menu.svg')
+                )
             );
 
             // Play game
