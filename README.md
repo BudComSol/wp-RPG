@@ -52,7 +52,7 @@ You can enable RPG on your entire network and run different games on each sub-si
 ### Platformer
 Design your own platformer mini-levels and play games created by others to earn gems!
 
-### Progressive Web Applicatio
+### Progressive Web Application
 The game can be played on any mobile device in landscape mode and on the desktop.
 It functions as a progressive web application, handling offline mode and file requests in a way that mimics truly native applications.
 
