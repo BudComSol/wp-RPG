@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">WP RPG bird</title>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#f29a24"/>
+      <stop offset="0.52" stop-color="#8cae81"/>
+      <stop offset="1" stop-color="#10aeb2"/>
+    </linearGradient>
+    <linearGradient id="plume" x1="0" y1="1" x2="0.8" y2="0">
+      <stop offset="0" stop-color="#ed5421"/>
+      <stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+    <linearGradient id="feathers" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#77715d"/>
+      <stop offset="0.5" stop-color="#4c4a42"/>
+      <stop offset="1" stop-color="#252f31"/>
+    </linearGradient>
+    <linearGradient id="beak" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff5cf"/>
+      <stop offset="0.65" stop-color="#d8caa5"/>
+      <stop offset="1" stop-color="#a4977c"/>
+    </linearGradient>
+    <radialGradient id="iris">
+      <stop offset="0.35" stop-color="#092b22"/>
+      <stop offset="0.72" stop-color="#27c946"/>
+      <stop offset="1" stop-color="#087b37"/>
+    </radialGradient>
+    <pattern id="scales" width="12" height="11" patternUnits="userSpaceOnUse">
+      <path d="M6 0 11 3 10 8 6 11 1 8 0 3Z" fill="#625e50" stroke="#333a39" stroke-width="1"/>
+      <path d="m2 3 4-2 3 2" fill="none" stroke="#a49a77" stroke-opacity=".55" stroke-width="1"/>
+    </pattern>
+    <clipPath id="head">
+      <path d="M69 151c2-29 22-48 53-53 34-7 74 4 96 29 22 24 24 59 7 82-17 24-48 34-81 29-34-5-62-23-72-49-5-13-6-26-3-38Z"/>
+    </clipPath>
+    <clipPath id="round">
+      <circle cx="128" cy="128" r="118"/>
+    </clipPath>
+  </defs>
+  <circle cx="128" cy="128" r="118" fill="url(#backdrop)"/>
+  <g clip-path="url(#round)">
+  <g transform="translate(36 36) scale(.72)">
+  <path d="M82 141C56 124 39 105 40 77c18 3 37 15 52 33-5-27 4-51 24-72 19 21 28 45 26 70 9-24 28-39 51-42 2 28-7 51-25 67z" fill="url(#plume)"/>
+  <path d="M76 147C47 139 28 123 22 102c-12 21-10 45 7 62 12 12 27 16 48 13z" fill="url(#plume)"/>
+  <g fill="none" stroke="#ffd078" stroke-linecap="round" stroke-opacity=".68" stroke-width="3">
+    <path d="M94 111C75 91 66 76 64 63"/>
+    <path d="M121 105C119 81 121 62 130 45"/>
+    <path d="M148 108C156 86 166 72 181 65"/>
+    <path d="M69 151C48 143 37 132 32 119"/>
+  </g>
+  <path d="M69 151c2-29 22-48 53-53 34-7 74 4 96 29 22 24 24 59 7 82-17 24-48 34-81 29-34-5-62-23-72-49-5-13-6-26-3-38Z" fill="url(#feathers)" stroke="#242f31" stroke-width="3"/>
+  <g clip-path="url(#head)">
+    <path d="M61 91h174v155H61z" fill="url(#scales)" opacity=".94"/>
+    <path d="M81 194c35 28 94 43 143 5v43H63v-40z" fill="#17292d" opacity=".38"/>
+  </g>
+  <path d="M193 139c16-14 29-12 41 5l20 26c4 7 1 17-7 22l-26 14c-1-24-11-43-31-54z" fill="url(#beak)" stroke="#887d68" stroke-width="2"/>
+  <path d="M215 174c8 2 16 7 22 14-8 4-17 7-25 8" fill="none" stroke="#716955" stroke-linecap="round" stroke-width="2"/>
+  <path d="M229 155c4 1 8 4 11 8" fill="none" stroke="#fff9df" stroke-linecap="round" stroke-width="3" opacity=".8"/>
+  <ellipse cx="139" cy="145" rx="32" ry="38" fill="#f3f1e7" stroke="#d7d2c0" stroke-width="2"/>
+  <circle cx="151" cy="145" r="23" fill="url(#iris)"/>
+  <circle cx="154" cy="145" r="13" fill="#091312"/>
+  <ellipse cx="147" cy="137" rx="5" ry="7" fill="#fff" opacity=".94"/>
+  </g>
+  </g>
+  <circle cx="128" cy="128" r="117" fill="none" stroke="#fff4d5" stroke-opacity=".62" stroke-width="2"/>
+</svg>
