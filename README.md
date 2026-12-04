@@ -46,7 +46,7 @@ Each player is free to choose their own language.
 System messages are translated just-in-time, meaning users can switch their language at any time and the inbox gets translated as well.
 Game language settings are separate from your WordPress language options.
 
-### WordPress Multi-site read
+### WordPress Multi-site Read
 You can enable RPG on your entire network and run different games on each sub-site, similar to the concept of "realms". 
 
 ### Platformer
