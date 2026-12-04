@@ -144,8 +144,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
             $packagePayerId
         );
         
-        // A reward is in order
-        self::_rewardGems($packageConfig);
+        self::_notifyPurchase($packageConfig);
         return Stephino_Rpg_Renderer_Ajax::wrap(null);
     }
     
@@ -269,17 +268,33 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
         // Get the reward
         $gemReward = $premiumPackageConfig->getGem();
 
-        // Prepare the new balance
-        $gemBalance = $userData[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM] + $gemReward;
-
-        // Add the reward
-        Stephino_Rpg_Db::get()->tableUsers()->updateById(
-            array(
-                Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM => $gemBalance,
-            ), 
-            $userData[Stephino_Rpg_Db_Table_Users::COL_ID]
+        // Add the reward against the current database balance.
+        $gemBalance = Stephino_Rpg_Db::get()->tableUsers()->adjustGems(
+            $userData[Stephino_Rpg_Db_Table_Users::COL_ID],
+            $gemReward
         );
-        
+
+        $worker = Stephino_Rpg_TimeLapse::get()->worker(Stephino_Rpg_TimeLapse_Resources::KEY);
+        $worker->updateRef(
+            Stephino_Rpg_Db_Table_Users::COL_ID,
+            $userData[Stephino_Rpg_Db_Table_Users::COL_ID],
+            Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM,
+            $gemBalance
+        );
+        $worker->updateRef(
+            Stephino_Rpg_Db_Table_Users::COL_ID,
+            $userData[Stephino_Rpg_Db_Table_Users::COL_ID],
+            Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM,
+            $gemBalance,
+            true
+        );
+        self::_notifyPurchase($premiumPackageConfig, $sendNotif);
+    }
+
+    protected static function _notifyPurchase($premiumPackageConfig, $sendNotif = true) {
+        $userData = Stephino_Rpg_TimeLapse::get()->userData();
+        $gemReward = $premiumPackageConfig->getGem();
+
         // Send the notification
         $sendNotif && Stephino_Rpg_Db::get()->modelMessages()->notify(
             $userData[Stephino_Rpg_Db_Table_Users::COL_ID], 
@@ -289,14 +304,6 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
                 $premiumPackageConfig->getId()
             ),
             Stephino_Rpg_Db_Table_Messages::MESSAGE_TYPE_ECONOMY
-        );
-
-        // Update the time-lapse references
-        Stephino_Rpg_TimeLapse::get()->worker(Stephino_Rpg_TimeLapse_Resources::KEY)->updateRef(
-            Stephino_Rpg_Db_Table_Users::COL_ID, 
-            $userData[Stephino_Rpg_Db_Table_Users::COL_ID], 
-            Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM, 
-            $gemBalance
         );
 
         // Inform the user

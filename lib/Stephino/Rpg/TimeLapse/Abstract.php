@@ -83,6 +83,7 @@ abstract class Stephino_Rpg_TimeLapse_Abstract {
     public function save() {
         // Prepare the updates array
         $updates = array();
+        $gemDeltas = array();
         
         // Prepare the removals array
         $removals = array();
@@ -141,6 +142,13 @@ abstract class Stephino_Rpg_TimeLapse_Abstract {
                                     // Compare with original data, don't perform unnecessary operations
                                     if (isset($dataOriginal[$dataKey]) && $dataOriginal[$dataKey][$tableColumn] != $dataRow[$tableColumn]) {
                                         $updates[$tableName][$tableIdentifier][$tableColumn] = $dataRow[$tableColumn];
+                                        if ($tableName === $this->getDb()->tableUsers()->getTableName()
+                                            && $tableColumn === Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM) {
+                                            $gemDeltas[$tableIdentifier] = round(
+                                                (float) $dataRow[$tableColumn] - (float) $dataOriginal[$dataKey][$tableColumn],
+                                                4
+                                            );
+                                        }
                                     }
                                 }
                             }
@@ -180,6 +188,30 @@ abstract class Stephino_Rpg_TimeLapse_Abstract {
         foreach ($updates as $tableName => $updateInfo) {
             // Get the identifier column name
             $tableIdentifier = $updateStructure[$tableName][0];
+
+            if ($tableName === $this->getDb()->tableUsers()->getTableName()) {
+                foreach ($gemDeltas as $userId => $delta) {
+                    $fields = $updateInfo[$userId];
+                    unset($fields[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM]);
+                    $balance = $this->getDb()->tableUsers()->adjustGems($userId, $delta, $fields);
+                    unset($updateInfo[$userId]);
+                    foreach ($dataModified as &$row) {
+                        if (isset($row[Stephino_Rpg_Db_Table_Users::COL_ID])
+                            && $row[Stephino_Rpg_Db_Table_Users::COL_ID] == $userId
+                            && isset($row[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM])) {
+                            $row[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM] = $balance;
+                        }
+                    }
+                    unset($row);
+                    $this->updateRef(
+                        Stephino_Rpg_Db_Table_Users::COL_ID,
+                        $userId,
+                        Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM,
+                        $balance,
+                        true
+                    );
+                }
+            }
             
             // Prepare the query
             if (null !== $multiUpdateQuery = Stephino_Rpg_Utils_Db::multiUpdate($tableName, $tableIdentifier, $updateInfo, false)) {
@@ -739,9 +771,8 @@ abstract class Stephino_Rpg_TimeLapse_Abstract {
      * @param mixed  $columnValue   New column value
      * @return boolean
      */
-    public function updateRef($idColumnName, $idColumnValue, $columnName, $columnValue) {
-        // Get the data
-        $data = $this->getData();
+    public function updateRef($idColumnName, $idColumnValue, $columnName, $columnValue, $original = false) {
+        $data = $this->getData(null, $original);
         
         // No data found
         if (null === $data || !is_array($data)) {
@@ -757,8 +788,11 @@ abstract class Stephino_Rpg_TimeLapse_Abstract {
             }
         }
         
-        // Store the data
-        $this->setData(static::KEY, $data);
+        if ($original) {
+            self::$_workerData[self::CORE_KEY_ORIGINAL][$this->_userId][static::KEY] = $data;
+        } else {
+            $this->setData(static::KEY, $data);
+        }
         return true;
     }
     
