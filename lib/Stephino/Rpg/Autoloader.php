@@ -55,7 +55,7 @@ class Stephino_Rpg_Autoloader {
             // Prepare the class path
             $classPath = str_replace(array(' ', '\\'), '/', ucwords(str_replace('_', ' ', $className)));
             if (file_exists($classFileName = STEPHINO_RPG_ROOT . '/lib/' . $classPath . '.php')
-                || (defined('STEPHINO_RPG_PRO_ROOT') && file_exists($classFileName = STEPHINO_RPG_ROOT . '-pro/lib/' . $classPath . '.php'))) {
+                || (defined('STEPHINO_RPG_PRO_ROOT') && file_exists($classFileName = STEPHINO_RPG_PRO_ROOT . '/lib/' . $classPath . '.php'))) {
                 require_once $classFileName;
             }
         });

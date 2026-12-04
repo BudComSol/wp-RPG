@@ -81,10 +81,10 @@ class Stephino_Rpg_Utils_Themes {
      * @return Stephino_Rpg_Theme
      */
     public static function getActive() {
-        $themeSlug = Stephino_Rpg_Cache_Game::get()->read(
+        $themeSlug = Stephino_Rpg::get()->isPro() ? Stephino_Rpg_Cache_Game::get()->read(
             Stephino_Rpg_Cache_Game::KEY_THEME, 
             Stephino_Rpg_Theme::THEME_DEFAULT
-        );
+        ) : Stephino_Rpg_Theme::THEME_DEFAULT;
         
         // Theme corrupted, return to the default
         if (null === self::getTheme($themeSlug)) {

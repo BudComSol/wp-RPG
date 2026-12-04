@@ -1958,7 +1958,7 @@ class Stephino_Rpg_Config_Core extends Stephino_Rpg_Config_Item_Single {
     /**
      * Get the client ID and secret from <a rel="noreferrer" target="_blank" class="info" href="https://developer.paypal.com/developer/applications/">here</a><br/>
      * Omitting the client ID or secret means that premium packages can only be acquired with <b>{x}</b><br/>
-     * <span class="info">cURL</span> must be enabled on your server for this payment method to work
+     * The PRO companion uses the WordPress HTTP API to connect to PayPal
      * 
      * @section Monetization
      * @placeholder core.resourceGoldName,Gold

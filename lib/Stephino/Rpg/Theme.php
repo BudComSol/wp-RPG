@@ -344,10 +344,16 @@ class Stephino_Rpg_Theme {
                 // Get the new buildings
                 foreach (array_diff($configIds[Stephino_Rpg_Config_Buildings::KEY], $buildingAudiosIds) as $newBuildingId) {
                     foreach (array('webm', 'mp3') as $audioExtension) {
-                        Stephino_Rpg_Utils_Folder::get()->fileSystem()->copy(
-                            STEPHINO_RPG_PRO_ROOT . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . self::THEME_DEFAULT . '/' . self::FOLDER_AUDIO . '/' . Stephino_Rpg_Config_Buildings::KEY . '/1.' . $audioExtension, 
+                        $template = $this->getFilePath(self::FOLDER_AUDIO . '/' . Stephino_Rpg_Config_Buildings::KEY . '/1.' . $audioExtension);
+                        if (!is_file($template)) {
+                            $template = STEPHINO_RPG_PRO_ROOT . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . self::THEME_DEFAULT . '/' . self::FOLDER_AUDIO . '/' . Stephino_Rpg_Config_Buildings::KEY . '/1.' . $audioExtension;
+                        }
+                        if (is_file($template) && !Stephino_Rpg_Utils_Folder::get()->fileSystem()->copy(
+                            $template,
                             $this->getFilePath(self::FOLDER_AUDIO . '/' . Stephino_Rpg_Config_Buildings::KEY . '/' . $newBuildingId . '.' . $audioExtension)
-                        );
+                        )) {
+                            throw new Exception(__('Could not copy theme audio', 'stephino-rpg'));
+                        }
                     }
                 }
             }
@@ -362,7 +368,9 @@ class Stephino_Rpg_Theme {
 
                 // Create the holder
                 if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_dir($collectionPath)) {
-                    Stephino_Rpg_Utils_Folder::get()->fileSystem()->mkdir($collectionPath);
+                    if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->mkdir($collectionPath)) {
+                        throw new Exception(__('Could not create theme resource directory', 'stephino-rpg'));
+                    }
                 }
                 
                 // Prepare the search pattern
@@ -383,7 +391,9 @@ class Stephino_Rpg_Theme {
                 // Add them as needed
                 foreach ($phFiles as $phFileName => $phFilePath) {
                     if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_file($phDestinationFilePath = $collectionPath . '/' . $phFileName)) {
-                        Stephino_Rpg_Utils_Folder::get()->fileSystem()->copy($phFilePath, $phDestinationFilePath);
+                        if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->copy($phFilePath, $phDestinationFilePath)) {
+                            throw new Exception(__('Could not copy theme resource', 'stephino-rpg'));
+                        }
                     }
                 }
             };
@@ -397,8 +407,8 @@ class Stephino_Rpg_Theme {
                     // Initialize the local IDs
                     $collectionIds = array();
                     foreach ($collectionFolders as $folderInfo) {
-                        if ('d' === $fileInfo['type']) {
-                            $collectionId = intval($fileInfo['name']);
+                        if ('d' === $folderInfo['type'] && ctype_digit((string) $folderInfo['name'])) {
+                            $collectionId = intval($folderInfo['name']);
                             if ($collectionId > 0 && !in_array($collectionId, $collectionIds)) {
                                 $collectionIds[] = $collectionId;
                             }
@@ -406,7 +416,7 @@ class Stephino_Rpg_Theme {
                             // Configuration item removed
                             if (!in_array($collectionId, $configCollectionIds)) {
                                 Stephino_Rpg_Utils_Folder::get()->fileSystem()->delete(
-                                    $this->getFilePath(self::FOLDER_IMG_STORY . '/' . $configCollection . '/' . $fileInfo['name']),
+                                    $this->getFilePath(self::FOLDER_IMG_STORY . '/' . $configCollection . '/' . $folderInfo['name']),
                                     true
                                 );
                             } else {
@@ -456,64 +466,9 @@ class Stephino_Rpg_Theme {
         if (!is_array($configData)) {
             throw new Exception('Theme missing "' . self::FILE_CONFIG . '"');
         }
-        
-        // Remove all game options
-        Stephino_Rpg_Pro::get()->purge();
-        
-        // Store the theme to the game cache
-        Stephino_Rpg_Utils_Themes::setActive($this->getThemeSlug());
-        
-        // Get the current language
-        $currentLocale = Stephino_Rpg_Config::lang(true);
-        
-        // Set the default configuration
-        Stephino_Rpg_Config::lang(false, Stephino_Rpg_Utils_Lingo::LANG_EN);
-        Stephino_Rpg_Config::set($configData);
-        Stephino_Rpg_Config::save();
-        
-        // Restore the current locale
-        Stephino_Rpg_Config::lang(false, $currentLocale);
-        
-        // Outside theme, load config_{lang}.json files into DB
-        if (!$this->isDefault()) {
-            // Force English to load the json file fully into DB
-            Stephino_Rpg_Utils_Lingo::setLocale(Stephino_Rpg_Utils_Lingo::LANG_EN);
-            
-            // Load secondary languages
-            foreach (array_keys(Stephino_Rpg_Utils_Lingo::ALLOWED_LANGS) as $locale) {
-                if (Stephino_Rpg_Utils_Lingo::LANG_EN === $locale) {
-                    continue;
-                }
 
-                // Get the language code
-                $langCode = preg_replace('%_\w+$%i', '', $locale);
-
-                // Get the configuration data
-                $userLabels = null;
-                if (is_file($langPath = $this->getFilePath(self::FOLDER_I18N . '/config_' . $langCode . '.json'))) {
-                    $userLabels = json_decode(file_get_contents($langPath), true);
-                }
-
-                // Set the language-specific configuration
-                if (is_array($userLabels)) {
-                    Stephino_Rpg_Config::lang(false, $locale);
-                    Stephino_Rpg_Config::set(
-                        Stephino_Rpg_Config::i18n(
-                            $this->getThemeSlug(),
-                            $configData,
-                            $userLabels
-                        )
-                    );
-                    Stephino_Rpg_Config::save();
-                }
-            }
-            
-            // Restore the locale
-            Stephino_Rpg_Utils_Lingo::setLocale($currentLocale);
-        }
-        
-        // Cache reset
-        Stephino_Rpg_Cache_Game::get()->write(Stephino_Rpg_Cache_Game::KEY_MEDIA_CHANGED, time());
+        Stephino_Rpg_Config::assertNoRemovals($configData);
+        Stephino_Rpg_Pro_Config::get()->activate($this, $configData);
         return $this->migrate();
     }
     
@@ -577,6 +532,11 @@ class Stephino_Rpg_Theme {
      */
     public function store($i18nLang = null, $i18nConfig = array()) {
         if (Stephino_Rpg::get()->isPro() && $this->isActive() && !$this->isDefault()) {
+            $fileSystem = Stephino_Rpg_Utils_Folder::get()->fileSystem();
+            if (null !== $i18nLang && !$fileSystem->is_dir($this->getFilePath(self::FOLDER_I18N))
+                && !$fileSystem->mkdir($this->getFilePath(self::FOLDER_I18N))) {
+                throw new Exception(__('Could not create theme translations directory', 'stephino-rpg'));
+            }
             return Stephino_Rpg_Utils_Folder::get()->fileSystem()->put_contents(
                 $this->getFilePath(
                     null === $i18nLang

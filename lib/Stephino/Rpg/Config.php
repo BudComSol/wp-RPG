@@ -73,6 +73,14 @@ class Stephino_Rpg_Config {
         }
         return self::$_instance;
     }
+
+    /**
+     * Reload persisted settings after changing the active theme.
+     */
+    public static function reload() {
+        self::$_instance = null;
+        return self::get();
+    }
     
     /**
      * Get the current user language code (2 characters)
@@ -184,6 +192,11 @@ class Stephino_Rpg_Config {
      * @param array $data Associative array
      */
     public static function set($data) {
+        self::assertNoRemovals($data);
+        if (Stephino_Rpg::get()->isPro()) {
+            Stephino_Rpg_Pro_Config::get()->validateChanges($data);
+        }
+
         // Prepare the reflection
         $configReflection = new ReflectionClass(self::get());
         
@@ -194,7 +207,7 @@ class Stephino_Rpg_Config {
                 $allowedMethods[] = $publicMethod->getName();
             }
         }
-        
+
         // Go through the configuration items
         foreach ($data as $configItem => $configData) {
             // Validate the method
@@ -260,6 +273,46 @@ class Stephino_Rpg_Config {
     }
     
     /**
+     * Reject removal of existing configuration objects.
+     *
+     * @param array $data Proposed configuration
+     * @param boolean $complete Treat missing collections as empty
+     * @throws Exception
+     */
+    public static function assertNoRemovals($data, $complete = false) {
+        if (!is_array($data)) {
+            throw new Exception(__('Invalid configuration object', 'stephino-rpg'));
+        }
+
+        foreach (self::get()->_data as $key => $collection) {
+            if (!$collection instanceof Stephino_Rpg_Config_Item_Collection) {
+                continue;
+            }
+            if (!array_key_exists($key, $data)) {
+                if (!$complete) {
+                    continue;
+                }
+                $proposed = array();
+            } else {
+                $proposed = $data[$key];
+                if (!is_array($proposed)) {
+                    throw new Exception(__('Invalid configuration object', 'stephino-rpg'));
+                }
+            }
+
+            foreach ($collection->getAll() as $item) {
+                if (!array_key_exists($item->getId(), $proposed)) {
+                    throw new Exception(sprintf(
+                        __('Cannot remove configuration object %1$s #%2$d; object removal is currently disabled to protect game data.', 'stephino-rpg'),
+                        $key,
+                        $item->getId()
+                    ));
+                }
+            }
+        }
+    }
+
+    /**
      * Save the current game configuration<br/>
      * Updates config.json and config_{lang}.json files for outside themes
      * 
@@ -292,6 +345,8 @@ class Stephino_Rpg_Config {
         if (null !== Stephino_Rpg_Config::lang()) {
             throw new Exception(__('You can only reset the default theme in English', 'stephino-rpg'));
         }
+
+        self::assertNoRemovals(self::i18n(Stephino_Rpg_Theme::THEME_DEFAULT), true);
         
         // WARNING! Without properly managing object dependencies the game will break
         Stephino_Rpg_Pro_Config::get()->reset(self::get()->_data);

@@ -116,7 +116,7 @@ class Stephino_Rpg {
      * @return boolean
      */
     public function isPro() {
-        if (null === $this->_isPro) {
+        if (true !== $this->_isPro) {
             $this->_isPro = defined('STEPHINO_RPG_PRO_ROOT') 
                 && class_exists('Stephino_Rpg_Pro')
                 && version_compare(Stephino_Rpg_Pro::PLUGIN_VERSION, self::PLUGIN_VERSION_PRO) >= 0;
