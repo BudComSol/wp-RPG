@@ -7,62 +7,34 @@ namespace Stephino\PayPal\Api {
         public static $total = '10.00';
         public static $currency = 'USD';
 
-        public static function get($id, $context) {
-            return new self();
-        }
-
-        public function execute($execution, $context) {}
-        public function getState() { return self::$state; }
-        public function getTransactions() { return array(new Transaction()); }
-    }
-
-    class Transaction {
-        public function getRelatedResources() {
-            return array_map(function ($state) {
-                return new RelatedResource($state);
-            }, Payment::$saleStates);
-        }
-    }
-
-    class RelatedResource {
-        private $state;
-
-        public function __construct($state) { $this->state = $state; }
-        public function getSale() { return new Sale($this->state); }
-    }
-
-    class Sale {
-        private $state;
-
-        public function __construct($state) { $this->state = $state; }
-        public function getState() { return $this->state; }
-        public function getAmount() { return new Amount(); }
-    }
-
-    class Amount {
-        public function getTotal() { return Payment::$total; }
-        public function getCurrency() { return Payment::$currency; }
-    }
-
-    class PaymentExecution {
-        public function setPayerId($id) { return $this; }
-    }
-}
-
-namespace Stephino\PayPal\Rest {
-    class ApiContext {
-        public function __construct($credential) {}
-        public function setConfig($config) { return $this; }
-    }
-}
-
-namespace Stephino\PayPal\Auth {
-    class OAuthTokenCredential {
-        public function __construct($id, $secret) {}
     }
 }
 
 namespace {
+    class Stephino_Rpg_Pro_PayPal {
+        public static $executions = 0;
+        public function create($invoice, $package, $returnUrl) {
+            return array('id' => 'PAY-TEST', 'url' => 'https://www.sandbox.paypal.com/approve');
+        }
+        public function execute($paymentId, $payerId) {
+            self::$executions++;
+            return array(
+                'state' => \Stephino\PayPal\Api\Payment::$state,
+                'transactions' => array(array(
+                    'related_resources' => array_map(function($state) {
+                        return array('sale' => array(
+                            'state' => $state,
+                            'amount' => array(
+                                'total' => \Stephino\PayPal\Api\Payment::$total,
+                                'currency' => \Stephino\PayPal\Api\Payment::$currency,
+                            ),
+                        ));
+                    }, \Stephino\PayPal\Api\Payment::$saleStates),
+                )),
+            );
+        }
+    }
+
     define('ARRAY_A', 'ARRAY_A');
 
     function __($text, $domain) { return $text; }
@@ -72,6 +44,7 @@ namespace {
     }
 
     class Stephino_Rpg_Db_Table_Messages {
+        const MESSAGE_TYPE_INVOICE = 'invoice';
         const COL_MESSAGE_READ = 'read';
         const COL_MESSAGE_CONTENT = 'content';
         const COL_MESSAGE_TIME = 'time';
@@ -128,8 +101,14 @@ namespace {
 
     class TestMessages {
         public static $alwaysPending = false;
+        public static $created;
+        public static $failCreate = false;
 
         public function getTableName() { return 'wp_game_messages'; }
+        public function create($userId, $from, $type, $subject, $content) {
+            self::$created = array($userId, $type, $subject, $content);
+            return self::$failCreate ? null : 1;
+        }
         public function getInvoice($userId, $paymentId) {
             return array(
                 'read' => TestDatabase::$paid && !self::$alwaysPending ? 1 : 0,
@@ -165,6 +144,13 @@ namespace {
     class TestPackage {
         public function getGem() { return 100; }
     }
+    class Stephino_Rpg_Config_PremiumPackage extends TestPackage {
+        public function getId() { return 1; }
+        public function getCostFiat() { return 10; }
+    }
+    class Stephino_Rpg_Utils_Media {
+        public static function getAdminUrl($ajax, $relative) { return 'https://example.test/return'; }
+    }
 
     class Stephino_Rpg_Config {
         public static function get() { return new self(); }
@@ -173,6 +159,7 @@ namespace {
         public function getPayPalClientId() { return 'id'; }
         public function getPayPalClientSecret() { return 'secret'; }
         public function getPayPalSandbox() { return true; }
+        public function getPayPalCurrency() { return 'USD'; }
         public function getById($id) { return new TestPackage(); }
     }
 
@@ -194,6 +181,7 @@ namespace {
         TestDatabase::$transaction = false;
         TestDatabase::$failCredit = false;
         TestMessages::$alwaysPending = false;
+        Stephino_Rpg_Pro_PayPal::$executions = 0;
         \Stephino\PayPal\Api\Payment::$state = 'approved';
         \Stephino\PayPal\Api\Payment::$saleStates = array('completed');
         \Stephino\PayPal\Api\Payment::$total = '10.00';
@@ -239,6 +227,9 @@ namespace {
     expectFailure('currency mismatch');
     resetPayment('MyISAM');
     expectFailure('non-transactional tables');
+    if (0 !== Stephino_Rpg_Pro_PayPal::$executions) {
+        throw new \Exception('Payment was captured before validating storage requirements');
+    }
     if (TestDatabase::$paid || 50 !== TestDatabase::$gems) {
         fwrite(STDERR, "Rejected payment changed invoice or balance.\n");
         exit(1);
@@ -251,6 +242,22 @@ namespace {
         fwrite(STDERR, "Failed credit did not roll back invoice state.\n");
         exit(1);
     }
+
+    resetPayment();
+    $approval = (new Stephino_Rpg_Db_Model_Invoices())->create(1, new Stephino_Rpg_Config_PremiumPackage());
+    if ('https://www.sandbox.paypal.com/approve' !== $approval
+        || 'PAY-TEST' !== TestMessages::$created[2]
+        || !preg_match('/^1-1-[a-f0-9]{32}-10-USD$/', TestMessages::$created[3])) {
+        throw new \Exception('Payment approval was not associated with a persisted invoice');
+    }
+    TestMessages::$failCreate = true;
+    try {
+        (new Stephino_Rpg_Db_Model_Invoices())->create(1, new Stephino_Rpg_Config_PremiumPackage());
+        throw new \Exception('Expected invoice persistence to fail');
+    } catch (\Exception $exception) {
+        if ('Could not store the payment invoice' !== $exception->getMessage()) { throw $exception; }
+    }
+    TestMessages::$failCreate = false;
 
     resetPayment();
     (new Stephino_Rpg_Db_Model_Invoices())->execute(1, 'payment', 'payer');

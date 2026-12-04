@@ -93,6 +93,20 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
      */
     const NAME = 'invoices';
 
+    protected function _assertTransactionalTables() {
+        $db = $this->getDb()->getWpDb();
+        foreach (array($this->getDb()->tableMessages()->getTableName(), $this->getDb()->tableUsers()->getTableName()) as $tableName) {
+            $tableStatus = $db->get_row(
+                $db->prepare('SHOW TABLE STATUS WHERE Name = %s', $tableName),
+                ARRAY_A
+            );
+            if (!is_array($tableStatus) || !isset($tableStatus['Engine'])
+                || 'INNODB' !== strtoupper($tableStatus['Engine'])) {
+                throw new Exception(__('PayPal rewards require InnoDB game tables', 'stephino-rpg'));
+            }
+        }
+    }
+
     /**
      * Create a new invoice using the PayPal API
      * 
@@ -100,10 +114,7 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
      * @throws Exception
      */
     public function create($userId, Stephino_Rpg_Config_PremiumPackage $packageConfig) {
-        if (!function_exists('curl_version')) {
-            throw new Exception(sprintf(__('%s is not enabled on your server', 'stephino-rpg'), '<b>cURL</b>'));
-        }
-        if (!class_exists('\Stephino\PayPal\Api\Payment')) {
+        if (!class_exists('Stephino_Rpg_Pro_PayPal')) {
             throw new Exception(__('Plugin not activated', 'stephino-rpg'));
         }
         
@@ -112,9 +123,6 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
         if ($userId <= 0) {
             throw new Exception(__('Invalid user ID', 'stephino-rpg'));
         }
-        
-        // Remove other pending payments
-        $this->getDb()->tableMessages()->deleteInvoicePending($userId);
         
         // Validate the cost
         if (null === $packageConfig || 0 == $packageConfig->getCostFiat()) {
@@ -126,6 +134,10 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
             || null === Stephino_Rpg_Config::get()->core()->getPayPalClientSecret()) {
             throw new Exception(__('PayPal not enabled', 'stephino-rpg'));
         }
+        $this->_assertTransactionalTables();
+
+        // Remove other pending payments
+        $this->getDb()->tableMessages()->deleteInvoicePending($userId);
         
         // Prepare the invoice ID
         $invoiceContent = $userId . '-' . $packageConfig->getId() . '-' . md5(uniqid('', true)) . '-' . round($packageConfig->getCostFiat(), 2) . '-' . Stephino_Rpg_Config::get()->core()->getPayPalCurrency();
@@ -133,57 +145,22 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
         // Prepare the return URL
         $returnUrl = Stephino_Rpg_Utils_Media::getAdminUrl(true, false);
         
-        // Prepare the payment
-        $payPalPayment = (new \Stephino\PayPal\Api\Payment())
-            ->setIntent('sale')
-            ->setPayer((new \Stephino\PayPal\Api\Payer())->setPaymentMethod('paypal'))
-            ->setTransactions(array(
-                (new \Stephino\PayPal\Api\Transaction())
-                    ->setAmount(
-                        (new \Stephino\PayPal\Api\Amount())
-                            ->setCurrency(Stephino_Rpg_Config::get()->core()->getPayPalCurrency())
-                            ->setTotal($packageConfig->getCostFiat())
-                    )
-                    ->setDescription(
-                        sprintf(
-                            '<b>%s: %s %s</b><hr/><p>%s</p>',
-                            $packageConfig->getName(),
-                            number_format($packageConfig->getGem()),
-                            Stephino_Rpg_Config::get()->core()->getResourceGemName(),
-                            $packageConfig->getDescription()
-                        )
-                    )
-                    ->setInvoiceNumber($invoiceContent)
-            ))
-            ->setRedirectUrls(
-                (new \Stephino\PayPal\Api\RedirectUrls())
-                    ->setReturnUrl($returnUrl)
-                    ->setCancelUrl($returnUrl)
-            );
-        
-        // Create the payment
-        $payPalPayment->create(
-            (new \Stephino\PayPal\Rest\ApiContext(
-                new \Stephino\PayPal\Auth\OAuthTokenCredential(
-                    Stephino_Rpg_Config::get()->core()->getPayPalClientId(),
-                    Stephino_Rpg_Config::get()->core()->getPayPalClientSecret()
-                )
-            ))->setConfig(array(
-                'mode' => Stephino_Rpg_Config::get()->core()->getPayPalSandbox() ? 'sandbox' : 'live',
-            ))
-        );
+        $payment = (new Stephino_Rpg_Pro_PayPal())->create($invoiceContent, $packageConfig, $returnUrl);
         
         // Create a pending payment
-        $this->getDb()->tableMessages()->create(
+        $messageId = $this->getDb()->tableMessages()->create(
             $userId, 
             0, 
             Stephino_Rpg_Db_Table_Messages::MESSAGE_TYPE_INVOICE, 
-            $payPalPayment->getId(),
+            $payment['id'],
             $invoiceContent
         );
+        if (!$messageId) {
+            throw new Exception(__('Could not store the payment invoice', 'stephino-rpg'));
+        }
         
         // Get the approval link
-        return $payPalPayment->getApprovalLink();
+        return $payment['url'];
     }
     
     /**
@@ -196,7 +173,7 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
      * @throws Exception
      */
     public function execute($userId, $paymentId, $payerId) {
-        if (!class_exists('\Stephino\PayPal\Api\Payment')) {
+        if (!class_exists('Stephino_Rpg_Pro_PayPal')) {
             throw new Exception(__('Plugin not activated', 'stephino-rpg'));
         }
         
@@ -226,36 +203,23 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
             throw new Exception(__('Invalid premium package', 'stephino-rpg'));
         }
         
-        // Prepare the context
-        $payPalContext = (new \Stephino\PayPal\Rest\ApiContext(
-            new \Stephino\PayPal\Auth\OAuthTokenCredential(
-                Stephino_Rpg_Config::get()->core()->getPayPalClientId(),
-                Stephino_Rpg_Config::get()->core()->getPayPalClientSecret()
-            )
-        ))->setConfig(array(
-            'mode' => Stephino_Rpg_Config::get()->core()->getPayPalSandbox() ? 'sandbox' : 'live',
-        ));
-        
-        // Execute the payment
-        \Stephino\PayPal\Api\Payment::get($paymentId, $payPalContext)->execute(
-            (new \Stephino\PayPal\Api\PaymentExecution())->setPayerId($payerId), 
-            $payPalContext
-        );
+        $this->_assertTransactionalTables();
+        $payment = (new Stephino_Rpg_Pro_PayPal())->execute($paymentId, $payerId);
         
         // Approval alone does not mean that the sale has completed.
-        $payment = \Stephino\PayPal\Api\Payment::get($paymentId, $payPalContext);
-        $transactions = $payment->getTransactions();
+        $transactions = isset($payment['transactions']) ? $payment['transactions'] : null;
         $sale = null;
-        if ('approved' === $payment->getState() && is_array($transactions) && 1 === count($transactions)) {
-            $resources = $transactions[0]->getRelatedResources();
+        if (isset($payment['state']) && 'approved' === $payment['state'] && is_array($transactions) && 1 === count($transactions)) {
+            $transaction = current($transactions);
+            $resources = isset($transaction['related_resources']) ? $transaction['related_resources'] : null;
             if (is_array($resources) && 1 === count($resources)) {
                 $resource = current($resources);
-                if (is_object($resource) && method_exists($resource, 'getSale')) {
-                    $sale = $resource->getSale();
+                if (isset($resource['sale'])) {
+                    $sale = $resource['sale'];
                 }
             }
         }
-        if (null === $sale || 'completed' !== $sale->getState()) {
+        if (!isset($sale['state']) || 'completed' !== $sale['state']) {
             throw new Exception(__('PayPal payment has not completed', 'stephino-rpg'));
         }
 
@@ -266,27 +230,15 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
         )) {
             throw new Exception(__('Invalid payment invoice', 'stephino-rpg'));
         }
-        $amount = $sale->getAmount();
-        if (!is_object($amount) || !method_exists($amount, 'getTotal') || !method_exists($amount, 'getCurrency')
-            || number_format((float) $amount->getTotal(), 2, '.', '') !== number_format((float) $invoiceParts[2], 2, '.', '')
-            || strtoupper($amount->getCurrency()) !== strtoupper($invoiceParts[3])) {
+        $amount = isset($sale['amount']) ? $sale['amount'] : null;
+        if (!isset($amount['total'], $amount['currency']) || !is_numeric($amount['total']) || !is_string($amount['currency'])
+            || number_format((float) $amount['total'], 2, '.', '') !== number_format((float) $invoiceParts[2], 2, '.', '')
+            || strtoupper($amount['currency']) !== strtoupper($invoiceParts[3])) {
             throw new Exception(__('PayPal payment amount does not match the invoice', 'stephino-rpg'));
         }
 
         $db = $this->getDb()->getWpDb();
         $messagesTable = $this->getDb()->tableMessages()->getTableName();
-        $usersTable = $this->getDb()->tableUsers()->getTableName();
-        foreach (array($messagesTable, $usersTable) as $tableName) {
-            $tableStatus = $db->get_row(
-                $db->prepare('SHOW TABLE STATUS WHERE Name = %s', $tableName),
-                ARRAY_A
-            );
-            if (!is_array($tableStatus) || !isset($tableStatus['Engine'])
-                || 'INNODB' !== strtoupper($tableStatus['Engine'])) {
-                throw new Exception(__('PayPal rewards require InnoDB game tables', 'stephino-rpg'));
-            }
-        }
-
         if (false === $db->query('START TRANSACTION')) {
             throw new Exception(__('Could not start payment transaction', 'stephino-rpg'));
         }

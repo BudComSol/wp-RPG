@@ -26,7 +26,7 @@ Stephino_Rpg_Autoloader::get();
 Stephino_Rpg_Cache_Game::get()->purge();
 
 // Remove the PRO-level configuration
-Stephino_Rpg::get()->isPro() && Stephino_Rpg_Pro::get()->purge();
+delete_option('stephino_rpg_pro_config');
 
 // Drop all tables
 Stephino_Rpg_Db::get()->purge();

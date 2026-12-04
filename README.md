@@ -82,13 +82,16 @@ You can also send announcements to your players; MarkDown syntax is enabled.
 ### Microtransactions (PRO)
 You can enable microtransactions using PayPal and start monetizing your game.
 
+### Installing the companion
+Install the updated base plugin, then copy `stephino-rpg-pro/` into `wp-content/plugins/` as a separate plugin and activate **WP RPG PRO**. Keep both plugins active. The companion persists Game Mechanics settings and translations, enables themes and media support, and supplies the PayPal HTTP integration. See `stephino-rpg-pro/readme.txt` for installation, data-retention and payment setup details.
+
 ### Audio Experience (PRO)
-Plugins uploaded to WorPress.org are limited to 10MB in size so audio files and many other assets had to be packaged with the PRO plugin.
-Control the game music and ambiance and enjoy immersive stereo playback.
+The companion unlocks audio playback but does not bundle commercial audio. Supply your own licensed `.mp3` and `.webm` assets in a custom game theme to control game music and ambiance.
 
 ### Game Mechanics (PRO)
 The Game Mechanics is a comprehensive options panel that allows you to customize every aspect of the game from game labels - with internationalization support - to game objects.
 Every option and feature is documented in English only.
+Configuration object removal is temporarily disabled, including when resetting settings or activating a theme, to protect existing game data.
 
 ### Themes (PRO)
 You can modify the design of your game to your heart's content directly from your browser.
