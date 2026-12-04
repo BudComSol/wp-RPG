@@ -242,20 +242,97 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
             $payPalContext
         );
         
-        // Successful payment
-        if (!\Stephino\PayPal\Api\Payment::get($paymentId, $payPalContext)->getState()) {
-            $this->getDb()->tableMessages()->deleteById($invoiceData[Stephino_Rpg_Db_Table_Messages::COL_ID]);
-            throw new Exception(__('PayPal payment failed', 'stephino-rpg'));
+        // Approval alone does not mean that the sale has completed.
+        $payment = \Stephino\PayPal\Api\Payment::get($paymentId, $payPalContext);
+        $transactions = $payment->getTransactions();
+        $sale = null;
+        if ('approved' === $payment->getState() && is_array($transactions) && 1 === count($transactions)) {
+            $resources = $transactions[0]->getRelatedResources();
+            if (is_array($resources) && 1 === count($resources)) {
+                $resource = current($resources);
+                if (is_object($resource) && method_exists($resource, 'getSale')) {
+                    $sale = $resource->getSale();
+                }
+            }
+        }
+        if (null === $sale || 'completed' !== $sale->getState()) {
+            throw new Exception(__('PayPal payment has not completed', 'stephino-rpg'));
         }
 
-        // Mark this payment as successful
-        $this->getDb()->tableMessages()->updateById(
-            array(
-                Stephino_Rpg_Db_Table_Messages::COL_MESSAGE_READ => 1,
-                Stephino_Rpg_Db_Table_Messages::COL_MESSAGE_TIME => time(),
-            ), 
-            $invoiceData[Stephino_Rpg_Db_Table_Messages::COL_ID]
-        );
+        if (!preg_match(
+            '%^\d+\-(\d+)\-[^\-]+\-(\d+(?:\.\d+)?)\-([A-Z]{3})$%i',
+            $invoiceData[Stephino_Rpg_Db_Table_Messages::COL_MESSAGE_CONTENT],
+            $invoiceParts
+        )) {
+            throw new Exception(__('Invalid payment invoice', 'stephino-rpg'));
+        }
+        $amount = $sale->getAmount();
+        if (!is_object($amount) || !method_exists($amount, 'getTotal') || !method_exists($amount, 'getCurrency')
+            || number_format((float) $amount->getTotal(), 2, '.', '') !== number_format((float) $invoiceParts[2], 2, '.', '')
+            || strtoupper($amount->getCurrency()) !== strtoupper($invoiceParts[3])) {
+            throw new Exception(__('PayPal payment amount does not match the invoice', 'stephino-rpg'));
+        }
+
+        $db = $this->getDb()->getWpDb();
+        $messagesTable = $this->getDb()->tableMessages()->getTableName();
+        $usersTable = $this->getDb()->tableUsers()->getTableName();
+        foreach (array($messagesTable, $usersTable) as $tableName) {
+            $tableStatus = $db->get_row(
+                $db->prepare('SHOW TABLE STATUS WHERE Name = %s', $tableName),
+                ARRAY_A
+            );
+            if (!is_array($tableStatus) || !isset($tableStatus['Engine'])
+                || 'INNODB' !== strtoupper($tableStatus['Engine'])) {
+                throw new Exception(__('PayPal rewards require InnoDB game tables', 'stephino-rpg'));
+            }
+        }
+
+        if (false === $db->query('START TRANSACTION')) {
+            throw new Exception(__('Could not start payment transaction', 'stephino-rpg'));
+        }
+        try {
+            $updated = $db->update(
+                $messagesTable,
+                array(
+                    Stephino_Rpg_Db_Table_Messages::COL_MESSAGE_READ => 1,
+                    Stephino_Rpg_Db_Table_Messages::COL_MESSAGE_TIME => time(),
+                ),
+                array(
+                    Stephino_Rpg_Db_Table_Messages::COL_ID => (int) $invoiceData[Stephino_Rpg_Db_Table_Messages::COL_ID],
+                    Stephino_Rpg_Db_Table_Messages::COL_MESSAGE_READ => 0,
+                ),
+                array('%d', '%d'),
+                array('%d', '%d')
+            );
+            if (1 !== $updated) {
+                throw new Exception(__('Payment already processed', 'stephino-rpg'));
+            }
+
+            $gemBalance = $this->getDb()->tableUsers()->adjustGems($userId, $packageConfig->getGem());
+            if (false === $db->query('COMMIT')) {
+                throw new Exception(__('Could not commit payment transaction', 'stephino-rpg'));
+            }
+        } catch (Exception $exception) {
+            $db->query('ROLLBACK');
+            throw $exception;
+        }
+
+        $resourcesWorker = Stephino_Rpg_TimeLapse::get()->worker(Stephino_Rpg_TimeLapse_Resources::KEY);
+        if (null !== $resourcesWorker) {
+            $resourcesWorker->updateRef(
+                Stephino_Rpg_Db_Table_Users::COL_ID,
+                $userId,
+                Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM,
+                $gemBalance
+            );
+            $resourcesWorker->updateRef(
+                Stephino_Rpg_Db_Table_Users::COL_ID,
+                $userId,
+                Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM,
+                $gemBalance,
+                true
+            );
+        }
         
         // Remove other pending payments
         $this->getDb()->tableMessages()->deleteInvoicePending($userId);

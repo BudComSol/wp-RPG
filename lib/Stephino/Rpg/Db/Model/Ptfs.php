@@ -248,9 +248,6 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
         if ($userId > 0 && $rewardGems > 0) {
             $userRow = $this->getDb()->tableUsers()->getById($userId);
             if (is_array($userRow)) {
-                // Get the current gems count
-                $userGems = (int) $userRow[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM];
-                
                 do {
                     // Author royalties
                     if (null !== $ptfId && null !== $playerId) {
@@ -287,12 +284,23 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
                     }
                     
                     // Add the reward
-                    $this->getDb()->tableUsers()->updateById(
-                        array(
-                            Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM => $userGems + $rewardGems
-                        ), 
-                        $userId
-                    );
+                    $gemBalance = $this->getDb()->tableUsers()->adjustGems($userId, $rewardGems);
+                    $resourcesWorker = Stephino_Rpg_TimeLapse::get()->worker(Stephino_Rpg_TimeLapse_Resources::KEY);
+                    if (null !== $resourcesWorker) {
+                        $resourcesWorker->updateRef(
+                            Stephino_Rpg_Db_Table_Users::COL_ID,
+                            $userId,
+                            Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM,
+                            $gemBalance
+                        );
+                        $resourcesWorker->updateRef(
+                            Stephino_Rpg_Db_Table_Users::COL_ID,
+                            $userId,
+                            Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM,
+                            $gemBalance,
+                            true
+                        );
+                    }
                 } while(false);
             }
         }

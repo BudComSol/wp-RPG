@@ -95,11 +95,13 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
             $tradeKey => $userData[$tradeKey] + $resGem * $tradeRatio
         );
 
-        // Update the database
-        $result = Stephino_Rpg_Db::get()->tableUsers()->updateById(
-            $newValues, 
-            $userData[Stephino_Rpg_Db_Table_Users::COL_ID]
-        );
+        // Debit gems against the current balance rather than the cached snapshot.
+        unset($newValues[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM]);
+        $newValues[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM] =
+            Stephino_Rpg_Db::get()->tableUsers()->adjustGems(
+                $userData[Stephino_Rpg_Db_Table_Users::COL_ID], -$resGem, $newValues
+            );
+        $result = true;
         
         // Update the time-lapse references (for the wrap method to work)
         if (false !== $result) {
@@ -110,7 +112,8 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
                         Stephino_Rpg_Db_Table_Users::COL_ID, 
                         $userData[Stephino_Rpg_Db_Table_Users::COL_ID], 
                         $nvKey, 
-                        $nvValue
+                        $nvValue,
+                        true
                     );
             }
         }

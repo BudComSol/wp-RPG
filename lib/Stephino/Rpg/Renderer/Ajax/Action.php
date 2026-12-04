@@ -3245,13 +3245,25 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         
         // Update the user resources
         if (count($updatesUser[$userDataId])) {
-            $multiUpdateQuery = Stephino_Rpg_Utils_Db::multiUpdate(
-                Stephino_Rpg_Db::get()->tableUsers()->getTableName(), 
-                Stephino_Rpg_Db_Table_Users::COL_ID,
-                $updatesUser
-            );
-            if (null !== $multiUpdateQuery) {
-                Stephino_Rpg_Db::get()->getWpDb()->query($multiUpdateQuery);
+            $gemKey = Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM;
+            if (isset($updatesUser[$userDataId][$gemKey])) {
+                $delta = $updatesUser[$userDataId][$gemKey] - (float) $cityData[$gemKey];
+                unset($updatesUser[$userDataId][$gemKey]);
+                $balance = Stephino_Rpg_Db::get()->tableUsers()->adjustGems(
+                    $userDataId, $delta, $updatesUser[$userDataId]
+                );
+                $worker = Stephino_Rpg_TimeLapse::get()->worker(Stephino_Rpg_TimeLapse_Resources::KEY);
+                $worker->updateRef(Stephino_Rpg_Db_Table_Users::COL_ID, $userDataId, $gemKey, $balance);
+                $worker->updateRef(Stephino_Rpg_Db_Table_Users::COL_ID, $userDataId, $gemKey, $balance, true);
+            } else {
+                $multiUpdateQuery = Stephino_Rpg_Utils_Db::multiUpdate(
+                    Stephino_Rpg_Db::get()->tableUsers()->getTableName(),
+                    Stephino_Rpg_Db_Table_Users::COL_ID,
+                    $updatesUser
+                );
+                if (null !== $multiUpdateQuery) {
+                    Stephino_Rpg_Db::get()->getWpDb()->query($multiUpdateQuery);
+                }
             }
         }
         
