@@ -1,12 +1,14 @@
 <?php
 
 define('ABSPATH', __DIR__ . '/');
+require __DIR__ . '/pro-plugin-path.php';
+$proRoot = getProPluginPath();
 $GLOBALS['actions'] = array();
 function add_action($name, $callback, $priority = 10) { $GLOBALS['actions'][$name][$priority][] = $callback; }
 class Stephino_Rpg_WordPress { public static function init() {} }
 
 $base = dirname(__DIR__) . '/stephino-rpg.php';
-$pro = dirname(__DIR__) . '/wp-rpg-pro/wp-rpg-pro.php';
+$pro = $proRoot . '/wp-rpg-pro.php';
 $mode = isset($argv[1]) ? $argv[1] : 'base-first';
 if ('base-first' === $mode) {
     require $base;

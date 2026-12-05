@@ -2,7 +2,8 @@
 
 define('ABSPATH', __DIR__ . '/');
 define('STEPHINO_RPG_ROOT', dirname(__DIR__));
-define('STEPHINO_RPG_PRO_ROOT', STEPHINO_RPG_ROOT . '/wp-rpg-pro');
+require __DIR__ . '/pro-plugin-path.php';
+define('STEPHINO_RPG_PRO_ROOT', getProPluginPath());
 
 function __($message, $domain) { return $message; }
 function get_option($key, $default = false) { return isset($GLOBALS['options'][$key]) ? $GLOBALS['options'][$key] : $default; }
@@ -64,7 +65,7 @@ function reloadConfig($locale = 'en_US') {
 }
 
 check(Stephino_Rpg::get()->isPro(), 'Companion was not detected');
-check('https://example.test/plugins/wp-rpg-pro' === Stephino_Rpg_Utils_Media::getPluginsUrl(true)
+check('https://example.test/plugins/' . basename(STEPHINO_RPG_PRO_ROOT) === Stephino_Rpg_Utils_Media::getPluginsUrl(true)
     && STEPHINO_RPG_PRO_ROOT . '/wp-rpg-pro.php' === $GLOBALS['last_plugins_url_file'],
     'PRO plugin URL did not resolve from the renamed companion directory');
 $config = reloadConfig();
