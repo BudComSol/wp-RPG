@@ -2,7 +2,7 @@
 
 <p align="center">
     <a href="https://www.youtube.com/watch?v=KABh8CwpSM4">
-        <img src="ui/img/readme-banner.png"/>
+        <img src="ui/img/readme-banner-wp-rpg.png"/>
     </a>
 </p>
 
