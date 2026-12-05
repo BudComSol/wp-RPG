@@ -14,6 +14,9 @@ class Stephino_Rpg {
     
     // Plugin slug
     const PLUGIN_SLUG             = 'stephino-rpg';
+
+    // PRO plugin slug
+    const PLUGIN_SLUG_PRO         = 'wp-rpg-pro';
     
     // Plugin name
     const PLUGIN_NAME             = 'wp-RPG';

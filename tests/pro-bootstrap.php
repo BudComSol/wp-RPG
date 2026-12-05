@@ -24,7 +24,7 @@ if ('missing' !== $mode) {
     }
 }
 
-require dirname(__DIR__) . '/stephino-rpg-pro/stephino-rpg-pro.php';
+require dirname(__DIR__) . '/wp-rpg-pro/wp-rpg-pro.php';
 ksort($GLOBALS['actions']['plugins_loaded']);
 foreach ($GLOBALS['actions']['plugins_loaded'] as $callbacks) {
     foreach ($callbacks as $callback) { $callback(); }
@@ -33,7 +33,7 @@ foreach ($GLOBALS['actions']['plugins_loaded'] as $callbacks) {
 if ('compatible' === $mode) {
     if (!defined('STEPHINO_RPG_PRO_ROOT') || !class_exists('Stephino_Rpg_Pro_Config', false)
         || !class_exists('Stephino_Rpg_Pro_PayPal', false)
-        || STEPHINO_RPG_PRO_ROOT !== dirname(__DIR__) . '/stephino-rpg-pro') {
+        || STEPHINO_RPG_PRO_ROOT !== dirname(__DIR__) . '/wp-rpg-pro') {
         throw new Exception('Compatible companion did not initialize');
     }
 } else {

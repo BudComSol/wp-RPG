@@ -283,7 +283,7 @@ class Stephino_Rpg_Theme {
     
     /**
      * For the default PRO theme, check if the requested resource should be loaded from stephino-rpg instead<br/>
-     * "stephino-rpg" files take precedence over "stephino-rpg-pro" files
+     * "stephino-rpg" files take precedence over "wp-rpg-pro" files
      * 
      * @param string $relativePath
      * @return boolean
@@ -723,7 +723,7 @@ class Stephino_Rpg_Theme {
         // Prepare the file URL
         $result = $this->_themeUrl . $pathTail;
         
-        // Pro resources that are stored locally instead of stephino-rpg-pro
+        // Pro resources that are stored locally instead of wp-rpg-pro
         if ($forceLocal || $this->getThemeSlug() === self::THEME_DEFAULT && Stephino_Rpg::get()->isPro() && $this->_isLocalResource($relativePath)) {
             $result = Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . self::THEME_DEFAULT .  $pathTail;
         }
@@ -758,7 +758,7 @@ class Stephino_Rpg_Theme {
             // Prepare the file path
             $result = $this->_themePath . $pathTail;
 
-            // Pro resources that are stored locally instead of stephino-rpg-pro
+            // Pro resources that are stored locally instead of wp-rpg-pro
             if ($forceLocal 
                 || ($this->getThemeSlug() === self::THEME_DEFAULT 
                     && Stephino_Rpg::get()->isPro() 
