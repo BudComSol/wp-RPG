@@ -24,7 +24,7 @@ class Stephino_Rpg_Pro {
                 || !method_exists('Stephino_Rpg_Config', 'assertNoRemovals')) {
                 add_action('admin_notices', function() {
                     echo '<div class="notice notice-error"><p>'
-                        . esc_html__('WP RPG PRO requires a compatible, active WP RPG plugin (0.4.5 or newer). Update both plugins.', 'stephino-rpg')
+                        . esc_html__('wp-RPG PRO requires a compatible, active wp-RPG plugin (0.4.5 or newer). Update both plugins.', 'stephino-rpg')
                         . '</p></div>';
                 });
                 return;
