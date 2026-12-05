@@ -7,10 +7,10 @@ License URI: https://gnu.org/licenses/gpl-3.0.txt
 == Installation ==
 
 Install the updated WP RPG base plugin from this repository first. Copy the
-stephino-rpg-pro directory into wp-content/plugins as a separate plugin and
+wp-rpg-pro directory into wp-content/plugins as a separate plugin and
 activate WP RPG PRO in WordPress. Keep WP RPG active. No license key is required.
 
-To upload through WordPress, zip the stephino-rpg-pro directory, then use
+To upload through WordPress, zip the wp-rpg-pro directory, then use
 Plugins > Add New > Upload Plugin. Do not zip the entire repository as PRO.
 The companion does not activate itself or download any dependencies.
 
@@ -54,5 +54,7 @@ live merchant/API availability is controlled by PayPal.
 == Development checks ==
 
 Run the standalone PHP regression scripts in the repository's tests directory.
+The pro-media-url.php script checks the PRO media URL when the companion root
+constant is unavailable.
 The pro-bootstrap.php script also accepts missing, outdated, newer-pro-required
 and missing-backend-hooks to check dependency failures.

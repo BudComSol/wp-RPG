@@ -45,7 +45,7 @@ function expectFailure($callback, $message) {
 }
 function check($condition, $message) { if (!$condition) { throw new Exception($message); } }
 
-require dirname(__DIR__) . '/stephino-rpg-pro/lib/Stephino/Rpg/Pro/PayPal.php';
+require dirname(__DIR__) . '/wp-rpg-pro/lib/Stephino/Rpg/Pro/PayPal.php';
 
 queueAuth();
 $GLOBALS['responses'][] = array('POST', '/v1/payments/payment', response(array(

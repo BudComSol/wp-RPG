@@ -2,7 +2,7 @@
 
 define('ABSPATH', __DIR__ . '/');
 define('STEPHINO_RPG_ROOT', dirname(__DIR__));
-define('STEPHINO_RPG_PRO_ROOT', STEPHINO_RPG_ROOT . '/stephino-rpg-pro');
+define('STEPHINO_RPG_PRO_ROOT', STEPHINO_RPG_ROOT . '/wp-rpg-pro');
 
 function __($message, $domain) { return $message; }
 function get_option($key, $default = false) { return isset($GLOBALS['options'][$key]) ? $GLOBALS['options'][$key] : $default; }
@@ -20,7 +20,10 @@ function wp_upload_dir() {
 }
 function wp_unslash($value) { return $value; }
 function wp_strip_all_tags($value) { return strip_tags($value); }
-function plugins_url($path, $file) { return 'https://example.test/plugins/' . basename(dirname($file)) . $path; }
+function plugins_url($path, $file) {
+    $GLOBALS['last_plugins_url_file'] = $file;
+    return 'https://example.test/plugins/' . basename(dirname($file)) . $path;
+}
 function is_ssl() { return true; }
 function add_filter($name, $callback) {}
 function load_plugin_textdomain($domain, $deprecated, $path) {}
@@ -61,6 +64,9 @@ function reloadConfig($locale = 'en_US') {
 }
 
 check(Stephino_Rpg::get()->isPro(), 'Companion was not detected');
+check('https://example.test/plugins/wp-rpg-pro' === Stephino_Rpg_Utils_Media::getPluginsUrl(true)
+    && STEPHINO_RPG_PRO_ROOT . '/wp-rpg-pro.php' === $GLOBALS['last_plugins_url_file'],
+    'PRO plugin URL did not resolve from the renamed companion directory');
 $config = reloadConfig();
 check(15 === count($config->buildings()->getAll()), 'Default configuration did not load');
 check(is_file(Stephino_Rpg_Utils_Themes::getActive()->getFilePath('img/ui/512.png')), 'Default assets no longer resolve');

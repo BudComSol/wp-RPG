@@ -238,8 +238,8 @@ class Stephino_Rpg_Utils_Media {
         return $proVersion
             ? plugins_url('', (defined('STEPHINO_RPG_PRO_ROOT')
                 ? STEPHINO_RPG_PRO_ROOT
-                : dirname(STEPHINO_RPG_ROOT) . '/' . Stephino_Rpg::PLUGIN_SLUG . '-pro'
-            ) . '/stephino-rpg-pro.php')
+                : dirname(STEPHINO_RPG_ROOT) . '/' . Stephino_Rpg::PLUGIN_SLUG_PRO
+            ) . '/' . Stephino_Rpg::PLUGIN_SLUG_PRO . '.php')
             : self::$_cachePluginsUrl;
     }
     
