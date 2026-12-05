@@ -1,4 +1,4 @@
-# WP RPG
+# wp-RPG
 
 <p align="center">
     <a href="https://www.youtube.com/watch?v=KABh8CwpSM4">
