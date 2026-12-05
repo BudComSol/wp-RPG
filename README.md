@@ -83,7 +83,7 @@ You can also send announcements to your players; MarkDown syntax is enabled.
 You can enable microtransactions using PayPal and start monetizing your game.
 
 ### Installing the companion
-Install the updated base plugin, then copy `wp-rpg-pro/` into `wp-content/plugins/` as a separate plugin and activate **wp-RPG PRO**. Keep both plugins active. The companion persists Game Mechanics settings and translations, enables themes and media support, and supplies the PayPal HTTP integration. See `wp-rpg-pro/readme.txt` for installation, data-retention and payment setup details.
+Install the updated base plugin, then install the separate [wp-RPG PRO companion plugin](https://github.com/BudComSol/wp-RPG-PRO-plugin) and activate **wp-RPG PRO**. Keep both plugins active. The companion persists Game Mechanics settings and translations, enables themes and media support, and supplies the PayPal HTTP integration. See the companion repository's `readme.txt` for installation, data-retention and payment setup details.
 
 ### Audio Experience (PRO)
 The companion unlocks audio playback but does not bundle commercial audio. Supply your own licensed `.mp3` and `.webm` assets in a custom game theme to control game music and ambiance.
