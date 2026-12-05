@@ -10,7 +10,7 @@ Host a stunning browser-based multiplayer RPG (Role-Playing Game) for the first 
 
 ## Description
 
-WP RPG is a browser-based multi-player strategy role-playing game.
+wp-RPG is a browser-based multi-player strategy role-playing game.
 
 The main goal is to expand your empire and complete research activities in order to uncover the history of your species.
 
@@ -83,7 +83,7 @@ You can also send announcements to your players; MarkDown syntax is enabled.
 You can enable microtransactions using PayPal and start monetizing your game.
 
 ### Installing the companion
-Install the updated base plugin, then copy `stephino-rpg-pro/` into `wp-content/plugins/` as a separate plugin and activate **WP RPG PRO**. Keep both plugins active. The companion persists Game Mechanics settings and translations, enables themes and media support, and supplies the PayPal HTTP integration. See `stephino-rpg-pro/readme.txt` for installation, data-retention and payment setup details.
+Install the updated base plugin, then copy `stephino-rpg-pro/` into `wp-content/plugins/` as a separate plugin and activate **wp-RPG PRO**. Keep both plugins active. The companion persists Game Mechanics settings and translations, enables themes and media support, and supplies the PayPal HTTP integration. See `stephino-rpg-pro/readme.txt` for installation, data-retention and payment setup details.
 
 ### Audio Experience (PRO)
 The companion unlocks audio playback but does not bundle commercial audio. Supply your own licensed `.mp3` and `.webm` assets in a custom game theme to control game music and ambiance.
@@ -110,5 +110,5 @@ The Codex is also available to learn more about how the game works (**Settings**
 You can also click on the question mark (?) symbols to learn more.
 
 #### How do I embed this?
-You can use either the **[stephino-rpg]** shortcode or the **WP RPG** Gutenberg block anywhere you want.
+You can use either the **[stephino-rpg]** shortcode or the **wp-RPG** Gutenberg block anywhere you want.
 Unauthenticated players will be greeted with a login page.
