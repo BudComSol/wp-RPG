@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name: WP RPG PRO
- * Description: Configuration persistence, custom themes, audio support and PayPal payments for WP RPG.
+ * Plugin Name: wp-RPG PRO
+ * Description: Configuration persistence, custom themes, audio support and PayPal payments for wp-RPG.
  * Version: 0.2.1
  * Author: BudComSol
  * Text Domain: stephino-rpg

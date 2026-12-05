@@ -3,7 +3,7 @@
 /**
  * The first-ever Multi-Player Online Role-Playing Game for WordPress!
  *
- * Plugin Name: WP RPG
+ * Plugin Name: wp-RPG
  * Description: Host a stunning browser-based multiplayer RPG (Role-Playing Game) for the first time ever on WordPress
  * Author:      BudComSol
  * Author URI:  https://github.com/BudComSol
