@@ -232,7 +232,7 @@ class Stephino_Rpg_Utils_Media {
     public static function getPluginsUrl($proVersion = false) {
         // Cache check
         if (null === self::$_cachePluginsUrl) {
-            self::$_cachePluginsUrl = plugins_url('', STEPHINO_RPG_ROOT . '/stephino-rpg.php');
+            self::$_cachePluginsUrl = plugins_url('', STEPHINO_RPG_ROOT . '/wp-rpg.php');
         }
         
         return $proVersion

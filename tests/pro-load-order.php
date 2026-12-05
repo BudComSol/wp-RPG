@@ -7,7 +7,7 @@ $GLOBALS['actions'] = array();
 function add_action($name, $callback, $priority = 10) { $GLOBALS['actions'][$name][$priority][] = $callback; }
 class Stephino_Rpg_WordPress { public static function init() {} }
 
-$base = dirname(__DIR__) . '/stephino-rpg.php';
+$base = dirname(__DIR__) . '/wp-rpg.php';
 $pro = $proRoot . '/wp-rpg-pro.php';
 $mode = isset($argv[1]) ? $argv[1] : 'base-first';
 if ('base-first' === $mode) {
