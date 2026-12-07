@@ -5,7 +5,7 @@ Donate link: https://gum.co/stephino-rpg
 Tags: game, games, rpg, fun, competition, platformer, pwa, strategy, gutenberg
 Requires at least: 5.0
 Tested up to: 5.8
-Requires PHP: 5.6
+Requires PHP: 8.1
 Stable tag: trunk
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
@@ -189,7 +189,7 @@ The most requested feature gets implemented in the next release (usually).
   * Language selection is now bound to the game, leaving your site language settings intact
   * Improved DB queries debugging
   * Improved media handler performance
-  * Compatible with PHP version 5.6.4+
+  * Compatible with PHP version 8.1+
   * Added `gift-to-all (gold|gem|research) {resource value}` CLI command to send gifts to all your players
 * Bug fixes
   * Fixed tutorial issues

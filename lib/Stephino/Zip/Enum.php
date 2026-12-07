@@ -210,7 +210,7 @@ class Stephino_Zip_Enum implements JsonSerializable {
      * @link http://php.net/manual/en/jsonserializable.jsonserialize.php
      * @psalm-pure
      */
-    public function jsonSerialize() {
+    public function jsonSerialize(): mixed {
         return $this->getValue();
     }
 }
