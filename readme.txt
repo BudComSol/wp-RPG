@@ -1,8 +1,8 @@
-=== WP RPG (Game) ===
-Contributors: stephino
-Plugin link: https://stephino.com
-Donate link: https://gum.co/stephino-rpg
-Tags: game, games, rpg, fun, competition, platformer, pwa, strategy, gutenberg
+=== wp-RPG (Game) ===
+Contributors: BudComSol - stephino
+Plugin link: https://w-rpg.com
+
+Tags: game, games, rpg, mmorpg, competition, platformer, pwa, strategy, gutenberg
 Requires at least: 5.0
 Tested up to: 5.8
 Requires PHP: 8.1
