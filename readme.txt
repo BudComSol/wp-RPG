@@ -3,8 +3,8 @@ Contributors: BudComSol - stephino
 Plugin link: https://w-rpg.com
 
 Tags: game, games, rpg, mmorpg, competition, platformer, pwa, strategy, gutenberg
-Requires at least: 5.0
-Tested up to: 5.8
+Requires at least: 7.1.5
+Tested up to: 7.1.5
 Requires PHP: 8.1
 Stable tag: trunk
 License: GPLv3
@@ -432,7 +432,7 @@ The most requested feature gets implemented in the next release (usually).
   * Added Gutenberg Game Block
   * Added [stephino-rpg] shortcode
 * Additional changes
-  * Requires at least WordPress 5.0+
+  * Initially required WordPress 5.0+
   * Removed link to WordPress profile
   * Added password changer to in-game profile
 
