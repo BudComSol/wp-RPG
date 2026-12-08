@@ -21,7 +21,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
 
     $tutorialName = null !== $tutorialConfig
         ? $tutorialConfig->getName(true)
-        : esc_html__('Unknown', 'stephino-rpg');
+        : esc_html__('Unknown', 'wp-rpg');
 
     $resourcesList = null !== $tutorialConfig
         ? array(
@@ -38,10 +38,10 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
 ?>
     <div class="row justify-content-center">
         <div class="col-12">
-            <?php echo esc_html__('Congratulations!', 'stephino-rpg');?>
+            <?php echo esc_html__('Congratulations!', 'wp-rpg');?>
             <?php 
                 echo sprintf(
-                    esc_html__('For reaching step %s of the tutorial, you have received', 'stephino-rpg'),
+                    esc_html__('For reaching step %s of the tutorial, you have received', 'wp-rpg'),
                     '<b>' . intval($tutorialConfigId) . '</b> (<i>' . $tutorialName . '</i>)'
                 );
             ?>

@@ -39,7 +39,7 @@ class Stephino_Rpg_Renderer_Ajax_Html {
         // Set the title
         add_filter('document_title_parts', function($title) use ($viewName) {
             $title['title'] = Stephino_Rpg_Utils_Lingo::getGameName() 
-                . (Stephino_Rpg_Renderer_Ajax::VIEW_PWA == $viewName ? ' - ' . esc_html__('Offline', 'stephino-rpg') : '');
+                . (Stephino_Rpg_Renderer_Ajax::VIEW_PWA == $viewName ? ' - ' . esc_html__('Offline', 'wp-rpg') : '');
             return $title;
         });
         
@@ -81,7 +81,7 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                         
                         // Island not found
                         if (null === Stephino_Rpg_Db::get()->tableIslands()->getById($islandId)) {
-                            throw new Exception(__('Invalid coordinates', 'stephino-rpg'));
+                            throw new Exception(__('Invalid coordinates', 'wp-rpg'));
                         }
                         
                         // Found an island at coordinates, stop here
@@ -117,7 +117,7 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                 if (null === $islandData = Stephino_Rpg_Db::get()->tableIslands()->getById($viewData)) {
                     throw new Exception(
                         sprintf(
-                            __('Invalid ID (%s)', 'stephino-rpg'),
+                            __('Invalid ID (%s)', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                         )
                     );
@@ -154,7 +154,7 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                 if (null === $cityData) {
                     throw new Exception(
                         sprintf(
-                            __('Invalid ID (%s)', 'stephino-rpg'),
+                            __('Invalid ID (%s)', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigCityName()
                         )
                     );
@@ -162,7 +162,7 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                 
                 // Does not belong to us
                 if ($cityData[Stephino_Rpg_Db_Table_Cities::COL_CITY_USER_ID] != $userId) {
-                    throw new Exception(__('You can only visit our own empire', 'stephino-rpg'));
+                    throw new Exception(__('You can only visit our own empire', 'wp-rpg'));
                 }
                 
                 // Set the city animation identifier
@@ -355,40 +355,40 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                     'is_pro'         => Stephino_Rpg::get()->isPro(),
                     'ptf_size'       => Stephino_Rpg_Db::get()->modelPtfs()->getViewBox(),
                     'i18n'           => array(
-                        'city_workers_updated' => esc_html__('Updated workers', 'stephino-rpg'),
-                        'ajax_timeout'         => esc_html__('Request timed out. Please try again later.', 'stephino-rpg'),
-                        'ajax_no_net_title'    => esc_html__('No Internet', 'stephino-rpg'),
-                        'ajax_no_net_content'  => esc_html__('Please check your Internet connection and try again!', 'stephino-rpg'),
-                        'console_help'         => esc_html__('Type "%s" to list all available commands', 'stephino-rpg'),
-                        'console_hint'         => esc_html__('Type a command and press Enter', 'stephino-rpg'),
-                        'chat_hint'            => esc_html__('Type and press Enter', 'stephino-rpg'),
-                        'chat_title'           => esc_html__('Chat Room', 'stephino-rpg'),
-                        'chat_welcome'         => esc_html__('Welcome to our chat room!', 'stephino-rpg'),
-                        'chat_discord'         => esc_html__('For more features and feedback, please visit %s', 'stephino-rpg'),
-                        'paypal_validating'    => esc_html__('Validating payment...', 'stephino-rpg'),
-                        'paypal_preparing'     => esc_html__('Preparing payment...', 'stephino-rpg'),
-                        'pwa_installed'        => esc_html__('App installed successfully!', 'stephino-rpg'),
-                        'tutorial_step'        => esc_html__('Step', 'stephino-rpg'),
-                        'msg_diplomacy'        => esc_html__('Diplomacy', 'stephino-rpg'),
-                        'msg_economy'          => esc_html__('Economy', 'stephino-rpg'),
-                        'msg_military'         => esc_html__('Military', 'stephino-rpg'),
-                        'msg_research'         => esc_html__('Research', 'stephino-rpg'),
-                        'msg_close'            => esc_html__('Close message', 'stephino-rpg'),
-                        'nav_prev'             => esc_html__('Previous', 'stephino-rpg'),
-                        'nav_next'             => esc_html__('Next', 'stephino-rpg'),
-                        'acc_del_toast'        => esc_html__('Sorry to see you go!', 'stephino-rpg'),
-                        'acc_del_confirm'      => esc_html__('Please type "%s" to continue. This action is permanent and irreversible!', 'stephino-rpg'),
-                        'acc_logout'           => esc_html__('See you soon!', 'stephino-rpg'),
-                        'modal_loading'        => esc_html__('Loading...', 'stephino-rpg'),
-                        'modal_error'          => esc_html__('Error', 'stephino-rpg'),
-                        'formula_constant'     => esc_html__('Constant', 'stephino-rpg'),
-                        'formula_no_change'    => esc_html__('No change', 'stephino-rpg'),
-                        'formula_linear'       => esc_html__('Linear', 'stephino-rpg'),
-                        'formula_linear_inv'   => esc_html__('Linear multiplicative inverse', 'stephino-rpg'),
-                        'formula_quad'         => esc_html__('Quadratic', 'stephino-rpg'),
-                        'formula_quad_inv'     => esc_html__('Quadratic multiplicative inverse', 'stephino-rpg'),
-                        'formula_exp'          => esc_html__('Exponential', 'stephino-rpg'),
-                        'formula_exp_inv'      => esc_html__('Exponential multiplicative inverse', 'stephino-rpg'),
+                        'city_workers_updated' => esc_html__('Updated workers', 'wp-rpg'),
+                        'ajax_timeout'         => esc_html__('Request timed out. Please try again later.', 'wp-rpg'),
+                        'ajax_no_net_title'    => esc_html__('No Internet', 'wp-rpg'),
+                        'ajax_no_net_content'  => esc_html__('Please check your Internet connection and try again!', 'wp-rpg'),
+                        'console_help'         => esc_html__('Type "%s" to list all available commands', 'wp-rpg'),
+                        'console_hint'         => esc_html__('Type a command and press Enter', 'wp-rpg'),
+                        'chat_hint'            => esc_html__('Type and press Enter', 'wp-rpg'),
+                        'chat_title'           => esc_html__('Chat Room', 'wp-rpg'),
+                        'chat_welcome'         => esc_html__('Welcome to our chat room!', 'wp-rpg'),
+                        'chat_discord'         => esc_html__('For more features and feedback, please visit %s', 'wp-rpg'),
+                        'paypal_validating'    => esc_html__('Validating payment...', 'wp-rpg'),
+                        'paypal_preparing'     => esc_html__('Preparing payment...', 'wp-rpg'),
+                        'pwa_installed'        => esc_html__('App installed successfully!', 'wp-rpg'),
+                        'tutorial_step'        => esc_html__('Step', 'wp-rpg'),
+                        'msg_diplomacy'        => esc_html__('Diplomacy', 'wp-rpg'),
+                        'msg_economy'          => esc_html__('Economy', 'wp-rpg'),
+                        'msg_military'         => esc_html__('Military', 'wp-rpg'),
+                        'msg_research'         => esc_html__('Research', 'wp-rpg'),
+                        'msg_close'            => esc_html__('Close message', 'wp-rpg'),
+                        'nav_prev'             => esc_html__('Previous', 'wp-rpg'),
+                        'nav_next'             => esc_html__('Next', 'wp-rpg'),
+                        'acc_del_toast'        => esc_html__('Sorry to see you go!', 'wp-rpg'),
+                        'acc_del_confirm'      => esc_html__('Please type "%s" to continue. This action is permanent and irreversible!', 'wp-rpg'),
+                        'acc_logout'           => esc_html__('See you soon!', 'wp-rpg'),
+                        'modal_loading'        => esc_html__('Loading...', 'wp-rpg'),
+                        'modal_error'          => esc_html__('Error', 'wp-rpg'),
+                        'formula_constant'     => esc_html__('Constant', 'wp-rpg'),
+                        'formula_no_change'    => esc_html__('No change', 'wp-rpg'),
+                        'formula_linear'       => esc_html__('Linear', 'wp-rpg'),
+                        'formula_linear_inv'   => esc_html__('Linear multiplicative inverse', 'wp-rpg'),
+                        'formula_quad'         => esc_html__('Quadratic', 'wp-rpg'),
+                        'formula_quad_inv'     => esc_html__('Quadratic multiplicative inverse', 'wp-rpg'),
+                        'formula_exp'          => esc_html__('Exponential', 'wp-rpg'),
+                        'formula_exp_inv'      => esc_html__('Exponential multiplicative inverse', 'wp-rpg'),
                     )
                 )) . ';',
             'before'
@@ -402,11 +402,11 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                 'document.addEventListener(\'DOMContentLoaded\', function() {'
                     . 'window.setTimeout(function() {window.location.reload();}, 7500);'
                     . 'stephino_rpg_tools && stephino_rpg_tools.toast.show(' 
-                        . json_encode(esc_html__('Internet connection lost', 'stephino-rpg')) 
+                        . json_encode(esc_html__('Internet connection lost', 'wp-rpg'))
                     . ', false);'
                     . 'window.setTimeout(function() {'
                         . 'stephino_rpg_tools && stephino_rpg_tools.toast.show('
-                            . json_encode(esc_html__('Retrying in 3 seconds...', 'stephino-rpg')) 
+                            . json_encode(esc_html__('Retrying in 3 seconds...', 'wp-rpg'))
                         . ', false);}'
                     . ', 4500);'
                 . '});'

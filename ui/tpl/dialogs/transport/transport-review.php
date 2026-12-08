@@ -23,13 +23,13 @@
     data-range-max="<?php echo $transporterCapacity;?>">
     <div class="col-12">
         <h5>
-            <?php echo esc_html__('Transport from', 'stephino-rpg');?>
+            <?php echo esc_html__('Transport from', 'wp-rpg');?>
             <span
                 data-click="dialog"
                 data-click-args="dialogCityInfo,<?php echo $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
                 <?php echo Stephino_Rpg_Utils_Lingo::getCityName($cityData);?>
             </span>
-            <?php echo esc_html__('to', 'stephino-rpg');?>
+            <?php echo esc_html__('to', 'wp-rpg');?>
             <span
                 data-click="dialog"
                 data-click-args="dialogCityInfo,<?php echo $destinationCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
@@ -45,7 +45,7 @@
         ?>
             <div class="col-12 text-center">
                 <div class="res res-time">
-                    <div class="icon" data-html="true" title="<?php echo esc_attr__('Travel time', 'stephino-rpg');?>"></div>
+                    <div class="icon" data-html="true" title="<?php echo esc_attr__('Travel time', 'wp-rpg');?>"></div>
                     <span
                         data-html="true" 
                         title="<?php echo Stephino_Rpg_Utils_Lingo::secondsHR($convoyTravelTime);?>">
@@ -152,7 +152,7 @@
             <div class="col-12 col-lg-9">
                 <div 
                     data-role="cargo-preview-bar"
-                    title="<?php echo esc_attr__('Total cargo', 'stephino-rpg');?>" 
+                    title="<?php echo esc_attr__('Total cargo', 'wp-rpg');?>"
                     data-effect="staticBar" 
                     data-effect-args="0,<?php echo $transporterCapacity;?>">
                 </div>
@@ -171,7 +171,7 @@
             class="btn w-100 btn-warning d-none"
             data-click="cityTransportButton"
             data-click-args="<?php echo $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID];?>,<?php echo $destinationCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
-            <span><?php echo esc_html__('Send goods', 'stephino-rpg');?></span>
+            <span><?php echo esc_html__('Send goods', 'wp-rpg');?></span>
         </button>
     </div>
 </div>

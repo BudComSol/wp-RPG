@@ -41,7 +41,7 @@
 ?>
     <div class="row">
         <div class="col-12">
-            <h5><span><?php echo esc_html__('Requirements', 'stephino-rpg');?></span></h5>
+            <h5><span><?php echo esc_html__('Requirements', 'wp-rpg');?></span></h5>
         </div>
         <div class="col-12 mb-2 text-center">
             <?php if (null !== $requirements[Stephino_Rpg_Config_Building::KEY][0]):?>
@@ -69,7 +69,7 @@
                         <?php echo $requirements[Stephino_Rpg_Config_Building::KEY][0]->getName(true);?>
                     </span>
                     <?php if (null !== $requirements[Stephino_Rpg_Config_Building::KEY][1]):?>
-                        <?php echo esc_html__('level', 'stephino-rpg');?> <b><?php echo $requirements[Stephino_Rpg_Config_Building::KEY][1];?></b>
+                        <?php echo esc_html__('level', 'wp-rpg');?> <b><?php echo $requirements[Stephino_Rpg_Config_Building::KEY][1];?></b>
                     <?php endif;?>
                 </span>
             <?php endif;?>
@@ -98,7 +98,7 @@
                         <?php echo $requirements[Stephino_Rpg_Config_ResearchField::KEY][0]->getName(true);?>
                     </span>
                     <?php if (null !== $requirements[Stephino_Rpg_Config_ResearchField::KEY][1]):?>
-                        <?php echo esc_html__('level', 'stephino-rpg');?> <b><?php echo $requirements[Stephino_Rpg_Config_ResearchField::KEY][1];?></b>
+                        <?php echo esc_html__('level', 'wp-rpg');?> <b><?php echo $requirements[Stephino_Rpg_Config_ResearchField::KEY][1];?></b>
                     <?php endif;?>
                 </span>
             <?php endif;?>

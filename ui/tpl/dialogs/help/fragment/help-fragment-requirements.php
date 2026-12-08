@@ -15,7 +15,7 @@
 ?>
 <?php if (null !== $configObject->getRequiredBuilding() || null !== $configObject->getRequiredResearchField()): ?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Requirements', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Requirements', 'wp-rpg');?></span></h6>
         <?php if (null !== $configObject->getRequiredBuilding()):?>
             <span class="badge badge-primary">
                 <span 
@@ -23,7 +23,7 @@
                     data-effect-args="<?php echo $configObject->getRequiredBuilding()->keyCollection();?>,<?php echo $configObject->getRequiredBuilding()->getId();?>">
                     <?php echo $configObject->getRequiredBuilding()->getName(true);?>
                 </span>
-                <?php echo esc_html__('level', 'stephino-rpg');?> <b><?php echo $configObject->getRequiredBuildingLevel();?></b>
+                <?php echo esc_html__('level', 'wp-rpg');?> <b><?php echo $configObject->getRequiredBuildingLevel();?></b>
             </span>
         <?php endif;?>
         <?php if (null !== $configObject->getRequiredResearchField()):?>

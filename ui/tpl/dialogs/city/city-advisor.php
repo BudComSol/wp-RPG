@@ -30,11 +30,11 @@
             <div class="label item-level-number">
                 <span>
                     <?php if ($cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_IS_CAPITAL]):?>
-                        <?php echo esc_html__('Metropolis', 'stephino-rpg');?>
+                        <?php echo esc_html__('Metropolis', 'wp-rpg');?>
                     <?php else:?>
                         <?php echo Stephino_Rpg_Config::get()->core()->getConfigCityName(true);?>
                     <?php endif;?>
-                    <?php echo esc_html__('level', 'stephino-rpg');?> <b><?php echo ($cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_LEVEL]);?></b>
+                    <?php echo esc_html__('level', 'wp-rpg');?> <b><?php echo ($cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_LEVEL]);?></b>
                 </span>
             </div>
         <?php endif;?>
@@ -52,7 +52,7 @@
             <button 
                 class="btn btn-default" 
                 data-click="cityMoveCapitalPreviewButton">
-                <span><?php echo esc_html__('Move metropolis here', 'stephino-rpg');?></span>
+                <span><?php echo esc_html__('Move metropolis here', 'wp-rpg');?></span>
             </button>
         <?php endif;?>
     </div>
@@ -67,19 +67,19 @@
         // The object can only be a Building or a Research Field
         if ($unlockObject instanceof Stephino_Rpg_Config_Building) {
             $title = $unlockQueued 
-                ? esc_html__('Under construction', 'stephino-rpg') 
+                ? esc_html__('Under construction', 'wp-rpg')
                 : (
                     0 === $unlockCurrentLevel 
-                        ? esc_html__('Build', 'stephino-rpg') 
-                        : esc_html__('Upgrade', 'stephino-rpg')
+                        ? esc_html__('Build', 'wp-rpg')
+                        : esc_html__('Upgrade', 'wp-rpg')
                 );
         } else {
             if (null !== $unlockObject->getResearchArea()) {
                 $title = $unlockQueued 
-                    ? esc_html__('Researching', 'stephino-rpg') 
-                    : esc_html__('Research', 'stephino-rpg');
+                    ? esc_html__('Researching', 'wp-rpg')
+                    : esc_html__('Research', 'wp-rpg');
             } else {
-                $title = esc_html__('Learn about', 'stephino-rpg');
+                $title = esc_html__('Learn about', 'wp-rpg');
             }
         }
         
@@ -87,7 +87,7 @@
         list($itemCardFn, $itemCardArgs) = Stephino_Rpg_Utils_Config::getItemCardAttributes($unlockObject, false, !$unlockQueued);
 ?>
     <div class="framed">
-        <h5><span><?php echo esc_html__('Upgrade Advisor', 'stephino-rpg');?></span></h5>
+        <h5><span><?php echo esc_html__('Upgrade Advisor', 'wp-rpg');?></span></h5>
         <div class="col-12 w-100">
             <div class="row justify-content-center align-items-center">
                 <div class="col-12 col-lg-3 text-center">
@@ -117,7 +117,7 @@
                         class="btn btn-default w-100" 
                         data-click="dialog"
                         data-click-args="dialogCityStages,<?php echo $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
-                        <span><?php echo esc_html__('View progress', 'stephino-rpg');?></span>
+                        <span><?php echo esc_html__('View progress', 'wp-rpg');?></span>
                     </button>
                 </div>
             </div>
@@ -130,7 +130,7 @@
                 class="btn btn-default w-100" 
                 data-click="dialog"
                 data-click-args="dialogCityStages,<?php echo $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
-                <span><?php echo esc_html__('View progress', 'stephino-rpg');?></span>
+                <span><?php echo esc_html__('View progress', 'wp-rpg');?></span>
             </button>
         </div>
     </div>

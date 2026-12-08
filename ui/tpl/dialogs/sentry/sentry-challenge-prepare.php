@@ -70,11 +70,11 @@ $sentryYield = Stephino_Rpg_Db::get()->modelSentries()->getYield($successRate);
                 </div>
             <?php endforeach;?>
             <div class="col-12 text-center mb-2">
-                <?php echo esc_html__('Chance of success', 'stephino-rpg');?>: <b><?php echo number_format($successRate, 2);?>%</b>,
+                <?php echo esc_html__('Chance of success', 'wp-rpg');?>: <b><?php echo number_format($successRate, 2);?>%</b>,
                 <span 
                     data-effect="help"
                     data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_SENTRIES;?>">
-                    <?php echo esc_html__('Yield', 'stephino-rpg');?>: <b><?php echo number_format($sentryYield, 2);?>%</b>
+                    <?php echo esc_html__('Yield', 'wp-rpg');?>: <b><?php echo number_format($sentryYield, 2);?>%</b>
                 </span>
             </div>
         </div>
@@ -84,7 +84,7 @@ $sentryYield = Stephino_Rpg_Db::get()->modelSentries()->getYield($successRate);
     <h4>
         <div class="res res-<?php echo $sentryChallengeIcons[$sentryChallenge];?>">
             <div class="icon"></div>
-            <span><?php echo esc_html($sentryLabels[$sentryChallenge]);?> <?php echo esc_html__('level', 'stephino-rpg');?> <b><?php echo $sentryLevels[$sentryChallenge];?> &utrif;</b></span>
+            <span><?php echo esc_html($sentryLabels[$sentryChallenge]);?> <?php echo esc_html__('level', 'wp-rpg');?> <b><?php echo $sentryLevels[$sentryChallenge];?> &utrif;</b></span>
         </div>
     </h4>
     <?php 
@@ -115,10 +115,10 @@ $sentryYield = Stephino_Rpg_Db::get()->modelSentries()->getYield($successRate);
                 $productionTitle = $productionData[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM][1] > 0
                     ? (
                         isset($sentryLevels[Stephino_Rpg_Db_Model_Sentries::CHALLENGE_LOOTING]) 
-                            ? (esc_html__('Maximum loot', 'stephino-rpg') . ' &amp; ' . esc_html__('Challenge reward', 'stephino-rpg'))
-                            : esc_html__('Challenge reward', 'stephino-rpg')
+                            ? (esc_html__('Maximum loot', 'wp-rpg') . ' &amp; ' . esc_html__('Challenge reward', 'wp-rpg'))
+                            : esc_html__('Challenge reward', 'wp-rpg')
                     )
-                    : esc_html__('Maximum loot', 'stephino-rpg');
+                    : esc_html__('Maximum loot', 'wp-rpg');
                 $productionTitleHelp = false;
                 $productionHourly = false;
                 $productionHideZero = true;
@@ -142,7 +142,7 @@ $sentryYield = Stephino_Rpg_Db::get()->modelSentries()->getYield($successRate);
             );
 
             // Prepare the cost title
-            $costTitle = esc_html__('Cost of challenge', 'stephino-rpg');
+            $costTitle = esc_html__('Cost of challenge', 'wp-rpg');
             require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
                 Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_COSTS
             );
@@ -154,7 +154,7 @@ $sentryYield = Stephino_Rpg_Db::get()->modelSentries()->getYield($successRate);
                 class="btn btn-warning w-100"
                 data-click="sentryChallengeStart" 
                 data-click-args="<?php echo (int) $opponentData[Stephino_Rpg_Db_Table_Users::COL_ID];?>,<?php echo $sentryChallenge;?>">
-                <span><?php echo esc_html__('Fight', 'stephino-rpg');?> (<?php echo esc_html($sentryLabelsAction[$sentryChallenge]);?>)</span>
+                <span><?php echo esc_html__('Fight', 'wp-rpg');?> (<?php echo esc_html($sentryLabelsAction[$sentryChallenge]);?>)</span>
             </button>
         </div>
     <?php endif;?>

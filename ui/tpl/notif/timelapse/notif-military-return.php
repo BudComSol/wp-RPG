@@ -20,7 +20,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
     <div class="col-12">
         <?php 
             echo sprintf(
-                esc_html__('Army has returned to %s from attack on %s', 'stephino-rpg'),
+                esc_html__('Army has returned to %s from attack on %s', 'wp-rpg'),
                 '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                     . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                 . '</span>',
@@ -46,7 +46,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
             && is_array($payloadArray[Stephino_Rpg_TimeLapse_Convoys::PAYLOAD_RESOURCES])
             && count($payloadArray[Stephino_Rpg_TimeLapse_Convoys::PAYLOAD_RESOURCES])):?>
         <div class="col-12">
-            <h6 class="heading"><span><?php echo esc_html__('Loot', 'stephino-rpg');?></span></h6>
+            <h6 class="heading"><span><?php echo esc_html__('Loot', 'wp-rpg');?></span></h6>
         </div>
         <?php
             $resourcesList = $payloadArray[Stephino_Rpg_TimeLapse_Convoys::PAYLOAD_RESOURCES];

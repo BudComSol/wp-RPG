@@ -21,8 +21,8 @@
         <thead>
             <tr>
                 <th width="50">#</th>
-                <th width="150"><?php echo esc_html__('Name', 'stephino-rpg');?></th>
-                <th><?php echo esc_html__('Level', 'stephino-rpg');?></th>
+                <th width="150"><?php echo esc_html__('Name', 'wp-rpg');?></th>
+                <th><?php echo esc_html__('Level', 'wp-rpg');?></th>
                 <th><?php echo Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true);?></th>
                 <th width="150"><?php echo Stephino_Rpg_Config::get()->core()->getConfigIslandName(true);?></th>
             </tr>

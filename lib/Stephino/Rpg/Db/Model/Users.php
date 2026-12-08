@@ -74,7 +74,7 @@ class Stephino_Rpg_Db_Model_Users extends Stephino_Rpg_Db_Model {
             
             // Attempting to remove a Super Admin account
             if (Stephino_Rpg_Cache_User::get()->isGameAdmin($wpUserId)) {
-                throw new Exception(__('Super Admin accounts cannot be deleted', 'stephino-rpg'));
+                throw new Exception(__('Super Admin accounts cannot be deleted', 'wp-rpg'));
             }
         
             // Include required WordPress files

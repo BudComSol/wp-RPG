@@ -33,7 +33,7 @@ class Stephino_Rpg_Utils_Themes {
 
             // Get other themes
             $uploadDir = wp_upload_dir();
-            $themePaths = glob(rtrim($uploadDir['basedir'], '/\\') . '/' . Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/*', GLOB_ONLYDIR);
+            $themePaths = glob(rtrim($uploadDir['basedir'], '/\\') . '/' . Stephino_Rpg::LEGACY_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/*', GLOB_ONLYDIR);
 
             // Found our items
             if (is_array($themePaths)) {
@@ -151,7 +151,7 @@ class Stephino_Rpg_Utils_Themes {
         // Outside theme
         if (strlen($themeSlug) && Stephino_Rpg_Theme::THEME_DEFAULT !== $themeSlug) {
             $uploadDir = wp_upload_dir();
-            $result = rtrim($uploadDir['basedir'], '/\\') . '/' . Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $themeSlug . $pathTail;
+            $result = rtrim($uploadDir['basedir'], '/\\') . '/' . Stephino_Rpg::LEGACY_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $themeSlug . $pathTail;
         }
         
         return $result;
@@ -162,7 +162,7 @@ class Stephino_Rpg_Utils_Themes {
      */
     public static function purge() {
         try {
-            $themesDir = Stephino_Rpg_Utils_Folder::get()->baseDir() . '/' . Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES;
+            $themesDir = Stephino_Rpg_Utils_Folder::get()->baseDir() . '/' . Stephino_Rpg::LEGACY_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES;
             if (Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_dir($themesDir)) {
                 Stephino_Rpg_Utils_Folder::get()->fileSystem()->delete($themesDir, true);
             }

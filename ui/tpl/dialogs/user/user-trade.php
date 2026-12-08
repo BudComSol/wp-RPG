@@ -18,7 +18,7 @@
                 echo sprintf(
                     esc_html__(
                         'You have no %s to trade', 
-                        'stephino-rpg'
+                        'wp-rpg'
                     ),
                     '<b>' . esc_html(Stephino_Rpg_Config::get()->core()->getResourceGemName(true)) . '</b>'
                 );
@@ -30,7 +30,7 @@
                     class="btn btn-default w-100" 
                     data-click="dialog" 
                     data-click-args="dialogPremiumPackageList">
-                    <span><?php echo esc_html__('Buy', 'stephino-rpg');?> <b><?php echo $resInfoName;?></b></span>
+                    <span><?php echo esc_html__('Buy', 'wp-rpg');?> <b><?php echo $resInfoName;?></b></span>
                 </button>
             </div>
         <?php endif;?>
@@ -41,7 +41,7 @@
                     data-effect="help"
                     data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_RULES;?>">
                     <b>1.00</b> <?php echo htmlentities(Stephino_Rpg_Config::get()->core()->getResourceGemName(true));?>
-                    <?php echo esc_html__('to', 'stephino-rpg');?> 
+                    <?php echo esc_html__('to', 'wp-rpg');?>
                     <b><?php echo number_format($tradeRatio, 2);?></b> <?php echo htmlentities($tradeName);?>
                 </span>
             </h5>
@@ -77,7 +77,7 @@
                 data-click="userTrade"
                 data-click-args="<?php echo $tradeType;?>">
                 <span>
-                    <b><?php echo esc_html__('Buy', 'stephino-rpg');?></b>
+                    <b><?php echo esc_html__('Buy', 'wp-rpg');?></b>
                     <span data-role="preview-<?php echo $tradeType;?>">0</span> 
                     <?php echo htmlentities($tradeName);?>
                 </span>

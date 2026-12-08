@@ -18,7 +18,7 @@ if (!isset($costData)) {
     $costData = Stephino_Rpg_Renderer_Ajax_Action::getCostData($configObject);
 }
 if (!isset($costTitle)) {
-    $costTitle = esc_html__('Costs', 'stephino-rpg');
+    $costTitle = esc_html__('Costs', 'wp-rpg');
 }
 ?>
 <?php if (is_array($costData) && count($costData) || (is_callable(array($configObject, 'getCostTime')) && $configObject->getCostTime() > 0)):?>

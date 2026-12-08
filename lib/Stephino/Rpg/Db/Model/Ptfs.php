@@ -63,14 +63,14 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
     public function create($userId) {
         $userId = abs((int) $userId);
         if (0 === $userId) {
-            throw new Exception(__('Invalid author ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid author ID', 'wp-rpg'));
         }
         
         // Player authorship limits
         if (!Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_MOD_PTFS)) {
             // Not allowed to create mini-games
             if (0 === Stephino_Rpg_Config::get()->core()->getPtfAuthorLimit()) {
-                throw new Exception(__('You cannot create games', 'stephino-rpg'));
+                throw new Exception(__('You cannot create games', 'wp-rpg'));
             }
 
             // Total platformers limit
@@ -78,7 +78,7 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
                 ->tablePtfs()
                 ->getByUserId($userId);
             if (count($authorPlatformers) >= Stephino_Rpg_Config::get()->core()->getPtfAuthorLimit()) {
-                throw new Exception(__('You cannot create more games', 'stephino-rpg'));
+                throw new Exception(__('You cannot create more games', 'wp-rpg'));
             }
         }
         
@@ -168,7 +168,7 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
                 // Never played the game
                 if (!isset($ptfData[$ptfId])) {
                     if(!$ptfStart) {
-                        throw new Exception(__('Cannot finish this game', 'stephino-rpg'));
+                        throw new Exception(__('Cannot finish this game', 'wp-rpg'));
                     }
                     
                     // Start a new play
@@ -327,19 +327,19 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
             || !isset($ptfDef[self::PTF_DEF_VERSION])
             || !isset($ptfDef[self::PTF_DEF_WIDTH])
             || !isset($ptfDef[self::PTF_DEF_HEIGHT])) {
-            throw new Exception(__('Incomplete definition', 'stephino-rpg'));
+            throw new Exception(__('Incomplete definition', 'wp-rpg'));
         }
 
         // Validate platformer name
         $preDefPtfName = trim(preg_replace('%[^\w\- ]+%i', '', $ptfDef[self::PTF_DEF_NAME]));
         if (strlen($preDefPtfName) < 3 || strlen($preDefPtfName) > 64) {
-            throw new Exception(__('Name must be between 3 and 64 characters long', 'stephino-rpg'));
+            throw new Exception(__('Name must be between 3 and 64 characters long', 'wp-rpg'));
         }
 
         // Validate version
         $preDefPtfVersion = abs((int) $ptfDef[self::PTF_DEF_VERSION]);
         if ($preDefPtfVersion < 1) {
-            throw new Exception(__('Version must be greater than 1', 'stephino-rpg'));
+            throw new Exception(__('Version must be greater than 1', 'wp-rpg'));
         }
 
         // Validate width
@@ -347,7 +347,7 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
         if ($preDefPtfWidth < self::PTF_MIN_WIDTH) {
             throw new Exception(
                 sprintf(
-                    __('Width must be greater than %d', 'stephino-rpg'),
+                    __('Width must be greater than %d', 'wp-rpg'),
                     self::PTF_MIN_WIDTH
                 )
             );
@@ -358,7 +358,7 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
         if ($preDefPtfHeight < self::PTF_MIN_HEIGHT) {
             throw new Exception(
                 sprintf(
-                    __('Height must be greater than %d', 'stephino-rpg'),
+                    __('Height must be greater than %d', 'wp-rpg'),
                     self::PTF_MIN_HEIGHT
                 )
             );
@@ -366,7 +366,7 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
 
         // Validate the tile data
         if (!is_array($tileSetC)) {
-            throw new Exception(__('Invalid tile set data', 'stephino-rpg'));
+            throw new Exception(__('Invalid tile set data', 'wp-rpg'));
         }
         
         // Decompress the tile set
@@ -379,14 +379,14 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
         
         // No gate tile placed
         if ($checkGate && !in_array(20, $tileSetC)) {
-            throw new Exception(__('You must place at least one gate', 'stephino-rpg'));
+            throw new Exception(__('You must place at least one gate', 'wp-rpg'));
         }
 
         // Invalid number of pieces
         if (count($tileSetC) !== $preDefPtfWidth * $preDefPtfHeight) {
             throw new Exception(
                 sprintf(
-                    __('Invalid tile set size (%d instead of %d)', 'stephino-rpg'),
+                    __('Invalid tile set size (%d instead of %d)', 'wp-rpg'),
                     count($tileSetC),
                     $preDefPtfWidth * $preDefPtfHeight
                 )
@@ -543,24 +543,24 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
     public function getTileList() {
         return array(
             1 => array(
-                esc_html__('Void', 'stephino-rpg'),
-                esc_html__('An empty slot', 'stephino-rpg'),
+                esc_html__('Void', 'wp-rpg'),
+                esc_html__('An empty slot', 'wp-rpg'),
             ),
             8 => array(
-                esc_html__('Pipe', 'stephino-rpg'),
-                esc_html__('A solid structure to stand on', 'stephino-rpg')
+                esc_html__('Pipe', 'wp-rpg'),
+                esc_html__('A solid structure to stand on', 'wp-rpg')
             ),
             18 => array(
-                esc_html__('Crystal', 'stephino-rpg'),
-                esc_html__('A rare item that must be collected to open the gate', 'stephino-rpg')
+                esc_html__('Crystal', 'wp-rpg'),
+                esc_html__('A rare item that must be collected to open the gate', 'wp-rpg')
             ),
             19 => array(
-                esc_html__('Bomb', 'stephino-rpg'),
-                esc_html__('Instant death', 'stephino-rpg')
+                esc_html__('Bomb', 'wp-rpg'),
+                esc_html__('Instant death', 'wp-rpg')
             ),
             20 => array(
-                esc_html__('Gate', 'stephino-rpg'),
-                esc_html__('Escape the current level with your loot', 'stephino-rpg')
+                esc_html__('Gate', 'wp-rpg'),
+                esc_html__('Escape the current level with your loot', 'wp-rpg')
             ),
         );
     }
@@ -805,9 +805,9 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
      */
     public function getCategories() {
         return array(
-            Stephino_Rpg_Db_Table_Ptfs::COL_PTF_USER_ID       => __('Creator', 'stephino-rpg'),
-            Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED      => __('Popularity', 'stephino-rpg'),
-            Stephino_Rpg_Db_Table_Ptfs::COL_PTF_MODIFIED_TIME => __('Date', 'stephino-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::COL_PTF_USER_ID       => __('Creator', 'wp-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED      => __('Popularity', 'wp-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::COL_PTF_MODIFIED_TIME => __('Date', 'wp-rpg'),
         );
     }
     
@@ -819,19 +819,19 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
      */
     public function getReviewLabels($ptfReview = null) {
         $data = array(
-            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_PENDING                     => __('Pending', 'stephino-rpg'),
-            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED                    => __('Approved', 'stephino-rpg'),
-            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_TITLE_SPAM         => __('Rejected', 'stephino-rpg') 
-                . ': ' . __('Title', 'stephino-rpg') . ' / ' . __('Spam', 'stephino-rpg'),
-            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_TITLE_INVALID      => __('Rejected', 'stephino-rpg') 
-                . ': ' . __('Title', 'stephino-rpg') . ' / ' . __('Invalid', 'stephino-rpg'),
-            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_CONTENT_SPAM       => __('Rejected', 'stephino-rpg') 
-                . ': ' . __('Content', 'stephino-rpg') . ' / ' . __('Spam', 'stephino-rpg'),
-            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_CONTENT_TOO_EASY   => __('Rejected', 'stephino-rpg') 
-                . ': ' . __('Content', 'stephino-rpg') . ' / ' . __('Too easy', 'stephino-rpg'),
-            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_CONTENT_IMPOSSIBLE => __('Rejected', 'stephino-rpg') 
-                . ': ' . __('Content', 'stephino-rpg') . ' / ' . __('Impossible', 'stephino-rpg'),
-            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_SUSPENDED                   => __('Suspended', 'stephino-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_PENDING                     => __('Pending', 'wp-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED                    => __('Approved', 'wp-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_TITLE_SPAM         => __('Rejected', 'wp-rpg')
+                . ': ' . __('Title', 'wp-rpg') . ' / ' . __('Spam', 'wp-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_TITLE_INVALID      => __('Rejected', 'wp-rpg')
+                . ': ' . __('Title', 'wp-rpg') . ' / ' . __('Invalid', 'wp-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_CONTENT_SPAM       => __('Rejected', 'wp-rpg')
+                . ': ' . __('Content', 'wp-rpg') . ' / ' . __('Spam', 'wp-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_CONTENT_TOO_EASY   => __('Rejected', 'wp-rpg')
+                . ': ' . __('Content', 'wp-rpg') . ' / ' . __('Too easy', 'wp-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_REJECTED_CONTENT_IMPOSSIBLE => __('Rejected', 'wp-rpg')
+                . ': ' . __('Content', 'wp-rpg') . ' / ' . __('Impossible', 'wp-rpg'),
+            Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_SUSPENDED                   => __('Suspended', 'wp-rpg'),
         );
         
         // Found the label

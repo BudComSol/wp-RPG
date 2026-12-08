@@ -108,7 +108,7 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      * @return string
      */
     protected function _subjectNotifPtfAuthorReward() {
-        return __('Royalties', 'stephino-rpg');
+        return __('Royalties', 'wp-rpg');
     }
     
     /**
@@ -119,8 +119,8 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      */
     protected function _subjectNotifPtfReview($ptfReview = null) {
         return Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_PENDING == $ptfReview
-            ? __('Your game is under review', 'stephino-rpg')
-            : __('Your game was reviewed', 'stephino-rpg');
+            ? __('Your game is under review', 'wp-rpg')
+            : __('Your game was reviewed', 'wp-rpg');
     }
     
     /**
@@ -138,9 +138,9 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
         // Get the configuration name
         $premiumModifierName = null !== $premiumModifierConfig 
             ? $premiumModifierConfig->getName(true)
-            : __('Unknown premium modifier', 'stephino-rpg');
+            : __('Unknown premium modifier', 'wp-rpg');
         
-        return $premiumModifierName . ': ' . __('activated', 'stephino-rpg');
+        return $premiumModifierName . ': ' . __('activated', 'wp-rpg');
     }
     
     /**
@@ -158,9 +158,9 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
         // Get the configuration name
         $premiumPackageName = null !== $premiumPackageConfig
             ? $premiumPackageConfig->getName(true)
-            : __('Unknown premium package', 'stephino-rpg');
+            : __('Unknown premium package', 'wp-rpg');
         
-        return $premiumPackageName . ': ' . __('acquired', 'stephino-rpg');
+        return $premiumPackageName . ': ' . __('acquired', 'wp-rpg');
     }
     
     /**
@@ -169,7 +169,7 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      * @return string
      */
     protected function _subjectNotifTutorialRewards() {
-        return __('Tutorial reward', 'stephino-rpg');
+        return __('Tutorial reward', 'wp-rpg');
     }
     
     /**
@@ -179,8 +179,8 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      */
     protected function _subjectNotifUserGameMaster($gameMaster = false) {
         return $gameMaster
-            ? __('Promoted', 'stephino-rpg')
-            : __('Demoted', 'stephino-rpg');
+            ? __('Promoted', 'wp-rpg')
+            : __('Demoted', 'wp-rpg');
     }
     
     /**
@@ -198,9 +198,9 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
         // Get the configuration name
         $researchFieldName = null !== $reasearchFieldConfig
             ? $reasearchFieldConfig->getName(true)
-            : __('Unknown', 'stephino-rpg');
+            : __('Unknown', 'wp-rpg');
         
-        return $researchFieldName . ': ' . __('research complete', 'stephino-rpg');
+        return $researchFieldName . ': ' . __('research complete', 'wp-rpg');
     }
     
     /**
@@ -209,7 +209,7 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      * @param array[] $unlockObjects
      */
     protected function _subjectTimelapseNotifResearchUnlock($unlockObjects = array()) {
-        return _n('New item unlocked', 'New items unlocked', count($unlockObjects), 'stephino-rpg');
+        return _n('New item unlocked', 'New items unlocked', count($unlockObjects), 'wp-rpg');
     }
     
     /**
@@ -220,8 +220,8 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      */
     protected function _subjectTimelapseNotifEconomyTransport($transportReturned = true) {
         return $transportReturned
-            ? __('Transporter returned', 'stephino-rpg')
-            : __('Goods delivered', 'stephino-rpg');
+            ? __('Transporter returned', 'wp-rpg')
+            : __('Goods delivered', 'wp-rpg');
     }
     
     /**
@@ -239,9 +239,9 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
         // Get the configuration name
         $buildingName = null !== $buildingConfig
             ? $buildingConfig->getName(true)
-            : __('Unknown', 'stephino-rpg');
+            : __('Unknown', 'wp-rpg');
         
-        return $buildingName . ': ' . __('upgraded', 'stephino-rpg');
+        return $buildingName . ': ' . __('upgraded', 'wp-rpg');
     }
     
     /**
@@ -260,12 +260,12 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
         // Get the configuration name
         $entityName = null !== $entityConfig
             ? $entityConfig->getName(true)
-            : __('Unknown', 'stephino-rpg');
+            : __('Unknown', 'wp-rpg');
         
         return $entityName . ': ' . (
             Stephino_Rpg_Db_Table_Queues::ITEM_TYPE_UNIT === $entityType
-                ? __('recruited', 'stephino-rpg')
-                : __('built', 'stephino-rpg')
+                ? __('recruited', 'wp-rpg')
+                : __('built', 'wp-rpg')
         );
     }
     
@@ -279,35 +279,35 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
     protected function _subjectTimelapseNotifMilitaryAttack($attacker = false, $attackStatus = null) {
         switch ($attackStatus) {
             case Stephino_Rpg_TimeLapse_Convoys::ATTACK_DEFEAT_RETREAT: 
-                $result = __('Retreat', 'stephino-rpg');
+                $result = __('Retreat', 'wp-rpg');
                 break;
 
             case Stephino_Rpg_TimeLapse_Convoys::ATTACK_DEFEAT_CRUSHING: 
-                $result = __('Crushing Defeat', 'stephino-rpg');
+                $result = __('Crushing Defeat', 'wp-rpg');
                 break;
 
             case Stephino_Rpg_TimeLapse_Convoys::ATTACK_VICTORY_CRUSHING: 
-                $result = __('Crushing Victory', 'stephino-rpg');
+                $result = __('Crushing Victory', 'wp-rpg');
                 break;
 
             case Stephino_Rpg_TimeLapse_Convoys::ATTACK_DEFEAT_HEROIC: 
-                $result = __('Heroic Defeat', 'stephino-rpg');
+                $result = __('Heroic Defeat', 'wp-rpg');
                 break;
 
             case Stephino_Rpg_TimeLapse_Convoys::ATTACK_VICTORY_HEROIC: 
-                $result = __('Heroic Victory', 'stephino-rpg');
+                $result = __('Heroic Victory', 'wp-rpg');
                 break;
 
             case Stephino_Rpg_TimeLapse_Convoys::ATTACK_DEFEAT_BITTER: 
-                $result = __('Bitter Defeat', 'stephino-rpg');
+                $result = __('Bitter Defeat', 'wp-rpg');
                 break;
 
             case Stephino_Rpg_TimeLapse_Convoys::ATTACK_VICTORY_BITTER: 
-                $result = __('Bitter Victory', 'stephino-rpg');
+                $result = __('Bitter Victory', 'wp-rpg');
                 break;
             
             default: 
-                $result = __('Unknown', 'stephino-rpg');
+                $result = __('Unknown', 'wp-rpg');
         }
         
         return $result;
@@ -326,14 +326,14 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
     protected function _subjectTimelapseNotifMilitarySpy($transportReturned = false, $payloadArray = array(), $fromCityId = 0, $toCityId = 0, $currentUser = false) {
         if (!$transportReturned) {
             if ($currentUser && !is_array($payloadArray)) {
-                $result = __('We caught a spy', 'stephino-rpg');
+                $result = __('We caught a spy', 'wp-rpg');
             } else {
                 $result = is_array($payloadArray) 
-                    ? __('Spy mission successful', 'stephino-rpg') 
-                    : __('Spy mission failed', 'stephino-rpg');
+                    ? __('Spy mission successful', 'wp-rpg')
+                    : __('Spy mission failed', 'wp-rpg');
             }
         } else {
-            $result = __('Our spy has returned', 'stephino-rpg');
+            $result = __('Our spy has returned', 'wp-rpg');
         }
         
         return $result;
@@ -345,7 +345,7 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      * @return string
      */
     protected function _subjectTimelapseNotifMilitaryReturn() {
-        return __('Our troops have returned', 'stephino-rpg');
+        return __('Our troops have returned', 'wp-rpg');
     }
 
     /**
@@ -368,12 +368,12 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
         return Stephino_Rpg_Config::get()->core()->getConfigSentryName() . ': ' . (
             $sentryReturned
                 ? ($challengeSuccessful
-                    ? __('Attack successful', 'stephino-rpg')
-                    : __('Attack failed', 'stephino-rpg')
+                    ? __('Attack successful', 'wp-rpg')
+                    : __('Attack failed', 'wp-rpg')
                 )
                 : ($challengeSuccessful
-                    ? __('Defense failed', 'stephino-rpg')
-                    : __('Defense successful', 'stephino-rpg')
+                    ? __('Defense failed', 'wp-rpg')
+                    : __('Defense successful', 'wp-rpg')
                 )
             );
     }
@@ -384,7 +384,7 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      * @return string
      */
     protected function _subjectTimelapseNotifDiplomacyColony() {
-        return __('Colonization', 'stephino-rpg');
+        return __('Colonization', 'wp-rpg');
     }
     
     /**
@@ -393,7 +393,7 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      * @return string
      */
     protected function _subjectTimelapseNotifDiplomacyPremium() {
-        return __('Premium modifier expired', 'stephino-rpg');
+        return __('Premium modifier expired', 'wp-rpg');
     }
     
     /**
@@ -402,7 +402,7 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
      * @return string
      */
     protected function _subjectTimelapseNotifDiplomacyDiscovery() {
-        return __('Discovery', 'stephino-rpg');
+        return __('Discovery', 'wp-rpg');
     }
     
     /**
@@ -604,35 +604,35 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
         
         // Don't send to self
         if ($senderId == $recipientId) {
-            throw new Exception(__('You cannot contact yourself', 'stephino-rpg'));
+            throw new Exception(__('You cannot contact yourself', 'wp-rpg'));
         }
         
         // Validation
         if (!strlen($messageSubject)) {
-            throw new Exception(__('Message subject missing', 'stephino-rpg'));
+            throw new Exception(__('Message subject missing', 'wp-rpg'));
         }
         if (!strlen($messageContent)) {
-            throw new Exception(__('Message content missing', 'stephino-rpg'));
+            throw new Exception(__('Message content missing', 'wp-rpg'));
         }
         
         // Get the user information
         if (!is_array($recipientData = $this->getDb()->tableUsers()->getById($recipientId))) {
-            throw new Exception(__('Recipient not found', 'stephino-rpg'));
+            throw new Exception(__('Recipient not found', 'wp-rpg'));
         }
         
         // No robots
         if (!is_numeric($recipientData[Stephino_Rpg_Db_Table_Users::COL_USER_WP_ID])) {
-            throw new Exception(__('You cannot contact robots', 'stephino-rpg'));
+            throw new Exception(__('You cannot contact robots', 'wp-rpg'));
         }
         
         // Invalid player
         if (!is_array($senderInfo = $this->getDb()->tableUsers()->getById($senderId))) {
-            throw new Exception(__('Sender not found', 'stephino-rpg'));
+            throw new Exception(__('Sender not found', 'wp-rpg'));
         }
 
         // Get the recent messages count
         if ($this->getDb()->tableMessages()->getSentRecent($senderId) >= Stephino_Rpg_Config::get()->core()->getMessageDailyLimit()) {
-            throw new Exception(__('Daily message limit reached', 'stephino-rpg'));
+            throw new Exception(__('Daily message limit reached', 'wp-rpg'));
         }
         
         // Store the message verbatim (no i18n support for direct messages between players)
@@ -667,7 +667,7 @@ class Stephino_Rpg_Db_Model_Messages extends Stephino_Rpg_Db_Model {
         
         // Invalid template
         if (!in_array($notifTemplate, $this->_notifTemplates)) {
-            throw new Exception(__('Invalid notification template', 'stephino-rpg'));
+            throw new Exception(__('Invalid notification template', 'wp-rpg'));
         }
         
         // Sanitize notification data

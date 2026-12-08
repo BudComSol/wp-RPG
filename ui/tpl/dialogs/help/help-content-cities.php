@@ -22,14 +22,14 @@
     <div class="col-9">
         <div class="label government-level-number">
             <span>
-                <?php echo esc_html__('Level', 'stephino-rpg');?>
+                <?php echo esc_html__('Level', 'wp-rpg');?>
                 <input 
                     type="number" 
                     autocomplete="off"
                     min="1" 
                     value="1" 
                     data-role="poly-level" 
-                    title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'stephino-rpg');?>" 
+                    title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'wp-rpg');?>"
                     class="form-control" />
             </span>
         </div>
@@ -41,7 +41,7 @@
     );
 ?>
 <?php 
-    $costTitle = esc_html__('Metropolis change costs', 'stephino-rpg');
+    $costTitle = esc_html__('Metropolis change costs', 'wp-rpg');
     $costData = Stephino_Rpg_Renderer_Ajax_Action::getCostData($configObject);
     require Stephino_Rpg_Renderer_Ajax_Dialog_Help::dialogTemplatePath(
         Stephino_Rpg_Renderer_Ajax_Dialog_Help::TEMPLATE_FRAGMENT_COSTS
@@ -49,16 +49,16 @@
 ?>
 <?php if (!count($costData)):?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Metropolis embargo', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Metropolis embargo', 'wp-rpg');?></span></h6>
         <div class="row no-gutters w-100 mb-4">
             <p>
                 <?php 
                     echo sprintf(
-                        esc_html__('You may not choose this type of %s as your empire\'s metropolis', 'stephino-rpg'),
+                        esc_html__('You may not choose this type of %s as your empire\'s metropolis', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                     );
                 ?><br/>
-                <?php echo esc_html__('It may only be randomly delegated as your metropolis at the start of the game', 'stephino-rpg');?>
+                <?php echo esc_html__('It may only be randomly delegated as your metropolis at the start of the game', 'wp-rpg');?>
             </p>
         </div>
     </div>
@@ -67,7 +67,7 @@
     <h6 class="heading">
         <span><?php 
             echo sprintf(
-                esc_html__('Metrics: %s', 'stephino-rpg'),
+                esc_html__('Metrics: %s', 'wp-rpg'),
                 Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
             );
         ?></span>
@@ -78,7 +78,7 @@
             <span
                 data-html="true" 
                 data-placement="bottom">
-                <?php echo esc_html__('Maximum', 'stephino-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true);?></b>: 
+                <?php echo esc_html__('Maximum', 'wp-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true);?></b>:
                 <?php
                     // Prepare the arguments
                     $polynomialBase = $configObject->getMaxPopulation();
@@ -96,7 +96,7 @@
             <span
                 data-html="true" 
                 data-placement="bottom">
-                <?php echo esc_html__('Maximum', 'stephino-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getMetricStorageName(true);?></b>:
+                <?php echo esc_html__('Maximum', 'wp-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getMetricStorageName(true);?></b>:
                 <?php
                     // Prepare the arguments
                     $polynomialBase = $configObject->getMaxStorage();
@@ -114,7 +114,7 @@
             <span
                 data-html="true" 
                 data-placement="bottom">
-                <?php echo esc_html__('Baseline', 'stephino-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getMetricSatisfactionName(true);?></b>:
+                <?php echo esc_html__('Baseline', 'wp-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getMetricSatisfactionName(true);?></b>:
                 <?php
                     // Prepare the arguments
                     $polynomialBase = $configObject->getSatisfaction();

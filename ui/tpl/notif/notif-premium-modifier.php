@@ -21,7 +21,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
 
     $premiumModifierName = null !== $premiumModifierConfig 
         ? $premiumModifierConfig->getName()
-        : __('Unknown premium modifier', 'stephino-rpg');
+        : __('Unknown premium modifier', 'wp-rpg');
 
     $premiumModifierDuration = null !== $premiumModifierConfig
         ? $premiumModifierConfig->getDuration()
@@ -33,7 +33,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
             $i18nPremiumName = '<span data-effect="help" data-effect-args="' . Stephino_Rpg_Config_PremiumModifiers::KEY . ',' . abs((int) $premiumModifierConfigId) . '">'
                 . esc_html($premiumModifierName)
             . '</span>';
-            echo sprintf(esc_html__('You have just activated the %s premium modifier', 'stephino-rpg'), $i18nPremiumName);
+            echo sprintf(esc_html__('You have just activated the %s premium modifier', 'wp-rpg'), $i18nPremiumName);
         ?>
         <br/>
         <?php 
@@ -42,11 +42,11 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
                 . '<div class="icon"></div>'
                 . '<span>'
                     . '<span class="font-weight-bold">'
-                        . $premiumModifierDuration . ' ' . esc_html(_n('hour', 'hours', $premiumModifierDuration, 'stephino-rpg'))
+                        . $premiumModifierDuration . ' ' . esc_html(_n('hour', 'hours', $premiumModifierDuration, 'wp-rpg'))
                     . '</span>'
                 . '</span>'
             . '</div>';
-            echo sprintf(esc_html__('The effects of the premium modifier will last for %s', 'stephino-rpg'), $i18nPremiumEffect);
+            echo sprintf(esc_html__('The effects of the premium modifier will last for %s', 'wp-rpg'), $i18nPremiumEffect);
         ?>
     </div>
 <?php endif;?>

@@ -54,7 +54,7 @@ $sentryChallengeIcons   = Stephino_Rpg_Db::get()->modelSentries()->getIcons();
                                 </div>
                             <?php endforeach;?>
                             <div class="col-12 text-center mb-2">
-                                <?php echo esc_html__('Chance of success', 'stephino-rpg');?>: <b><?php 
+                                <?php echo esc_html__('Chance of success', 'wp-rpg');?>: <b><?php
                                     echo number_format(
                                         Stephino_Rpg_Db::get()->modelSentries()->getSuccessRate(
                                             (int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_SENTRY_LEVEL_ATTACK], 
@@ -73,7 +73,7 @@ $sentryChallengeIcons   = Stephino_Rpg_Db::get()->modelSentries()->getIcons();
                             class="btn btn-default w-100"
                             data-click="sentryChallengePrepare" 
                             data-click-args="<?php echo (int) $opponentData[Stephino_Rpg_Db_Table_Users::COL_ID];?>,<?php echo $sentryChallenge;?>">
-                            <span><?php echo esc_html__('Fight', 'stephino-rpg');?> (<?php echo esc_html($sentryLabelsAction[$sentryChallenge]);?>)</span>
+                            <span><?php echo esc_html__('Fight', 'wp-rpg');?> (<?php echo esc_html($sentryLabelsAction[$sentryChallenge]);?>)</span>
                         </button>
                     </div>
                 </div>
@@ -88,7 +88,7 @@ $sentryChallengeIcons   = Stephino_Rpg_Db::get()->modelSentries()->getIcons();
         </div>
     <?php else:?>
         <div class="col-12 framed text-center align-items-center">
-            <?php echo esc_html__('Searching for viable targets', 'stephino-rpg');?>
+            <?php echo esc_html__('Searching for viable targets', 'wp-rpg');?>
             <span data-effect="countdownTime" data-effect-args="0,3"></span>
         </div>
     <?php endif;?>

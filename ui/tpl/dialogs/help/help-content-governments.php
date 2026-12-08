@@ -27,7 +27,7 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
                 <span>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s: level', 'stephino-rpg'),
+                            esc_html__('%s: level', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                         );
                     ?>
@@ -37,7 +37,7 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
                         min="1" 
                         value="1" 
                         data-role="poly-level" 
-                        title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'stephino-rpg');?>" 
+                        title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'wp-rpg');?>"
                         class="form-control" />
                 </span>
             </div>
@@ -50,18 +50,18 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
     );
 ?>
 <div class="col-12 p-2">
-    <h6 class="heading"><span><?php echo esc_html__('Game rules', 'stephino-rpg');?></span></h6>
+    <h6 class="heading"><span><?php echo esc_html__('Game rules', 'wp-rpg');?></span></h6>
     <ul>
         <li><?php 
             echo sprintf(
-                esc_html__('%s: changes are instantaneous', 'stephino-rpg'),
+                esc_html__('%s: changes are instantaneous', 'wp-rpg'),
                 Stephino_Rpg_Config::get()->core()->getConfigGovernmentName(true)
             );
         ?></li>
         <?php if (count($costData) || count($productionData)):?>
             <li><?php 
                 echo sprintf(
-                    esc_html__('%s: changes are more expensive as the base advances', 'stephino-rpg'),
+                    esc_html__('%s: changes are more expensive as the base advances', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigGovernmentName(true)
                 );
             ?></li>

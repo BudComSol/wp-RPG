@@ -632,7 +632,7 @@ class Stephino_Rpg_Task_Robot {
             if ($costValue > $costBalance) {
                 throw new Exception(
                     sprintf(
-                        __('More %s needed', 'stephino-rpg'),
+                        __('More %s needed', 'wp-rpg'),
                         $costName
                     )
                 );

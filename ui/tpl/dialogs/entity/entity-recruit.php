@@ -29,8 +29,8 @@
         <?php 
             // Prepare the cost template
             $costTitle = Stephino_Rpg_Config_Units::KEY == $entityConfig->keyCollection() 
-                ? esc_html__('Recruitment cost', 'stephino-rpg') 
-                : esc_html__('Construction cost', 'stephino-rpg');
+                ? esc_html__('Recruitment cost', 'wp-rpg')
+                : esc_html__('Construction cost', 'wp-rpg');
             $costDiscount = Stephino_Rpg_Renderer_Ajax_Action::getDiscount($entityConfig);
             $costTimeContraction = Stephino_Rpg_Renderer_Ajax_Action::getTimeContraction($entityConfig);
             require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
@@ -45,7 +45,7 @@
                 1
             );
             if (count($productionData)) {
-                $productionTitle = __('Garrison effect', 'stephino-rpg');
+                $productionTitle = __('Garrison effect', 'wp-rpg');
                 require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
                     Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_PRODUCTION
                 );
@@ -82,14 +82,14 @@
                 data-click-args="<?php echo $entityConfig->keyCollection();?>,<?php echo $entityConfig->getId();?>,1">
                 <span><?php 
                     echo (Stephino_Rpg_Config_Units::KEY == $entityConfig->keyCollection() 
-                        ? esc_html__('Recruit', 'stephino-rpg') 
-                        : esc_html__('Build', 'stephino-rpg'));
+                        ? esc_html__('Recruit', 'wp-rpg')
+                        : esc_html__('Build', 'wp-rpg'));
                 ?></span>
             </button>
         <?php else:?>
             <button class="btn w-100" data-click="goBack">
                 <span>
-                    <b><?php echo esc_html__('Go Back', 'stephino-rpg');?></b>
+                    <b><?php echo esc_html__('Go Back', 'wp-rpg');?></b>
                 </span>
             </button>
         <?php endif; ?>

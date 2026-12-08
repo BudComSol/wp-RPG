@@ -281,7 +281,7 @@ class Stephino_Rpg_Config {
      */
     public static function assertNoRemovals($data, $complete = false) {
         if (!is_array($data)) {
-            throw new Exception(__('Invalid configuration object', 'stephino-rpg'));
+            throw new Exception(__('Invalid configuration object', 'wp-rpg'));
         }
 
         foreach (self::get()->_data as $key => $collection) {
@@ -296,14 +296,14 @@ class Stephino_Rpg_Config {
             } else {
                 $proposed = $data[$key];
                 if (!is_array($proposed)) {
-                    throw new Exception(__('Invalid configuration object', 'stephino-rpg'));
+                    throw new Exception(__('Invalid configuration object', 'wp-rpg'));
                 }
             }
 
             foreach ($collection->getAll() as $item) {
                 if (!array_key_exists($item->getId(), $proposed)) {
                     throw new Exception(sprintf(
-                        __('Cannot remove configuration object %1$s #%2$d; object removal is currently disabled to protect game data.', 'stephino-rpg'),
+                        __('Cannot remove configuration object %1$s #%2$d; object removal is currently disabled to protect game data.', 'wp-rpg'),
                         $key,
                         $item->getId()
                     ));
@@ -321,7 +321,7 @@ class Stephino_Rpg_Config {
      */
     public static function save($store = false) {
         if (!Stephino_Rpg::get()->isPro()) {
-            throw new Exception(__('You need to unlock the game to save your changes', 'stephino-rpg'));
+            throw new Exception(__('You need to unlock the game to save your changes', 'wp-rpg'));
         }
         
         // WARNING! Without properly managing object dependencies the game will break
@@ -333,17 +333,17 @@ class Stephino_Rpg_Config {
      */
     public static function reset() {
         if (!Stephino_Rpg::get()->isPro()) {
-            throw new Exception(__('You need to unlock the game to reset the game settings', 'stephino-rpg'));
+            throw new Exception(__('You need to unlock the game to reset the game settings', 'wp-rpg'));
         }
         
         // Only the default theme can be reset
         if (Stephino_Rpg_Theme::THEME_DEFAULT !== Stephino_Rpg_Utils_Themes::getActive()->getThemeSlug()) {
-            throw new Exception(__('You can only reset the default theme', 'stephino-rpg'));
+            throw new Exception(__('You can only reset the default theme', 'wp-rpg'));
         }
         
         // Non-English reset attempt
         if (null !== Stephino_Rpg_Config::lang()) {
-            throw new Exception(__('You can only reset the default theme in English', 'stephino-rpg'));
+            throw new Exception(__('You can only reset the default theme in English', 'wp-rpg'));
         }
 
         self::assertNoRemovals(self::i18n(Stephino_Rpg_Theme::THEME_DEFAULT), true);

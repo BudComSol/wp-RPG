@@ -34,7 +34,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
      */
     public static function ajaxInfo($data) {
         if (!Stephino_Rpg_Config::get()->core()->getSentryEnabled()) {
-            throw new Exception(__('This feature is not available', 'stephino-rpg'));
+            throw new Exception(__('This feature is not available', 'wp-rpg'));
         }
         
         // Prepare the common arguments
@@ -48,7 +48,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
         
         // Get my data
         if (!is_array($userData = Stephino_Rpg_TimeLapse::get()->userData())) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         // Prepare the sentry owner data
@@ -64,7 +64,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
                 
                 // Try to get the user data
                 if (!is_array($sentryOwnerData = Stephino_Rpg_Db::get()->tableUsers()->getById($userId, true))) {
-                    throw new Exception(__('User not found', 'stephino-rpg'));
+                    throw new Exception(__('User not found', 'wp-rpg'));
                 }
             }
 
@@ -111,7 +111,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
         require self::dialogTemplatePath(self::TEMPLATE_SENTRY_INFO);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => Stephino_Rpg_Config::get()->core()->getConfigSentryName(true) . ': ' . __('Details', 'stephino-rpg'),
+                self::RESULT_TITLE => Stephino_Rpg_Config::get()->core()->getConfigSentryName(true) . ': ' . __('Details', 'wp-rpg'),
             )
         );
     }
@@ -123,12 +123,12 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
      */
     public static function ajaxCustomize() {
         if (!Stephino_Rpg_Config::get()->core()->getSentryEnabled()) {
-            throw new Exception(__('This feature is not available', 'stephino-rpg'));
+            throw new Exception(__('This feature is not available', 'wp-rpg'));
         }
         
         // Get my data
         if (!is_array($userData = Stephino_Rpg_TimeLapse::get()->userData())) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         // Prepare the sentry design
@@ -143,7 +143,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
                 self::RESULT_DATA  => $sentryDesign,
-                self::RESULT_TITLE => Stephino_Rpg_Config::get()->core()->getConfigSentryName(true) . ': ' . __('Customize', 'stephino-rpg'),
+                self::RESULT_TITLE => Stephino_Rpg_Config::get()->core()->getConfigSentryName(true) . ': ' . __('Customize', 'wp-rpg'),
             )
         );
     }
@@ -160,17 +160,17 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
      */
     public static function ajaxChallengeList($data) {
         if (!Stephino_Rpg_Config::get()->core()->getSentryEnabled()) {
-            throw new Exception(__('This feature is not available', 'stephino-rpg'));
+            throw new Exception(__('This feature is not available', 'wp-rpg'));
         }
         
         // Invalid user data
         if (!is_array($userData = Stephino_Rpg_TimeLapse::get()->userData())) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         // Sentry already in a challenge
         if (0 !== (int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_SENTRY_ACTIVE]) {
-            throw new Exception(__('Challenge is in progress...', 'stephino-rpg'));
+            throw new Exception(__('Challenge is in progress...', 'wp-rpg'));
         }
         
         // Prepare the arguments
@@ -191,7 +191,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
         
         // Invalid challenge type
         if (!isset($sentryActionLabels[$sentryChallenge])) {
-            throw new Exception(__('Invalid challenge type', 'stephino-rpg'));
+            throw new Exception(__('Invalid challenge type', 'wp-rpg'));
         }
         
         // Pagination data
@@ -229,7 +229,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
      */
     public static function ajaxChallengePrepare($data) {
         if (!Stephino_Rpg_Config::get()->core()->getSentryEnabled()) {
-            throw new Exception(__('This feature is not available', 'stephino-rpg'));
+            throw new Exception(__('This feature is not available', 'wp-rpg'));
         }
         
         // Called with data-effect/data-click sentryChallengePrepare
@@ -238,27 +238,27 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
         
         // Invalid user data
         if (!is_array($userData = Stephino_Rpg_TimeLapse::get()->userData())) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         // Sentry already in a challenge
         if (0 !== (int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_SENTRY_ACTIVE]) {
-            throw new Exception(__('Challenge is in progress...', 'stephino-rpg'));
+            throw new Exception(__('Challenge is in progress...', 'wp-rpg'));
         }
         
         // Invalid challenge type
         if (!in_array($sentryChallenge, array_keys(Stephino_Rpg_Db::get()->modelSentries()->getColumns()))) {
-            throw new Exception(__('Invalid challenge type', 'stephino-rpg'));
+            throw new Exception(__('Invalid challenge type', 'wp-rpg'));
         }
         
         // Prepare the challange data
         if (!is_array($opponentData = Stephino_Rpg_Db::get()->tableUsers()->getById($sentryChallengeUserId, true))) {
-            throw new Exception(__('Opponent not found', 'stephino-rpg'));
+            throw new Exception(__('Opponent not found', 'wp-rpg'));
         }
         
         // Cannot challenge yourself
         if ((int) $opponentData[Stephino_Rpg_Db_Table_Users::COL_ID] === Stephino_Rpg_TimeLapse::get()->userId()) {
-            throw new Exception(__('You cannot fight yourself', 'stephino-rpg'));
+            throw new Exception(__('You cannot fight yourself', 'wp-rpg'));
         }
         
         // Large modal
@@ -267,7 +267,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Sentry extends Stephino_Rpg_Renderer_Aja
         require self::dialogTemplatePath(self::TEMPLATE_SENTRY_CHALLENGE_PREPARE);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Challenge', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Challenge', 'wp-rpg'),
             )
         ); 
     }

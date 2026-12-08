@@ -55,17 +55,17 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
                 break;
             
             default:
-                throw new Exception(__('Invalid type of transaction', 'stephino-rpg'));
+                throw new Exception(__('Invalid type of transaction', 'wp-rpg'));
         }
         
         // Trading is disabled
         if ($tradeRatio <= 0) {
-            throw new Exception(__('Trading is disabled', 'stephino-rpg'));
+            throw new Exception(__('Trading is disabled', 'wp-rpg'));
         }
         
         // Invalid gem count
         if ($resGem <= 0) {
-            throw new Exception(__('Invalid quantity', 'stephino-rpg'));
+            throw new Exception(__('Invalid quantity', 'wp-rpg'));
         }
         
         // Prepare the user data
@@ -76,14 +76,14 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid user data
         if (!is_array($userData)) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         // Not enough gem
         if ($userData[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM] < $resGem) {
             throw new Exception(
                 sprintf(
-                    __('Insufficient resources (%s)', 'stephino-rpg'),
+                    __('Insufficient resources (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getResourceGemName()
                 )
             );
@@ -132,7 +132,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
     public static function ajaxToggleGm($data) {
         // Only GMs can promote game masters
         if (!Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_PROMOTE)) {
-            throw new Exception(__('You cannot promote or demote other players', 'stephino-rpg'));
+            throw new Exception(__('You cannot promote or demote other players', 'wp-rpg'));
         }
         
         // Get the user ID
@@ -140,23 +140,23 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid user id
         if ($userId <= 0) {
-            throw new Exception(__('Invalid user ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid user ID', 'wp-rpg'));
         }
         
         // Get the user data
         $userData = Stephino_Rpg_Db::get()->tableUsers()->getById($userId);
         if (!is_array($userData)) {
-            throw new Exception(__('Invalid user', 'stephino-rpg'));
+            throw new Exception(__('Invalid user', 'wp-rpg'));
         }
         
         // Cannot promote/demote robots
         if ((int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_WP_ID] <= 0) {
-            throw new Exception(__('Robots cannot be promoted to game masters', 'stephino-rpg'));
+            throw new Exception(__('Robots cannot be promoted to game masters', 'wp-rpg'));
         }
         
         // Cannot promote/demote super-admins
         if (Stephino_Rpg_Cache_User::get()->isGameAdmin((int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_WP_ID])) {
-            throw new Exception(__('Super-admins cannot be demoted', 'stephino-rpg'));
+            throw new Exception(__('Super-admins cannot be demoted', 'wp-rpg'));
         }
         
         // Get the game settings
@@ -197,12 +197,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
      */
     public static function ajaxPtfDelete($data) {
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         // Only admins can delete games
         if (!Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_MOD_PTFS)) {
-            throw new Exception(__('You cannot delete this game', 'stephino-rpg'));
+            throw new Exception(__('You cannot delete this game', 'wp-rpg'));
         }
         
         // Get the platformer ID
@@ -210,12 +210,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid platformer ID
         if ($ptfId <= 0) {
-            throw new Exception(__('Invalid game ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid game ID', 'wp-rpg'));
         }
         
         // Invalid platformer
         if (!is_array(Stephino_Rpg_Db::get()->tablePtfs()->getById($ptfId))) {
-            throw new Exception(__('Game not found', 'stephino-rpg'));
+            throw new Exception(__('Game not found', 'wp-rpg'));
         }
         
         return Stephino_Rpg_Db::get()->tablePtfs()->deleteById($ptfId);
@@ -232,7 +232,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
      */
     public static function ajaxPtfRate($data) {
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         // Get the platformer ID
@@ -241,17 +241,17 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid rating
         if ($ptfRating < 1 || $ptfRating > 5) {
-            throw new Exception(__('Invalid rating', 'stephino-rpg'));
+            throw new Exception(__('Invalid rating', 'wp-rpg'));
         }
         
         // Invalid platformer ID
         if ($ptfId <= 0) {
-            throw new Exception(__('Invalid game ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid game ID', 'wp-rpg'));
         }
         
         // Invalid platformer
         if (!is_array($ptfRow = Stephino_Rpg_Db::get()->tablePtfs()->getById($ptfId))) {
-            throw new Exception(__('Game not found', 'stephino-rpg'));
+            throw new Exception(__('Game not found', 'wp-rpg'));
         }
         
         // Get the game data
@@ -298,8 +298,8 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Message
         echo sprintf(
-            __('Rated %s', 'stephino-rpg'),
-            '<b>' . $ptfRating . '</b> ' . _n('star', 'stars', $ptfRating, 'stephino-rpg')
+            __('Rated %s', 'wp-rpg'),
+            '<b>' . $ptfRating . '</b> ' . _n('star', 'stars', $ptfRating, 'wp-rpg')
         );
     }
     
@@ -314,12 +314,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
      */
     public static function ajaxPtfReview($data) {
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         // Only admins can review games
         if (!Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_MOD_PTFS)) {
-            throw new Exception(__('You cannot review this game', 'stephino-rpg'));
+            throw new Exception(__('You cannot review this game', 'wp-rpg'));
         }
         
         // Get the platformer ID
@@ -328,17 +328,17 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid platformer ID
         if ($ptfId <= 0) {
-            throw new Exception(__('Invalid game ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid game ID', 'wp-rpg'));
         }
         
         // Invalid review
         if (null === $ptfLabel = Stephino_Rpg_Db::get()->modelPtfs()->getReviewLabels($ptfReview)) {
-            throw new Exception(__('Invalid review', 'stephino-rpg'));
+            throw new Exception(__('Invalid review', 'wp-rpg'));
         }
         
         // Invalid platformer
         if (!is_array($ptfRow = Stephino_Rpg_Db::get()->tablePtfs()->getById($ptfId))) {
-            throw new Exception(__('Game not found', 'stephino-rpg'));
+            throw new Exception(__('Game not found', 'wp-rpg'));
         }
         
         // Prepare the visibility
@@ -362,7 +362,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Could not update
         if (false === $result) {
-            throw new Exception(__('Could not review game. Please try again later.', 'stephino-rpg'));
+            throw new Exception(__('Could not review game. Please try again later.', 'wp-rpg'));
         }
         
         // Send message to players only
@@ -408,7 +408,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
      */
     public static function ajaxPtfSave($data) {
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         // Get the current user ID
@@ -416,7 +416,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Account suspended
         if (Stephino_Rpg_Db::get()->modelPtfs()->playerIsSuspended($userId, Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_MOD_PTFS))) {
-            throw new Exception(__('Your game arena publisher account was suspended', 'stephino-rpg'));
+            throw new Exception(__('Your game arena publisher account was suspended', 'wp-rpg'));
         }
         
         // Get the platformer ID
@@ -424,12 +424,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid platformer ID
         if ($ptfId <= 0) {
-            throw new Exception(__('Invalid game ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid game ID', 'wp-rpg'));
         }
         
         // Invalid platformer
         if (!is_array($ptfRow = Stephino_Rpg_Db::get()->tablePtfs()->getById($ptfId))) {
-            throw new Exception(__('Game not found', 'stephino-rpg'));
+            throw new Exception(__('Game not found', 'wp-rpg'));
         }
         
         // Editing rights
@@ -439,13 +439,13 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
             $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_USER_ID], 
             $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_REVIEW]
         )) {
-            throw new Exception(__('You cannot edit this game', 'stephino-rpg'));
+            throw new Exception(__('You cannot edit this game', 'wp-rpg'));
         }
         
         // Get the compressed tileset
         $tileSetC = isset($data[self::REQUEST_PTF_TILE_SET]) ? $data[self::REQUEST_PTF_TILE_SET] : array();
         if (!is_array($tileSetC)) {
-            throw new Exception(__('Invalid request', 'stephino-rpg'));
+            throw new Exception(__('Invalid request', 'wp-rpg'));
         }
         
         // Get the platformer visibility
@@ -453,7 +453,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
             ? trim($data[self::REQUEST_PTF_VISIBILITY])
             : $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_VISIBILITY];
         if (!in_array($ptfVisibility, Stephino_Rpg_Db_Table_Ptfs::PTF_VISIBILITIES)) {
-            throw new Exception(__('Invalid game visibility', 'stephino-rpg'));
+            throw new Exception(__('Invalid game visibility', 'wp-rpg'));
         }
         
         // Get the new platformer version
@@ -497,7 +497,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Could not update
         if (false === $result) {
-            throw new Exception(__('Could not update game. Please try again later.', 'stephino-rpg'));
+            throw new Exception(__('Could not update game. Please try again later.', 'wp-rpg'));
         }
         return $result;
     }
@@ -519,7 +519,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
      */
     public static function ajaxPtfStarted($data, $showFragment = true) {
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         // Get the current user ID
@@ -530,12 +530,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid platformer
         if (!is_array($ptfRow = Stephino_Rpg_Db::get()->modelPtfs()->getById($ptfId, $userId))) {
-            throw new Exception(__('Game not found', 'stephino-rpg'));
+            throw new Exception(__('Game not found', 'wp-rpg'));
         }
         
         // Validate the tiles
         if (!is_array(Stephino_Rpg_Db::get()->modelPtfs()->getTileSet($ptfRow))) {
-            throw new Exception(__('Invalid game', 'stephino-rpg'));
+            throw new Exception(__('Invalid game', 'wp-rpg'));
         }
         
         // This is my platformer
@@ -581,7 +581,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
      */
     public static function ajaxPtfFinished($data) {
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         // Prepare the playe reward
@@ -601,12 +601,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         if ($ptfWon) {
             // Invalid platformer ID
             if ($ptfId <= 0) {
-                throw new Exception(__('Invalid game ID', 'stephino-rpg'));
+                throw new Exception(__('Invalid game ID', 'wp-rpg'));
             }
 
             // Invalid platformer
             if (!is_array($ptfRow = Stephino_Rpg_Db::get()->tablePtfs()->getById($ptfId))) {
-                throw new Exception(__('Game not found', 'stephino-rpg'));
+                throw new Exception(__('Game not found', 'wp-rpg'));
             }
 
             // Get the author ID

@@ -25,7 +25,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
                 $newCityConfig = Stephino_Rpg_Config::get()->cities()->getById($newCityConfigId);
                 $newCityConfigName = null !== $newCityConfig
                     ? $newCityConfig->getName(true)
-                    : esc_html__('Unknown', 'stephino-rpg');
+                    : esc_html__('Unknown', 'wp-rpg');
         ?>
             <span
                 data-click="dialog"
@@ -33,11 +33,11 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
                 <?php echo Stephino_Rpg_Db::get()->modelCities()->getName($newCityId);?>
             </span>
             <?php echo sprintf(
-                esc_html__('%s is now part of our empire!', 'stephino-rpg'),
+                esc_html__('%s is now part of our empire!', 'wp-rpg'),
                 '(<b>' . $newCityConfigName . '</b>)'
             );?>
         <?php else:?>
-            <?php echo esc_html__('Colonization attempt failed', 'stephino-rpg');?>
+            <?php echo esc_html__('Colonization attempt failed', 'wp-rpg');?>
         <?php endif;?>
     </div>
 <?php endif;?>

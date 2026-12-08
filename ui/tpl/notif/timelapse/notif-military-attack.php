@@ -54,8 +54,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 6)):
             <?php 
                 echo sprintf(
                     $cityWalls
-                        ? __('%s: defenses remained intact', 'stephino-rpg')
-                        : __('%s: defenses were destroyed', 'stephino-rpg'),
+                        ? __('%s: defenses remained intact', 'wp-rpg')
+                        : __('%s: defenses were destroyed', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                 );
             ?>
@@ -65,7 +65,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 6)):
         <?php if ($attacker):?>
             <?php 
                 echo sprintf(
-                    esc_html__('Our army from %s has attacked %s', 'stephino-rpg'),
+                    esc_html__('Our army from %s has attacked %s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                     . '</span>',
@@ -77,7 +77,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 6)):
         <?php else:?>
             <?php 
                 echo sprintf(
-                    esc_html__('A rival army from %s has attacked %s', 'stephino-rpg'),
+                    esc_html__('A rival army from %s has attacked %s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                     . '</span>',
@@ -106,7 +106,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 6)):
             && is_array($payloadArray[Stephino_Rpg_TimeLapse_Convoys::PAYLOAD_RESOURCES])
             && count($payloadArray[Stephino_Rpg_TimeLapse_Convoys::PAYLOAD_RESOURCES])):?>
         <div class="col-12">
-            <h6 class="heading"><span><?php echo esc_html__('Loss', 'stephino-rpg');?></span></h6>
+            <h6 class="heading"><span><?php echo esc_html__('Loss', 'wp-rpg');?></span></h6>
         </div>
         <?php
             $resourcesList = $payloadArray[Stephino_Rpg_TimeLapse_Convoys::PAYLOAD_RESOURCES];

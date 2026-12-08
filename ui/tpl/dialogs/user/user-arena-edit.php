@@ -31,15 +31,15 @@
 <div class="col-12 framed p-4">
     <div class="row">
         <div class="col-12 col-md-6" data-role="ptf-tools" data-effect="ptfCreator" data-effect-args="brushes">
-            <h4><?php echo esc_html__('Tiles', 'stephino-rpg');?></h4>
-            <p><?php echo esc_html__('Click on a tile then place it on the canvas above', 'stephino-rpg');?></p>
+            <h4><?php echo esc_html__('Tiles', 'wp-rpg');?></h4>
+            <p><?php echo esc_html__('Click on a tile then place it on the canvas above', 'wp-rpg');?></p>
         </div>
         <div class="col-12 col-md-6" data-role="ptfForm">
             <div data-name="<?php echo Stephino_Rpg_Db_Table_Ptfs::COL_PTF_NAME;?>" class="row">
                 <div class="col-12">
                     <label for="input_<?php echo Stephino_Rpg_Db_Table_Ptfs::COL_PTF_NAME;?>">
-                        <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Name', 'stephino-rpg');?></h4>
-                        <div class="param-desc"><?php echo esc_html__('Name of your game', 'stephino-rpg');?></div>
+                        <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Name', 'wp-rpg');?></h4>
+                        <div class="param-desc"><?php echo esc_html__('Name of your game', 'wp-rpg');?></div>
                     </label>
                 </div>
                 <div class="col-12 param-input">
@@ -57,10 +57,10 @@
             <div data-name="<?php echo Stephino_Rpg_Db_Table_Ptfs::COL_PTF_WIDTH;?>" class="row">
                 <div class="col-12">
                     <label for="input_<?php echo Stephino_Rpg_Db_Table_Ptfs::COL_PTF_WIDTH;?>">
-                        <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Width', 'stephino-rpg');?></h4>
+                        <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Width', 'wp-rpg');?></h4>
                         <div class="param-desc">
-                            <?php echo esc_html__('Game width', 'stephino-rpg');?> |
-                            <?php echo sprintf(esc_html__('Navigate with %s', 'stephino-rpg'), '<b>WASD</b>');?>
+                            <?php echo esc_html__('Game width', 'wp-rpg');?> |
+                            <?php echo sprintf(esc_html__('Navigate with %s', 'wp-rpg'), '<b>WASD</b>');?>
                         </div>
                     </label>
                 </div>
@@ -79,10 +79,10 @@
             <div data-name="<?php echo Stephino_Rpg_Db_Table_Ptfs::COL_PTF_HEIGHT;?>" class="row">
                 <div class="col-12">
                     <label for="input_<?php echo Stephino_Rpg_Db_Table_Ptfs::COL_PTF_HEIGHT;?>">
-                        <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Height', 'stephino-rpg');?></h4>
+                        <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Height', 'wp-rpg');?></h4>
                         <div class="param-desc">
-                            <?php echo esc_html__('Game height', 'stephino-rpg');?> |
-                            <?php echo sprintf(esc_html__('Navigate with %s', 'stephino-rpg'), '<b>WASD</b>');?>
+                            <?php echo esc_html__('Game height', 'wp-rpg');?> |
+                            <?php echo sprintf(esc_html__('Navigate with %s', 'wp-rpg'), '<b>WASD</b>');?>
                         </div>
                     </label>
                 </div>
@@ -101,8 +101,8 @@
             <div data-name="<?php echo Stephino_Rpg_Db_Table_Ptfs::COL_PTF_VISIBILITY;?>" class="row">
                 <div class="col-12">
                     <label for="input_<?php echo Stephino_Rpg_Db_Table_Ptfs::COL_PTF_VISIBILITY;?>">
-                        <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Visibility', 'stephino-rpg');?></h4>
-                        <div class="param-desc"><?php echo esc_html__('Get others to play your game by making it public', 'stephino-rpg');?></div>
+                        <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Visibility', 'wp-rpg');?></h4>
+                        <div class="param-desc"><?php echo esc_html__('Get others to play your game by making it public', 'wp-rpg');?></div>
                     </label>
                 </div>
                 <div class="col-12 param-input row no-gutters">
@@ -118,11 +118,11 @@
                             ?>><?php 
                                 switch ($ptfVisType) {
                                     case Stephino_Rpg_Db_Table_Ptfs::PTF_VISIBILITY_PUBLIC:
-                                        echo esc_html__('Public', 'stephino-rpg');
+                                        echo esc_html__('Public', 'wp-rpg');
                                         break;
                                     
                                     case Stephino_Rpg_Db_Table_Ptfs::PTF_VISIBILITY_PRIVATE:
-                                        echo esc_html__('Private', 'stephino-rpg');
+                                        echo esc_html__('Private', 'wp-rpg');
                                         break;
                                 }
                             ?></option>
@@ -133,7 +133,7 @@
         </div>
         <div class="col-12">
             <button class="btn w-100 mt-4" data-click="ptfCreatorSave" data-click-args="<?php echo $ptfId;?>">
-                <span><?php echo esc_html__('Save and Play', 'stephino-rpg');?></span>
+                <span><?php echo esc_html__('Save and Play', 'wp-rpg');?></span>
             </button>
         </div>
     </div>

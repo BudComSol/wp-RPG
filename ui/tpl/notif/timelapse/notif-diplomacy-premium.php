@@ -27,7 +27,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
             $premiumModiferExpire = '<div class="res res-time">'
                 . '<div class="icon"></div>'
                     . '<span><span class="font-weight-bold">'
-                        . $expireDays . ' ' . esc_html(_n('day', 'days', $expireDays, 'stephino-rpg'))
+                        . $expireDays . ' ' . esc_html(_n('day', 'days', $expireDays, 'wp-rpg'))
                     . '</span></span>'
                 . '</div>';
 
@@ -35,14 +35,14 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
             echo (
                 null !== $premiumModifierConfig
                     ? sprintf(
-                        esc_html__('Premium modifier %s has expired after %s', 'stephino-rpg'),
+                        esc_html__('Premium modifier %s has expired after %s', 'wp-rpg'),
                         '<b><span data-effect="help" data-effect-args="' . $premiumModifierConfig->keyCollection() . ',' . $premiumModifierConfig->getId() . '">'
                             . $premiumModifierConfig->getName(true)
                             . '</span></b> <b>&times;' . abs((int) $premiumQuantity) . '</b>',
                         $premiumModiferExpire
                     )
                     : sprintf(
-                        esc_html__('Unknown premium modifier %s has expired after %s', 'stephino-rpg'),
+                        esc_html__('Unknown premium modifier %s has expired after %s', 'wp-rpg'),
                         '<b>&times;'. abs((int) $premiumQuantity) . '</b>',
                         $premiumModiferExpire
                     )

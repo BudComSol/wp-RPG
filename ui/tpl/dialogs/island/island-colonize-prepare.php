@@ -21,7 +21,7 @@
                 class="btn w-100"
                 data-click="cityColonizeReviewButton"
                 data-click-args="<?php echo $islandId;?>,<?php echo $islandSlot;?>">
-                <span><?php echo esc_html__('Colonize', 'stephino-rpg');?></span>
+                <span><?php echo esc_html__('Colonize', 'wp-rpg');?></span>
             </button>
         <?php endif;?>
     </div>

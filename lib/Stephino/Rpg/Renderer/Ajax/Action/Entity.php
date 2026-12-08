@@ -66,10 +66,10 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
 
                 // Set the title
                 $costTitle = $entityConfig instanceof Stephino_Rpg_Config_Unit 
-                    ? __('Recruitment cost', 'stephino-rpg') 
-                    : __('Construction cost', 'stephino-rpg');
+                    ? __('Recruitment cost', 'wp-rpg')
+                    : __('Construction cost', 'wp-rpg');
             } else {
-                $costTitle = __('Refund', 'stephino-rpg');
+                $costTitle = __('Refund', 'wp-rpg');
                 $costRefundMode = true;
                 $costRefundPercent = 100;
             }
@@ -89,7 +89,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
                     $entityCount
                 );
                 if (count($productionData)) {
-                    $productionTitle = __('Garrison effect', 'stephino-rpg');
+                    $productionTitle = __('Garrison effect', 'wp-rpg');
                     require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
                         Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_PRODUCTION
                     );
@@ -152,7 +152,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
         if ($entityQueue) {
             // Validate costs
             if (count($affordList) && $entityCount > min($affordList)) {
-                throw new Exception(__('Not enough resources', 'stephino-rpg'));
+                throw new Exception(__('Not enough resources', 'wp-rpg'));
             }
 
             // Check max queue for entities
@@ -181,7 +181,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
             if ($entityCount <= 0) {
                 throw new Exception(
                     sprintf(
-                        __('%s: No entities left in the queue', 'stephino-rpg'),
+                        __('%s: No entities left in the queue', 'wp-rpg'),
                         $entityConfig->getName()
                     )
                 );
@@ -257,7 +257,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
             );
             if (count($productionData)) {
                 $productionRefundMode = true;
-                $productionTitle = __('Garrison effect', 'stephino-rpg');
+                $productionTitle = __('Garrison effect', 'wp-rpg');
                 require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
                     Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_PRODUCTION
                 );
@@ -309,7 +309,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
         if (!$entityConfig->getDisbandable()) {
             throw new Exception(
                 sprintf(
-                    __('%s: Cannot disband', 'stephino-rpg'),
+                    __('%s: Cannot disband', 'wp-rpg'),
                     $entityConfig->getName()
                 )
             );
@@ -319,7 +319,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
         if ($entityData[Stephino_Rpg_Db_Table_Entities::COL_ENTITY_COUNT] < $entityCount) {
             throw new Exception(
                 sprintf(
-                    __('%s: No entities left', 'stephino-rpg'),
+                    __('%s: No entities left', 'wp-rpg'),
                     $entityConfig->getName()
                 )
             );

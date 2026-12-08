@@ -39,6 +39,21 @@ class Stephino_Rpg_Utils_Lingo {
         self::LANG_RO => 'Română',
         self::LANG_RU => 'Русский',
     );
+
+    /**
+     * Register translations from the installed plugin directory.
+     */
+    public static function loadTranslations() {
+        $path = dirname(plugin_basename(STEPHINO_RPG_ROOT . '/wp-rpg.php')) . '/languages';
+        load_plugin_textdomain(Stephino_Rpg::PLUGIN_SLUG, false, $path);
+        // Older companion plugins and custom themes still use the legacy domain.
+        $locale = determine_locale();
+        load_textdomain(
+            Stephino_Rpg::LEGACY_SLUG,
+            STEPHINO_RPG_ROOT . '/languages/' . Stephino_Rpg::PLUGIN_SLUG . '-' . $locale . '.mo',
+            $locale
+        );
+    }
     
     /**
      * Switch the locale and reload the text domain
@@ -55,7 +70,7 @@ class Stephino_Rpg_Utils_Lingo {
         if (isset($allowedLanguages[$newLocale])) {
             // Reset the localization dictionary
             if (is_array($l10n)) {
-                unset($l10n[Stephino_Rpg::PLUGIN_SLUG]);
+                unset($l10n[Stephino_Rpg::PLUGIN_SLUG], $l10n[Stephino_Rpg::LEGACY_SLUG]);
             }
 
             // Short-circuit language determination
@@ -67,7 +82,7 @@ class Stephino_Rpg_Utils_Lingo {
             );
 
             // Re-load the text domain
-            load_plugin_textdomain(Stephino_Rpg::PLUGIN_SLUG, false, Stephino_Rpg::PLUGIN_SLUG . '/languages');
+            self::loadTranslations();
         }
     }
     
@@ -152,8 +167,8 @@ class Stephino_Rpg_Utils_Lingo {
                 : Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(),
             
             Stephino_Rpg_Config_PremiumModifiers::KEY => $singular
-                ? __('Premium Modifier', 'stephino-rpg')
-                : __('Premium Modifiers', 'stephino-rpg'),
+                ? __('Premium Modifier', 'wp-rpg')
+                : __('Premium Modifiers', 'wp-rpg'),
         );
         
         return isset($configNames[$configKey]) ? $configNames[$configKey] : null;
@@ -169,7 +184,7 @@ class Stephino_Rpg_Utils_Lingo {
      * @return string
      */
     public static function getUserName($userDbRow = array()) {
-        $result = __('Unknown', 'stephino-rpg');
+        $result = __('Unknown', 'wp-rpg');
         do {
             // Invalid input
             if (!is_array($userDbRow) && !isset($userDbRow[Stephino_Rpg_Db_Table_Users::COL_ID])) {
@@ -179,7 +194,7 @@ class Stephino_Rpg_Utils_Lingo {
             // A robot
             if (!isset($userDbRow[Stephino_Rpg_Db_Table_Users::COL_USER_WP_ID]) 
                 || !is_numeric($userDbRow[Stephino_Rpg_Db_Table_Users::COL_USER_WP_ID])) {
-                $result = __('Robot', 'stephino-rpg') . ' #' . $userDbRow[Stephino_Rpg_Db_Table_Users::COL_ID];
+                $result = __('Robot', 'wp-rpg') . ' #' . $userDbRow[Stephino_Rpg_Db_Table_Users::COL_ID];
                 break;
             }
 
@@ -260,7 +275,7 @@ class Stephino_Rpg_Utils_Lingo {
         
         return isset($allowedLanguages[$currentLanguageKey])
             ? $allowedLanguages[$currentLanguageKey]
-            : __('Unknown', 'stephino-rpg');
+            : __('Unknown', 'wp-rpg');
     }
     
     /**
@@ -272,10 +287,10 @@ class Stephino_Rpg_Utils_Lingo {
      */
     public static function getOptionsLabel($showLanguage = false, $showLocket = false) {
         return (null === Stephino_Rpg_Config::lang() 
-            ? esc_html__('Game Mechanics', 'stephino-rpg') 
+            ? esc_html__('Game Mechanics', 'wp-rpg')
             : ($showLanguage
                 ? self::getLanguage()
-                : esc_html__('Game Mechanics', 'stephino-rpg')
+                : esc_html__('Game Mechanics', 'wp-rpg')
             )
         ) . ($showLocket ? (Stephino_Rpg::get()->isPro() ? '' : ' &#x1F512;') : '');
     }

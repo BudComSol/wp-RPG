@@ -79,7 +79,7 @@
                     <div class="col-6 col-lg-4 mb-2">
                         <h5 class="heading"><span><?php 
                             echo sprintf(
-                                esc_html__('%s: total capacity', 'stephino-rpg'),
+                                esc_html__('%s: total capacity', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getConfigShipsName()
                             );
                         ?></span></h5>
@@ -88,25 +88,25 @@
                     <div class="col-6 col-lg-4 mb-2">
                         <h5 class="heading"><span><?php 
                             echo sprintf(
-                                esc_html__('%s: total mass', 'stephino-rpg'),
+                                esc_html__('%s: total mass', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getConfigUnitsName()
                             );
                         ?></span></h5>
                         <div class="col-12 text-center font-weight-bold" data-update="data-troop-mass"></div>
                     </div>
                     <div class="col-6 col-lg-4 mb-2">
-                        <h5 class="heading"><span><?php echo esc_html__('Army speed', 'stephino-rpg');?></span></h5>
+                        <h5 class="heading"><span><?php echo esc_html__('Army speed', 'wp-rpg');?></span></h5>
                         <div class="col-12 text-center font-weight-bold" data-update="data-troop-speed"></div>
                     </div>
                 <?php endif;?>
                 <div class="col-6 col-lg-4 mb-2">
-                    <h5 class="heading"><span><?php echo esc_html__('Total loot box size', 'stephino-rpg');?></span></h5>
+                    <h5 class="heading"><span><?php echo esc_html__('Total loot box size', 'wp-rpg');?></span></h5>
                     <div class="col-12 text-center font-weight-bold" data-update="data-loot-box"></div>
                 </div>
                 <div class="col-6 col-lg-4 mb-2">
                     <h5 class="heading"><span><?php 
                         echo sprintf(
-                            esc_html__('Total %s points', 'stephino-rpg'),
+                            esc_html__('Total %s points', 'wp-rpg'),
                             strtolower(Stephino_Rpg_Config::get()->core()->getMilitaryAttackName(true))
                         );
                     ?></span></h5>
@@ -115,7 +115,7 @@
                 <div class="col-6 col-lg-4 mb-2">
                     <h5 class="heading"><span><?php 
                         echo sprintf(
-                            esc_html__('Total %s points', 'stephino-rpg'),
+                            esc_html__('Total %s points', 'wp-rpg'),
                             strtolower(Stephino_Rpg_Config::get()->core()->getMilitaryDefenseName(true))
                         );
                     ?></span></h5>
@@ -127,7 +127,7 @@
                     class="btn w-100 d-none"
                     data-click="cityAttackReviewButton"
                     data-click-args="<?php echo $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID];?>,<?php echo $defenderCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
-                    <span><?php echo esc_html__('Review army', 'stephino-rpg');?></span>
+                    <span><?php echo esc_html__('Review army', 'wp-rpg');?></span>
                 </button>
             </div>
         </div>
@@ -136,9 +136,9 @@
     <?php 
         // Template variables
         $entityPrepareCapability = Stephino_Rpg_Db_Table_Convoys::CONVOY_TYPE_ATTACK;
-        $entityPrepareSingular   = esc_html__('Prepare an attack with:', 'stephino-rpg');
-        $entityPreparePlural     = esc_html__('Prepare an attack with one of the following:', 'stephino-rpg');
-        $entityPrepareNotAllowed = esc_html__('This game does not allow attacks', 'stephino-rpg');
+        $entityPrepareSingular   = esc_html__('Prepare an attack with:', 'wp-rpg');
+        $entityPreparePlural     = esc_html__('Prepare an attack with one of the following:', 'wp-rpg');
+        $entityPrepareNotAllowed = esc_html__('This game does not allow attacks', 'wp-rpg');
 
         require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
             Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_ENTITY_PREPARE

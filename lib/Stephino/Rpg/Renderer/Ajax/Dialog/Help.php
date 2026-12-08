@@ -59,7 +59,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Help extends Stephino_Rpg_Renderer_Ajax_
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Codex', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Codex', 'wp-rpg'),
             )
         );
     }
@@ -86,7 +86,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Help extends Stephino_Rpg_Renderer_Ajax_
             || (!$allConfigs[$itemType] instanceOf Stephino_Rpg_Config_Item_Collection
                 && !$allConfigs[$itemType] instanceOf Stephino_Rpg_Config_Core)
         ) {
-            throw new Exception(__('Invalid help item type', 'stephino-rpg'));
+            throw new Exception(__('Invalid help item type', 'wp-rpg'));
         }
         
         // Validate the ID
@@ -96,13 +96,13 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Help extends Stephino_Rpg_Renderer_Ajax_
             $configObject = $allConfigs[$itemType]->getById(abs((int) $itemId));
         }
         if (null === $configObject) {
-            throw new Exception(__('Invalid help item ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid help item ID', 'wp-rpg'));
         }
         
         require self::dialogTemplatePath(self::TEMPLATE_MAIN_PREFIX . '-' . $itemType);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Item', 'stephino-rpg') . ' ' . $itemType . ' #' . $itemId,
+                self::RESULT_TITLE => __('Item', 'wp-rpg') . ' ' . $itemType . ' #' . $itemId,
             )
         );
     }

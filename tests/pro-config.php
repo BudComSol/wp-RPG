@@ -28,6 +28,9 @@ function plugins_url($path, $file) {
 function is_ssl() { return true; }
 function add_filter($name, $callback) {}
 function load_plugin_textdomain($domain, $deprecated, $path) {}
+function plugin_basename($file) { return basename(dirname($file)) . '/' . basename($file); }
+function determine_locale() { return 'en_US'; }
+function load_textdomain($domain, $file, $locale = null) {}
 function get_bloginfo($key) { return 'url' === $key ? 'https://example.test' : 'Test site'; }
 
 class Stephino_Rpg_WordPress { public static function init() {} }

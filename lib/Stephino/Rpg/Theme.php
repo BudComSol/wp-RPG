@@ -198,8 +198,8 @@ class Stephino_Rpg_Theme {
                 Stephino_Rpg::get()->isPro()
             ) . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . self::THEME_DEFAULT;
         } else {
-            $this->_themePath = $this->_baseDir . '/' . Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $this->getThemeSlug();
-            $this->_themeUrl  = $this->_baseUrl . '/' . Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $this->getThemeSlug();
+            $this->_themePath = $this->_baseDir . '/' . Stephino_Rpg::LEGACY_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $this->getThemeSlug();
+            $this->_themeUrl  = $this->_baseUrl . '/' . Stephino_Rpg::LEGACY_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $this->getThemeSlug();
             
             // Enforce HTTPS
             if (is_ssl()) {
@@ -352,7 +352,7 @@ class Stephino_Rpg_Theme {
                             $template,
                             $this->getFilePath(self::FOLDER_AUDIO . '/' . Stephino_Rpg_Config_Buildings::KEY . '/' . $newBuildingId . '.' . $audioExtension)
                         )) {
-                            throw new Exception(__('Could not copy theme audio', 'stephino-rpg'));
+                            throw new Exception(__('Could not copy theme audio', 'wp-rpg'));
                         }
                     }
                 }
@@ -369,7 +369,7 @@ class Stephino_Rpg_Theme {
                 // Create the holder
                 if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_dir($collectionPath)) {
                     if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->mkdir($collectionPath)) {
-                        throw new Exception(__('Could not create theme resource directory', 'stephino-rpg'));
+                        throw new Exception(__('Could not create theme resource directory', 'wp-rpg'));
                     }
                 }
                 
@@ -392,7 +392,7 @@ class Stephino_Rpg_Theme {
                 foreach ($phFiles as $phFileName => $phFilePath) {
                     if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_file($phDestinationFilePath = $collectionPath . '/' . $phFileName)) {
                         if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->copy($phFilePath, $phDestinationFilePath)) {
-                            throw new Exception(__('Could not copy theme resource', 'stephino-rpg'));
+                            throw new Exception(__('Could not copy theme resource', 'wp-rpg'));
                         }
                     }
                 }
@@ -445,10 +445,10 @@ class Stephino_Rpg_Theme {
      */
     public function activate() {
         if (!Stephino_Rpg::get()->isPro()) {
-            throw new Exception(__('You need to unlock the game to activate themes', 'stephino-rpg'));
+            throw new Exception(__('You need to unlock the game to activate themes', 'wp-rpg'));
         }
         if ($this->isActive()) {
-            throw new Exception(__('Theme already activated', 'stephino-rpg'));
+            throw new Exception(__('Theme already activated', 'wp-rpg'));
         }
         
         // Get the configuration data
@@ -535,7 +535,7 @@ class Stephino_Rpg_Theme {
             $fileSystem = Stephino_Rpg_Utils_Folder::get()->fileSystem();
             if (null !== $i18nLang && !$fileSystem->is_dir($this->getFilePath(self::FOLDER_I18N))
                 && !$fileSystem->mkdir($this->getFilePath(self::FOLDER_I18N))) {
-                throw new Exception(__('Could not create theme translations directory', 'stephino-rpg'));
+                throw new Exception(__('Could not create theme translations directory', 'wp-rpg'));
             }
             return Stephino_Rpg_Utils_Folder::get()->fileSystem()->put_contents(
                 $this->getFilePath(
@@ -561,12 +561,12 @@ class Stephino_Rpg_Theme {
     public function duplicate($themeName) {
         // Validate the theme name
         if (!strlen($themeName)) {
-            throw new Exception(__('Theme name is mandatory', 'stephino-rpg'));
+            throw new Exception(__('Theme name is mandatory', 'wp-rpg'));
         }
         if (strlen($themeName) > self::MAX_LENGTH_NAME) {
             throw new Exception(
                 sprintf(
-                    __('Theme name should have less than %d characters', 'stephino-rpg'),
+                    __('Theme name should have less than %d characters', 'wp-rpg'),
                     self::MAX_LENGTH_NAME
                 )
             );
@@ -575,12 +575,12 @@ class Stephino_Rpg_Theme {
         // Prepare the new theme slug
         $themeSlug = Stephino_Rpg_Utils_Themes::getSlug($themeName);
         if (self::THEME_DEFAULT == $themeSlug || Stephino_Rpg::FOLDER_THEMES == $themeName || !strlen($themeSlug)) {
-            throw new Exception(__('Choose another name for your theme', 'stephino-rpg'));
+            throw new Exception(__('Choose another name for your theme', 'wp-rpg'));
         }
         
         // Theme slugs must be unique
         if (null !== Stephino_Rpg_Utils_Themes::getTheme($themeSlug)) {
-            throw new Exception(__('Theme name already used', 'stephino-rpg'));
+            throw new Exception(__('Theme name already used', 'wp-rpg'));
         }
         
         // Prepare the source folders
@@ -595,18 +595,18 @@ class Stephino_Rpg_Theme {
         
         // Prepare the configuration data
         if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_file($configPath)) {
-            throw new Exception(__('Parent theme missing configuration file', 'stephino-rpg'));
+            throw new Exception(__('Parent theme missing configuration file', 'wp-rpg'));
         }
         $configData = @json_decode(Stephino_Rpg_Utils_Folder::get()->fileSystem()->get_contents($configPath), true);
         
         // Validate and update the theme name
         if (!is_array($configData) || !isset($configData[Stephino_Rpg_Config_Core::KEY]) || !is_array($configData[Stephino_Rpg_Config_Core::KEY])) {
-            throw new Exception(__('Invalid parent configuration file', 'stephino-rpg'));
+            throw new Exception(__('Invalid parent configuration file', 'wp-rpg'));
         }
         $configData[Stephino_Rpg_Config_Core::KEY]['name'] = $themeName;
         
         // Prepare the destination folder
-        $destinationDir = Stephino_Rpg_Utils_Folder::get()->baseDir() . '/' . Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $themeSlug;
+        $destinationDir = Stephino_Rpg_Utils_Folder::get()->baseDir() . '/' . Stephino_Rpg::LEGACY_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $themeSlug;
 
         // Prepare the parent directory
         if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_dir(dirname($destinationDir))) {
@@ -614,7 +614,7 @@ class Stephino_Rpg_Theme {
                 Stephino_Rpg_Utils_Folder::get()->fileSystem()->mkdir(dirname(dirname($destinationDir)));
             }
 			if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->mkdir(dirname($destinationDir))) {
-				throw new Exception(__('Could not create new theme directory', 'stephino-rpg'));
+				throw new Exception(__('Could not create new theme directory', 'wp-rpg'));
 			}
 		}
         
@@ -697,7 +697,7 @@ class Stephino_Rpg_Theme {
         // Remove the theme folder
         $result = !$this->isDefault() && !$this->isActive()
             ? Stephino_Rpg_Utils_Folder::get()->fileSystem()->delete(
-                Stephino_Rpg_Utils_Folder::get()->baseDir() . '/' . Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $this->getThemeSlug(),
+                Stephino_Rpg_Utils_Folder::get()->baseDir() . '/' . Stephino_Rpg::LEGACY_SLUG . '/' . Stephino_Rpg::FOLDER_THEMES . '/' . $this->getThemeSlug(),
                 true
             )
             : false;

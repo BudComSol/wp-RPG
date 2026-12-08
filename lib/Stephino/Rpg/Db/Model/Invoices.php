@@ -102,7 +102,7 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
             );
             if (!is_array($tableStatus) || !isset($tableStatus['Engine'])
                 || 'INNODB' !== strtoupper($tableStatus['Engine'])) {
-                throw new Exception(__('PayPal rewards require InnoDB game tables', 'stephino-rpg'));
+                throw new Exception(__('PayPal rewards require InnoDB game tables', 'wp-rpg'));
             }
         }
     }
@@ -115,24 +115,24 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
      */
     public function create($userId, Stephino_Rpg_Config_PremiumPackage $packageConfig) {
         if (!class_exists('Stephino_Rpg_Pro_PayPal')) {
-            throw new Exception(__('Plugin not activated', 'stephino-rpg'));
+            throw new Exception(__('Plugin not activated', 'wp-rpg'));
         }
         
         // Sanitize the user ID
         $userId = abs((int) $userId);
         if ($userId <= 0) {
-            throw new Exception(__('Invalid user ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid user ID', 'wp-rpg'));
         }
         
         // Validate the cost
         if (null === $packageConfig || 0 == $packageConfig->getCostFiat()) {
-            throw new Exception(__('Cost not set for this package', 'stephino-rpg'));
+            throw new Exception(__('Cost not set for this package', 'wp-rpg'));
         }
         
         // PayPal not enabled
         if (null === Stephino_Rpg_Config::get()->core()->getPayPalClientId() 
             || null === Stephino_Rpg_Config::get()->core()->getPayPalClientSecret()) {
-            throw new Exception(__('PayPal not enabled', 'stephino-rpg'));
+            throw new Exception(__('PayPal not enabled', 'wp-rpg'));
         }
         $this->_assertTransactionalTables();
 
@@ -156,7 +156,7 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
             $invoiceContent
         );
         if (!$messageId) {
-            throw new Exception(__('Could not store the payment invoice', 'stephino-rpg'));
+            throw new Exception(__('Could not store the payment invoice', 'wp-rpg'));
         }
         
         // Get the approval link
@@ -174,23 +174,23 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
      */
     public function execute($userId, $paymentId, $payerId) {
         if (!class_exists('Stephino_Rpg_Pro_PayPal')) {
-            throw new Exception(__('Plugin not activated', 'stephino-rpg'));
+            throw new Exception(__('Plugin not activated', 'wp-rpg'));
         }
         
         // PayPal not enabled
         if (null === Stephino_Rpg_Config::get()->core()->getPayPalClientId() 
             || null === Stephino_Rpg_Config::get()->core()->getPayPalClientSecret()) {
-            throw new Exception(__('PayPal not enabled', 'stephino-rpg'));
+            throw new Exception(__('PayPal not enabled', 'wp-rpg'));
         }
         
         // Invoice not found
         if (null === $invoiceData = $this->getDb()->tableMessages()->getInvoice($userId, $paymentId)) {
-            throw new Exception(__('Payment not found', 'stephino-rpg'));
+            throw new Exception(__('Payment not found', 'wp-rpg'));
         }
         
         // Already processed
         if (0 != $invoiceData[Stephino_Rpg_Db_Table_Messages::COL_MESSAGE_READ]) {
-            throw new Exception(__('Payment already processed', 'stephino-rpg'));
+            throw new Exception(__('Payment already processed', 'wp-rpg'));
         }
         
         // Get the package config
@@ -200,7 +200,7 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
         // Invalid Premium Package
         if (null === $packageConfig) {
             $this->getDb()->tableMessages()->deleteById($invoiceData[Stephino_Rpg_Db_Table_Messages::COL_ID]);
-            throw new Exception(__('Invalid premium package', 'stephino-rpg'));
+            throw new Exception(__('Invalid premium package', 'wp-rpg'));
         }
         
         $this->_assertTransactionalTables();
@@ -220,7 +220,7 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
             }
         }
         if (!isset($sale['state']) || 'completed' !== $sale['state']) {
-            throw new Exception(__('PayPal payment has not completed', 'stephino-rpg'));
+            throw new Exception(__('PayPal payment has not completed', 'wp-rpg'));
         }
 
         if (!preg_match(
@@ -228,19 +228,19 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
             $invoiceData[Stephino_Rpg_Db_Table_Messages::COL_MESSAGE_CONTENT],
             $invoiceParts
         )) {
-            throw new Exception(__('Invalid payment invoice', 'stephino-rpg'));
+            throw new Exception(__('Invalid payment invoice', 'wp-rpg'));
         }
         $amount = isset($sale['amount']) ? $sale['amount'] : null;
         if (!isset($amount['total'], $amount['currency']) || !is_numeric($amount['total']) || !is_string($amount['currency'])
             || number_format((float) $amount['total'], 2, '.', '') !== number_format((float) $invoiceParts[2], 2, '.', '')
             || strtoupper($amount['currency']) !== strtoupper($invoiceParts[3])) {
-            throw new Exception(__('PayPal payment amount does not match the invoice', 'stephino-rpg'));
+            throw new Exception(__('PayPal payment amount does not match the invoice', 'wp-rpg'));
         }
 
         $db = $this->getDb()->getWpDb();
         $messagesTable = $this->getDb()->tableMessages()->getTableName();
         if (false === $db->query('START TRANSACTION')) {
-            throw new Exception(__('Could not start payment transaction', 'stephino-rpg'));
+            throw new Exception(__('Could not start payment transaction', 'wp-rpg'));
         }
         try {
             $updated = $db->update(
@@ -257,12 +257,12 @@ class Stephino_Rpg_Db_Model_Invoices extends Stephino_Rpg_Db_Model {
                 array('%d', '%d')
             );
             if (1 !== $updated) {
-                throw new Exception(__('Payment already processed', 'stephino-rpg'));
+                throw new Exception(__('Payment already processed', 'wp-rpg'));
             }
 
             $gemBalance = $this->getDb()->tableUsers()->adjustGems($userId, $packageConfig->getGem());
             if (false === $db->query('COMMIT')) {
-                throw new Exception(__('Could not commit payment transaction', 'stephino-rpg'));
+                throw new Exception(__('Could not commit payment transaction', 'wp-rpg'));
             }
         } catch (Exception $exception) {
             $db->query('ROLLBACK');

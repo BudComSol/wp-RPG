@@ -38,12 +38,12 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
      */
     public function queuePremiumModifier($userId, $premiumModifierConfigId, $premiumModifierCount, $timelapseMode = true) {
         if (null === $premiumModifierConfig = Stephino_Rpg_Config::get()->premiumModifiers()->getById($premiumModifierConfigId)) {
-            throw new Exception(__('Invalid premium modifier', 'stephino-rpg'));
+            throw new Exception(__('Invalid premium modifier', 'wp-rpg'));
         }
         
         // Invalid quantity
         if ($premiumModifierCount < 1) {
-            throw new Exception(__('Invalid number of premium modifiers', 'stephino-rpg'));
+            throw new Exception(__('Invalid number of premium modifiers', 'wp-rpg'));
         }
         
         // Get the Queue ID
@@ -73,7 +73,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         if (null === $buildingConfig = Stephino_Rpg_Config::get()->buildings()->getById($buildingConfigId)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -114,7 +114,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         if (!is_array($cityRow)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -132,7 +132,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
             if (null === $buildingId) {
                 throw new Exception(
                     sprintf(
-                        __('Could not create (%s)', 'stephino-rpg'),
+                        __('Could not create (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                     )
                 );
@@ -175,7 +175,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         if (null === $researchFieldConfig = Stephino_Rpg_Config::get()->researchFields()->getById($researchFieldConfigId)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                 )
             );
@@ -207,7 +207,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
             if (null === $researchFieldId) {
                 throw new Exception(
                     sprintf(
-                        __('Could not create (%s)', 'stephino-rpg'),
+                        __('Could not create (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                     )
                 );
@@ -267,14 +267,14 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         
         // Invalid Entity Configuration
         if (null === $configEntity) {
-            throw new Exception(__('Invalid entity configuration ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid entity configuration ID', 'wp-rpg'));
         }
         
         // Get the parent configuration
         if (null === $configBuilding = $configEntity->getBuilding()) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -300,7 +300,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         if (null === $buildingRow) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -390,7 +390,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         
         // Validate the values
         if ($userId <= 0 || $itemId <= 0) {
-            throw new Exception(__('Invalid User or Item ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid User or Item ID', 'wp-rpg'));
         }
         
         // Sanitize the item type
@@ -467,7 +467,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
 
             // Invalid quantity
             if ($itemQuantity <= 0) {
-                throw new Exception(__('Invalid quantity', 'stephino-rpg'));
+                throw new Exception(__('Invalid quantity', 'wp-rpg'));
             }
 
             // Sanitize the duration
@@ -550,7 +550,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
 
                     // Counter breached
                     if ($queueCount >= $queueMax) {
-                        throw new Exception(__('Maximum queue reached', 'stephino-rpg'));
+                        throw new Exception(__('Maximum queue reached', 'wp-rpg'));
                     }
                 }
             }

@@ -74,7 +74,7 @@ $totalDefense = 0;
                             class="btn btn-default w-100" 
                             data-click="entityDialog" 
                             data-click-args="<?php echo $entityConfig->keyCollection();?>,<?php echo $entityConfig->getId();?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Entity::QUEUE_ACTION_DISBAND;?>">
-                            <span><?php echo esc_html__('Disband', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('Disband', 'wp-rpg');?></span>
                         </button>
                     <?php endif;?>
                     <button 
@@ -82,9 +82,9 @@ $totalDefense = 0;
                         data-click="entityDialog" 
                         data-click-args="<?php echo $entityConfig->keyCollection();?>,<?php echo $entityConfig->getId();?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Entity::QUEUE_ACTION_RECRUIT;?>">
                         <?php if ($entityConfig instanceof Stephino_Rpg_Config_Unit):?>
-                            <span><?php echo esc_html__('Recruit', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('Recruit', 'wp-rpg');?></span>
                         <?php else:?>
-                            <span><?php echo esc_html__('Build', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('Build', 'wp-rpg');?></span>
                         <?php endif;?>
                     </button>
                 </div>
@@ -125,7 +125,7 @@ $totalDefense = 0;
         <div class="row justify-content-center">
             <i><?php 
                 echo sprintf(
-                    esc_html__('There are no %s or %s garrisoned in this %s', 'stephino-rpg'),
+                    esc_html__('There are no %s or %s garrisoned in this %s', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigUnitsName(true),
                     Stephino_Rpg_Config::get()->core()->getConfigShipsName(true),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
@@ -137,7 +137,7 @@ $totalDefense = 0;
 <?php if (count($militaryBuildings)):?>
     <h5><span><?php 
         echo sprintf(
-            esc_html__('%s (military)', 'stephino-rpg'),
+            esc_html__('%s (military)', 'wp-rpg'),
             Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true)
         );
     ?></span></h5>
@@ -170,7 +170,7 @@ $totalDefense = 0;
                         </span>
                         <span class="label">
                             <span>
-                                <?php echo esc_html__('Level', 'stephino-rpg');?> <b><?php echo $buildingLevel;?></b>
+                                <?php echo esc_html__('Level', 'wp-rpg');?> <b><?php echo $buildingLevel;?></b>
                             </span>
                         </span>
                     </div>
@@ -207,7 +207,7 @@ $totalDefense = 0;
                             data-click-args="<?php echo $buildingConfig->getId();?>">
                             <span><?php 
                                 echo sprintf(
-                                    esc_html__('Visit %s', 'stephino-rpg'),
+                                    esc_html__('Visit %s', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName(true)
                                 );
                             ?></span>
@@ -218,7 +218,7 @@ $totalDefense = 0;
         </div>
     <?php endforeach; ?>
 <?php endif;?>
-<h5><span><?php echo esc_html__('Total military capabilities', 'stephino-rpg');?></span></h5>
+<h5><span><?php echo esc_html__('Total military capabilities', 'wp-rpg');?></span></h5>
 <div class="framed">
     <div class="row align-items-center">
         <div class="col-12 col-lg-6">

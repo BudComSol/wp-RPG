@@ -17,18 +17,18 @@
 ?>
 <div class="col-12 framed p-4">
     <?php if (null === $leaderBoard):?>
-        <?php echo esc_html__('The leader board did not initialize correctly, please try again', 'stephino-rpg');?>
+        <?php echo esc_html__('The leader board did not initialize correctly, please try again', 'wp-rpg');?>
     <?php else:?>
     <table class="table table-hover table-responsive-sm">
         <thead>
             <tr>
                 <th width="50">#</th>
-                <th width="200"><?php echo esc_html__('Nickname', 'stephino-rpg');?></th>
+                <th width="200"><?php echo esc_html__('Nickname', 'wp-rpg');?></th>
                 <th width="150">
                     <span 
                         data-effect="help"
                         data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_SCORE;?>">
-                        <?php echo esc_html__('Total score', 'stephino-rpg');?>
+                        <?php echo esc_html__('Total score', 'wp-rpg');?>
                     </span>
                 </th>
                 <?php if (Stephino_Rpg_Config::get()->core()->getSentryEnabled()):?>
@@ -40,17 +40,17 @@
                         </span>
                     </th>
                 <?php endif;?>
-                <th><?php echo esc_html__('Battles', 'stephino-rpg');?></th>
+                <th><?php echo esc_html__('Battles', 'wp-rpg');?></th>
                 <?php if (Stephino_Rpg_Config::get()->core()->getPtfEnabled()):?>
                     <th>
                         <span 
                             data-effect="help"
                             data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_GAME_ARENA;?>">
-                            <?php echo esc_html__('Game arena', 'stephino-rpg');?>
+                            <?php echo esc_html__('Game arena', 'wp-rpg');?>
                         </spa>
                     </th>
                 <?php endif;?>
-                <th><?php echo esc_html__('Online', 'stephino-rpg');?></th>
+                <th><?php echo esc_html__('Online', 'wp-rpg');?></th>
             </tr>
         </thead>
         <tbody>
@@ -87,22 +87,22 @@
                             </td>
                         <?php endif;?>
                         <td>
-                            <span class="tb-v" title="<?php echo esc_attr__('Victories', 'stephino-rpg');?>">
+                            <span class="tb-v" title="<?php echo esc_attr__('Victories', 'wp-rpg');?>">
                                 <?php echo $lbUserData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_VICTORIES];?>
                             </span> /
-                            <span class="tb-w" title="<?php echo esc_attr__('Impasses', 'stephino-rpg');?>">
+                            <span class="tb-w" title="<?php echo esc_attr__('Impasses', 'wp-rpg');?>">
                                 <?php echo $lbUserData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_DRAWS];?>
                             </span> /
-                            <span class="tb-d" title="<?php echo esc_attr__('Defeats', 'stephino-rpg');?>">
+                            <span class="tb-d" title="<?php echo esc_attr__('Defeats', 'wp-rpg');?>">
                                 <?php echo $lbUserData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_DEFEATS];?>
                             </span>
                         </td>
                         <?php if (Stephino_Rpg_Config::get()->core()->getPtfEnabled()):?>
                             <td>
-                                <span data-html="true" title="<?php echo esc_attr__('Times won', 'stephino-rpg');?>">
+                                <span data-html="true" title="<?php echo esc_attr__('Times won', 'wp-rpg');?>">
                                     &#x1f3c6; <?php echo Stephino_Rpg_Utils_Lingo::isuFormat($lbUserData[Stephino_Rpg_Db_Table_Users::COL_USER_PTF_WON]);?>
                                 </span> /
-                                <span data-html="true" title="<?php echo esc_html__('Times played', 'stephino-rpg');?>">
+                                <span data-html="true" title="<?php echo esc_html__('Times played', 'wp-rpg');?>">
                                     &#x1f3c1; <?php echo Stephino_Rpg_Utils_Lingo::isuFormat($lbUserData[Stephino_Rpg_Db_Table_Users::COL_USER_PTF_PLAYED]);?>
                                 </span>
                             </td>

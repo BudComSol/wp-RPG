@@ -41,7 +41,7 @@ $depResearchAreas = array_filter(
         <h5>
             <?php echo Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true);?> &#8250; <b><?php echo $configObject->getName(true);?></b>
             <?php if ($configObject->isMainBuilding()):?>
-            (<?php echo esc_html__('main', 'stephino-rpg');?>)
+            (<?php echo esc_html__('main', 'wp-rpg');?>)
             <?php endif;?>
         </h5>
     </div>
@@ -56,14 +56,14 @@ $depResearchAreas = array_filter(
         <div class="col-9">
             <div class="label item-level-number">
                 <span>
-                    <?php echo esc_html__('Level', 'stephino-rpg');?>
+                    <?php echo esc_html__('Level', 'wp-rpg');?>
                     <input 
                         type="number" 
                         autocomplete="off"
                         min="1" 
                         value="1" 
                         data-role="poly-level" 
-                        title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'stephino-rpg');?>" 
+                        title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'wp-rpg');?>"
                         class="form-control" />
                 </span>
             </div>
@@ -77,15 +77,15 @@ $depResearchAreas = array_filter(
 ?>
 <?php if (is_array($marketplaceData) && count($marketplaceData)):?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Market sell rates', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Market sell rates', 'wp-rpg');?></span></h6>
         <div class="col-12 p-2">
             <p>
-                <?php echo esc_html__('You can sell resources at the exchange rates below', 'stephino-rpg');?>
+                <?php echo esc_html__('You can sell resources at the exchange rates below', 'wp-rpg');?>
                 <?php if (Stephino_Rpg_Config::get()->core()->getMarketGain() > 0):?>
                     <br/>
                     <?php
                         echo sprintf(
-                            esc_html__('Buying resources costs %s more', 'stephino-rpg'),
+                            esc_html__('Buying resources costs %s more', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getMarketGain() . '</b>%'
                         );
                     ?>
@@ -120,7 +120,7 @@ $depResearchAreas = array_filter(
 <?php endif;?>
 <?php if (count($depUnits) || count($depShips) || count($depResearchAreas)):?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Designation', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Designation', 'wp-rpg');?></span></h6>
         <div class="col-12">
             <ul>
                 <?php foreach ($depUnits as $depUnit):?>
@@ -156,7 +156,7 @@ $depResearchAreas = array_filter(
 <?php endif;?>
 <?php if ($configObject->isMainBuilding() || $configObject->getUseWorkers()):?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Workers', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Workers', 'wp-rpg');?></span></h6>
         <div class="col-12 p-2">
             <?php 
                 if ($configObject->getUseWorkers()) {
@@ -173,12 +173,12 @@ $depResearchAreas = array_filter(
                     
                     // Display the result
                     echo sprintf(
-                        esc_html__('Requires %s workers to function at full capacity', 'stephino-rpg'),
+                        esc_html__('Requires %s workers to function at full capacity', 'wp-rpg'),
                         '<b>' . $buildingWorkersPoly . '</b>'
                     );
                 } else {
                     echo sprintf(
-                        esc_html__('Requires maximum %s to function at full capacity', 'stephino-rpg'),
+                        esc_html__('Requires maximum %s to function at full capacity', 'wp-rpg'),
                         '<b>' . Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true) . '</b>'
                     );
                 }
@@ -208,14 +208,14 @@ $depResearchAreas = array_filter(
 ?>
 <?php if (count($costData)):?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Cancellation policy', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Cancellation policy', 'wp-rpg');?></span></h6>
         <div class="col-12 p-2">
             <?php 
                 if ($configObject->getRefundPercent() == 0) {
-                    echo esc_html__('You will not be reimbursed when canceling an upgrade', 'stephino-rpg');
+                    echo esc_html__('You will not be reimbursed when canceling an upgrade', 'wp-rpg');
                 } else {
                     echo sprintf(
-                        esc_html__('You will receive a %s refund when canceling an upgrade', 'stephino-rpg'),
+                        esc_html__('You will receive a %s refund when canceling an upgrade', 'wp-rpg'),
                         '<b>' . $configObject->getRefundPercent() . '</b>%'
                     );
                 }
@@ -225,7 +225,7 @@ $depResearchAreas = array_filter(
 <?php endif;?>
 <?php if (null !== $configObject->getAttackPoints() || null !== $configObject->getDefensePoints()):?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Military capabilities', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Military capabilities', 'wp-rpg');?></span></h6>
         <div class="row">
             <?php
                 // Prepare the arguments
@@ -238,7 +238,7 @@ $depResearchAreas = array_filter(
                         <span>
                             <?php 
                                 echo sprintf(
-                                    esc_html__('%s points', 'stephino-rpg'),
+                                    esc_html__('%s points', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getMilitaryAttackName(true)
                                 );
                             ?>: <?php
@@ -262,7 +262,7 @@ $depResearchAreas = array_filter(
                         <span>
                             <?php 
                                 echo sprintf(
-                                    esc_html__('%s points', 'stephino-rpg'),
+                                    esc_html__('%s points', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getMilitaryDefenseName(true)
                                 );
                             ?>: <?php

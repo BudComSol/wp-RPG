@@ -30,7 +30,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
     // Get the entity name
     $entityName = null !== $entityConfig
         ? $entityConfig->getName(true)
-        : esc_html__('Unknown', 'stephino-rpg');
+        : esc_html__('Unknown', 'wp-rpg');
 ?>
     <div class="row framed p-0">
         <div data-effect="parallax" data-effect-args="<?php echo $entityKey;?>,<?php echo abs((int) $entityConfigId);?>"></div>
@@ -46,8 +46,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
         <?php 
             echo '<b>' . $entityName . '</b>: ' . sprintf(
                 Stephino_Rpg_Db_Table_Queues::ITEM_TYPE_UNIT == $entityType
-                    ? esc_html__('recruitment finished in %s', 'stephino-rpg')
-                    : esc_html__('construction finished in %s', 'stephino-rpg'),
+                    ? esc_html__('recruitment finished in %s', 'wp-rpg')
+                    : esc_html__('construction finished in %s', 'wp-rpg'),
                 '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $entityCityId) . '">'
                     . Stephino_Rpg_Db::get()->modelCities()->getName($entityCityId)
                 . '</span>'

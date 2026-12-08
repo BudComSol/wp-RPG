@@ -13,7 +13,10 @@
 class Stephino_Rpg {
     
     // Plugin slug
-    const PLUGIN_SLUG             = 'stephino-rpg';
+    const PLUGIN_SLUG             = 'wp-rpg';
+
+    // Keep existing uploads and public integrations compatible.
+    const LEGACY_SLUG             = 'stephino-rpg';
 
     // PRO plugin slug
     const PLUGIN_SLUG_PRO         = 'wp-rpg-pro';
@@ -25,7 +28,7 @@ class Stephino_Rpg {
     const PLUGIN_VARNAME          = 'stephino_rpg';
     
     // Plugin version
-    const PLUGIN_VERSION          = '0.4.5';
+    const PLUGIN_VERSION          = '0.4.6';
     
     // Pro Plugin minimum compatible version
     const PLUGIN_VERSION_PRO      = '0.2.1';

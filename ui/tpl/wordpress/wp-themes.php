@@ -27,10 +27,10 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
             <div class="info">
                 <?php echo Stephino_Rpg::PLUGIN_NAME;?> 
                 <span class="version">v. <?php echo Stephino_Rpg::PLUGIN_VERSION;?></span>
-                <?php echo esc_html__('Themes', 'stephino-rpg');?>
+                <?php echo esc_html__('Themes', 'wp-rpg');?>
                 <?php if (null !== $themeSlug): ?>
                     &gt; <b><?php echo esc_html(Stephino_Rpg_Utils_Themes::getTheme($themeSlug)->getName());?></b>
-                    <?php if (!Stephino_Rpg_Utils_Themes::getTheme($themeSlug)->isActive()):?>(<?php echo esc_html__('Inactive', 'stephino-rpg');?>)<?php endif;?>
+                    <?php if (!Stephino_Rpg_Utils_Themes::getTheme($themeSlug)->isActive()):?>(<?php echo esc_html__('Inactive', 'wp-rpg');?>)<?php endif;?>
                 <?php endif;?>
             </div>
         </div>
@@ -43,17 +43,17 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                     <div class="card col-12 <?php if ($theme->isActive()):?>active<?php endif;?>">
                         <h4>
                             <span>
-                                <?php if (!$theme->isDefault()) { echo esc_html__('Theme', 'stephino-rpg');} ?>
+                                <?php if (!$theme->isDefault()) { echo esc_html__('Theme', 'wp-rpg');} ?>
                                 <b><?php echo esc_html($theme->getThemeSlug());?></b>
-                                <?php echo esc_html__('by', 'stephino-rpg');?> 
+                                <?php echo esc_html__('by', 'wp-rpg');?>
                                 <a rel="noreferrer" target="_blank" href="<?php echo esc_attr($theme->getAuthorUrl());?>"><?php 
-                                    echo strlen($theme->getAuthor()) ? esc_html($theme->getAuthor()) : esc_html__('Unknown', 'stephino-rpg');
+                                    echo strlen($theme->getAuthor()) ? esc_html($theme->getAuthor()) : esc_html__('Unknown', 'wp-rpg');
                                 ?></a>
-                                <?php if ($theme->isDefault()) { echo '(' . esc_html__('Design locked', 'stephino-rpg') . ')'; } ?>
+                                <?php if ($theme->isDefault()) { echo '(' . esc_html__('Design locked', 'wp-rpg') . ')'; } ?>
                             </span>
                             
                             <?php if (!$theme->isDefault()):?>
-                                <span data-role="export" class="btn btn-primary ml-2"><?php echo esc_html__('Export', 'stephino-rpg');?></span>
+                                <span data-role="export" class="btn btn-primary ml-2"><?php echo esc_html__('Export', 'wp-rpg');?></span>
                             <?php endif;?>
                                 
                             <?php if (!$theme->isDefault() && !$theme->isActive()):?>
@@ -77,7 +77,7 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                                                 );
                                             ?>" 
                                             class="btn <?php echo ($theme->isActive() ? 'btn-info' : 'btn-primary');?> w-100">
-                                            <?php echo esc_html__('Design', 'stephino-rpg');?>
+                                            <?php echo esc_html__('Design', 'wp-rpg');?>
                                         </a>
                                     </div>
                                 <?php endif;?>
@@ -90,13 +90,13 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                                                     : 'btn-info'
                                             );
                                             ?> w-100">
-                                            <?php echo esc_html__('Activate', 'stephino-rpg') . (Stephino_Rpg::get()->isPro() ? '' : ' &#x1F512;');?>
+                                            <?php echo esc_html__('Activate', 'wp-rpg') . (Stephino_Rpg::get()->isPro() ? '' : ' &#x1F512;');?>
                                         </button>
                                     </div>
                                 <?php else:?>
                                     <?php if (1 === count(Stephino_Rpg_Utils_Themes::getInstalled())):?>
                                         <div class="col">
-                                            <div class="btn btn-info w-100" data-role="add"><?php echo esc_html__('Modify design', 'stephino-rpg');?></div>
+                                            <div class="btn btn-info w-100" data-role="add"><?php echo esc_html__('Modify design', 'wp-rpg');?></div>
                                         </div>
                                     <?php else:?>
                                         <div class="col">
@@ -122,7 +122,7 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                 <div 
                     data-role="explorer" 
                     data-explorer-theme="<?php echo $themeSlug;?>"
-                    data-explorer-title="<?php echo esc_attr__('Theme assets', 'stephino-rpg');?>">
+                    data-explorer-title="<?php echo esc_attr__('Theme assets', 'wp-rpg');?>">
                 </div>
             </div>
             <div class="col-12 col-lg-8 col-xl-9">
@@ -143,8 +143,8 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                 <div class="modal-header no-gutters">
                     <h5 class="modal-title"><?php 
                         echo 1 === count(Stephino_Rpg_Utils_Themes::getInstalled())
-                            ? esc_html__('Create your first theme', 'stephino-rpg')
-                            : esc_html__('Create a new theme', 'stephino-rpg');
+                            ? esc_html__('Create your first theme', 'wp-rpg')
+                            : esc_html__('Create a new theme', 'wp-rpg');
                     ?></h5>
                     <button type="button" class="close" data-dismiss="modal">
                         <span aria-hidden="true">&times;</span>
@@ -155,14 +155,14 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                         <?php if (1 === count(Stephino_Rpg_Utils_Themes::getInstalled())):?>
                             <div class="row">
                                 <div class="col-12 text-center">
-                                    <h5><?php echo esc_html__('Design modifications are only allowed as part of themes', 'stephino-rpg');?></h5>
+                                    <h5><?php echo esc_html__('Design modifications are only allowed as part of themes', 'wp-rpg');?></h5>
                                 </div>
                             </div>
                         <?php endif;?>
                         <div class="row mt-4 form-row">
                             <div class="col-12 col-lg-3">
                                 <label for="themeName">
-                                    <h4><?php echo esc_html__('Theme name', 'stephino-rpg');?></h4>
+                                    <h4><?php echo esc_html__('Theme name', 'wp-rpg');?></h4>
                                 </label>
                             </div>
                             <div class="col-12 col-lg-9 param-input">
@@ -178,10 +178,10 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                         <div class="row form-row">
                             <div class="col-12 col-lg-3">
                                 <label for="themeLicense">
-                                    <h4><?php echo esc_html__('License', 'stephino-rpg');?></h4>
+                                    <h4><?php echo esc_html__('License', 'wp-rpg');?></h4>
                                     <div class="param-desc">
                                         <?php echo sprintf(
-                                            esc_html__('All themes are licensed under %s', 'stephino-rpg'),
+                                            esc_html__('All themes are licensed under %s', 'wp-rpg'),
                                             Stephino_Rpg_Theme::LICENSE_NAME
                                         );?>
                                     </div>
@@ -199,9 +199,9 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                         <div class="row form-row">
                             <div class="col-12 col-lg-3">
                                 <label for="themeTemplate">
-                                    <h4><?php echo esc_html__('Template', 'stephino-rpg');?></h4>
+                                    <h4><?php echo esc_html__('Template', 'wp-rpg');?></h4>
                                     <div class="param-desc">
-                                        <?php echo esc_html__('Start a new theme by modifying an existing one', 'stephino-rpg');?>
+                                        <?php echo esc_html__('Start a new theme by modifying an existing one', 'wp-rpg');?>
                                     </div>
                                 </label>
                             </div>
@@ -210,7 +210,7 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                                     <?php foreach(Stephino_Rpg_Utils_Themes::getInstalled() as $theme): ?>
                                         <option value="<?php echo esc_attr($theme->getThemeSlug());?>"><?php 
                                             echo esc_html($theme->getName()) . ' ' 
-                                                . esc_html__('by', 'stephino-rpg') . ' ' 
+                                                . esc_html__('by', 'wp-rpg') . ' '
                                                 . esc_html($theme->getAuthor());
                                         ?></option>
                                     <?php endforeach;?>
@@ -222,14 +222,14 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                                 <input 
                                     type="submit" 
                                     class="btn <?php echo (1 === count(Stephino_Rpg_Utils_Themes::getInstalled()) ? 'btn-info' : 'btn-primary');?> w-100" 
-                                    value="<?php echo esc_attr__('Create theme', 'stephino-rpg');?>" />
+                                    value="<?php echo esc_attr__('Create theme', 'wp-rpg');?>" />
                             </div>
                         </div>
                     </form>
                     <div class="row mt-4 form-row">
                         <div class="col-12">
-                            <span data-role="divider"><?php echo esc_html__('Or', 'stephino-rpg');?></span>
-                            <button class="btn btn-primary w-100" data-role="import"><?php echo esc_html__('Import theme', 'stephino-rpg');?></button>
+                            <span data-role="divider"><?php echo esc_html__('Or', 'wp-rpg');?></span>
+                            <button class="btn btn-primary w-100" data-role="import"><?php echo esc_html__('Import theme', 'wp-rpg');?></button>
                         </div>
                     </div>
                 </div>

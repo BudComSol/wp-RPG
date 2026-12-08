@@ -96,9 +96,15 @@ class Stephino_Rpg_Utils_Sanitizer {
      * @return string|null Sanitized Page or null
      */
     public static function getPage() {
-        return isset($_GET) && is_array($_GET) && isset($_GET[self::CALL_PAGE]) 
+        $page = isset($_GET) && is_array($_GET) && isset($_GET[self::CALL_PAGE])
             ? preg_replace('%[^\w\-]+%', '', $_GET[self::CALL_PAGE])
             : null;
+
+        return null === $page ? null : preg_replace(
+            '/^' . preg_quote(Stephino_Rpg::LEGACY_SLUG, '/') . '(?=-|$)/',
+            Stephino_Rpg::PLUGIN_SLUG,
+            $page
+        );
     }
     
     /**

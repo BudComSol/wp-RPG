@@ -49,7 +49,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         if (null === $cityConfig) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -76,7 +76,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Information', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Information', 'wp-rpg'),
             ),
             $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID]
         );
@@ -99,7 +99,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         
         // Already the Metropolis
         if ($cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_IS_CAPITAL]) {
-            throw new Exception(__('This is already your empire\'s metropolis', 'stephino-rpg'));
+            throw new Exception(__('This is already your empire\'s metropolis', 'wp-rpg'));
         }
         
         // Get the city configuration
@@ -111,7 +111,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         if (null === $cityConfig) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -125,7 +125,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         
         // Metropolis cannot be changed
         if (!count($costData)) {
-            throw new Exception(__('Metropolis cannot be changed', 'stephino-rpg'));
+            throw new Exception(__('Metropolis cannot be changed', 'wp-rpg'));
         }
         
         // Show the dialog
@@ -133,7 +133,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Move metropolis', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Move metropolis', 'wp-rpg'),
             ),
             $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID]
         );
@@ -216,7 +216,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Garrison', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Garrison', 'wp-rpg'),
             ),
             $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID]
         );
@@ -250,13 +250,13 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         
         // No workers used
         if (!$workersUsed) {
-            throw new Exception(__('Workers are not needed', 'stephino-rpg'));
+            throw new Exception(__('Workers are not needed', 'wp-rpg'));
         }
         
         require self::dialogTemplatePath(self::TEMPLATE_WORKFORCE);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Workforce', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Workforce', 'wp-rpg'),
             ),
             $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID]
         );
@@ -289,13 +289,13 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         
         // Nothing to unlock
         if (!count($unlockStages)) {
-            throw new Exception(__('No stages to unlock', 'stephino-rpg'));
+            throw new Exception(__('No stages to unlock', 'wp-rpg'));
         }
         
         require self::dialogTemplatePath(self::TEMPLATE_STAGES);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Progress', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Progress', 'wp-rpg'),
             ),
             $cityId
         );
@@ -319,12 +319,12 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         
         // Get the city information
         if (null === $cityData = Stephino_Rpg_Db::get()->tableCities()->getById($cityId)) {
-            throw new Exception(__('Not found', 'stephino-rpg'));
+            throw new Exception(__('Not found', 'wp-rpg'));
         }
 
         // Get the user information
         if (null === $userInfo = Stephino_Rpg_Db::get()->tableUsers()->getById($cityData[Stephino_Rpg_Db_Table_Cities::COL_CITY_USER_ID])) {
-            throw new Exception(__('Has no owner', 'stephino-rpg'));
+            throw new Exception(__('Has no owner', 'wp-rpg'));
         }
         
         // Our city
@@ -439,7 +439,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Queues', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Queues', 'wp-rpg'),
             ),
             $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID]
         );

@@ -26,7 +26,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Premium extends Stephino_Rpg_Renderer_Aj
         self::setModalSize(self::MODAL_SIZE_LARGE);
         
         if (!count(Stephino_Rpg_Config::get()->premiumPackages()->getAll())) {
-            throw new Exception(__('No premium packages available', 'stephino-rpg'));
+            throw new Exception(__('No premium packages available', 'wp-rpg'));
         }
         
         // Get the user data
@@ -34,7 +34,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Premium extends Stephino_Rpg_Renderer_Aj
         
         require self::dialogTemplatePath(self::TEMPLATE_PACKAGES);
         return Stephino_Rpg_Renderer_Ajax::wrap(array(
-            self::RESULT_TITLE => '&#11088; ' . __('Packages', 'stephino-rpg'),
+            self::RESULT_TITLE => '&#11088; ' . __('Packages', 'wp-rpg'),
         ));
     }
     
@@ -45,7 +45,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Premium extends Stephino_Rpg_Renderer_Aj
      */
     public static function ajaxModifiersList() {
         if (!count(Stephino_Rpg_Config::get()->premiumModifiers()->getAll())) {
-            throw new Exception(__('No premium modifiers available', 'stephino-rpg'));
+            throw new Exception(__('No premium modifiers available', 'wp-rpg'));
         }
         
         // Store the premium packages
@@ -69,7 +69,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Premium extends Stephino_Rpg_Renderer_Aj
         require self::dialogTemplatePath(self::TEMPLATE_MODIFIERS);
         
         return Stephino_Rpg_Renderer_Ajax::wrap(array(
-            self::RESULT_TITLE => '&#11088; ' . __('Modifiers', 'stephino-rpg'),
+            self::RESULT_TITLE => '&#11088; ' . __('Modifiers', 'wp-rpg'),
         ));
     }
 }

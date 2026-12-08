@@ -55,7 +55,7 @@ class Stephino_Rpg_Db_Model_Sentries extends Stephino_Rpg_Db_Model {
         $uploadDir = wp_upload_dir();
         
         // Store the paths
-        $this->_sentryPath = rtrim($uploadDir['basedir'], '/\\') . '/' . Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::FOLDER_SENTRIES;
+        $this->_sentryPath = rtrim($uploadDir['basedir'], '/\\') . '/' . Stephino_Rpg::LEGACY_SLUG . '/' . Stephino_Rpg::FOLDER_SENTRIES;
     }
     
     /**
@@ -173,14 +173,14 @@ class Stephino_Rpg_Db_Model_Sentries extends Stephino_Rpg_Db_Model {
         if (!isset($this->_cache[$cacheKey])) {
             $this->_cache[$cacheKey] = $actionLabel
                 ? array(
-                    self::CHALLENGE_ATTACK  => __('Improve attack', 'stephino-rpg'),
-                    self::CHALLENGE_DEFENSE => __('Improve defense', 'stephino-rpg'),
-                    self::CHALLENGE_LOOTING => __('Improve looting', 'stephino-rpg'),
+                    self::CHALLENGE_ATTACK  => __('Improve attack', 'wp-rpg'),
+                    self::CHALLENGE_DEFENSE => __('Improve defense', 'wp-rpg'),
+                    self::CHALLENGE_LOOTING => __('Improve looting', 'wp-rpg'),
                 )
                 : array(
-                    self::CHALLENGE_ATTACK  => __('Attack', 'stephino-rpg'),
-                    self::CHALLENGE_DEFENSE => __('Defense', 'stephino-rpg'),
-                    self::CHALLENGE_LOOTING => __('Looting', 'stephino-rpg'),
+                    self::CHALLENGE_ATTACK  => __('Attack', 'wp-rpg'),
+                    self::CHALLENGE_DEFENSE => __('Defense', 'wp-rpg'),
+                    self::CHALLENGE_LOOTING => __('Looting', 'wp-rpg'),
                 );
 
             // Looting not available
@@ -285,14 +285,14 @@ class Stephino_Rpg_Db_Model_Sentries extends Stephino_Rpg_Db_Model {
                     Stephino_Rpg_Utils_Folder::get()->fileSystem()->mkdir(dirname($this->_sentryPath));
                 }
                 if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->mkdir($this->_sentryPath)) {
-                    throw new Exception(__('Could not create new directory', 'stephino-rpg') . '( ' . self::NAME . ')');
+                    throw new Exception(__('Could not create new directory', 'wp-rpg') . '( ' . self::NAME . ')');
                 }
             }
             
             // Create the avatar folder
             if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_dir($this->_sentryPath . '/' . $userId)) {
                 if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->mkdir($this->_sentryPath . '/' . $userId)) {
-                    throw new Exception(__('Could not create new directory', 'stephino-rpg') . '( ' . self::NAME . '/' . $userId . ')');
+                    throw new Exception(__('Could not create new directory', 'wp-rpg') . '( ' . self::NAME . '/' . $userId . ')');
                 }
             }
             

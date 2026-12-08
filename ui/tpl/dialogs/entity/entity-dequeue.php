@@ -29,7 +29,7 @@
     <div class="framed">
         <div data-role="totalEffect">
             <?php 
-                $costTitle = esc_html__('Refund', 'stephino-rpg');
+                $costTitle = esc_html__('Refund', 'wp-rpg');
                 $costDiscount = Stephino_Rpg_Renderer_Ajax_Action::getDiscount($entityConfig);
                 $costRefundMode = true;
                 $costRefundPercent = 100;
@@ -55,10 +55,10 @@
                 class="btn btn-warning w-100"
                 data-click="entityQueue"
                 data-click-args="<?php echo $entityKey;?>,<?php echo $entityConfig->getId();?>,0">
-                <span><?php echo esc_html__('Remove from queue', 'stephino-rpg');?></span>
+                <span><?php echo esc_html__('Remove from queue', 'wp-rpg');?></span>
             </button>
         <?php else:?>
-            <span class="alert alert-warning"><?php echo esc_html__('This entity is not queued', 'stephino-rpg');?></span>
+            <span class="alert alert-warning"><?php echo esc_html__('This entity is not queued', 'wp-rpg');?></span>
         <?php endif; ?>
     </div>
 </div>

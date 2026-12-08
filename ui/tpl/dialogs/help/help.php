@@ -73,7 +73,7 @@
                                 break;
                             
                             case $collectionItem instanceof Stephino_Rpg_Config_PremiumModifiers;
-                                $collectionItemName = '&#11088; ' . esc_html__('Modifiers', 'stephino-rpg');
+                                $collectionItemName = '&#11088; ' . esc_html__('Modifiers', 'wp-rpg');
                                 break;
                             
                             default:
@@ -114,7 +114,7 @@
                                         <?php endif;?>
                                         data-effect="helpMenuItem"
                                         data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,0">
-                                        <span><?php echo esc_html__('About the game', 'stephino-rpg');?></span>
+                                        <span><?php echo esc_html__('About the game', 'wp-rpg');?></span>
                                     </li>
                                     <?php else:?>
                                         <?php 
@@ -139,7 +139,7 @@
                                                     <?php if (strlen($configItem->getName())):?>
                                                         <?php echo $configItem->getName(true);?>
                                                     <?php else:?>
-                                                        <i><?php echo esc_html__('empty', 'stephino-rpg');?></i>
+                                                        <i><?php echo esc_html__('empty', 'wp-rpg');?></i>
                                                     <?php endif;?>
                                                 </span>
                                                 <?php if ($collectionItem instanceof Stephino_Rpg_Config_ResearchAreas):?>
@@ -156,7 +156,7 @@
                                                                         <?php if (strlen($researchFieldConfig->getName())):?>
                                                                             <?php echo $researchFieldConfig->getName(true);?>
                                                                         <?php else :?>
-                                                                            <i><?php echo esc_html__('empty', 'stephino-rpg');?></i>
+                                                                            <i><?php echo esc_html__('empty', 'wp-rpg');?></i>
                                                                         <?php endif;?>
                                                                     </span>
                                                                 </li>

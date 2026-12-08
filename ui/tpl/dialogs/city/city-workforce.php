@@ -24,7 +24,7 @@ $currentWorkers = 0;
     <div class="col-12">
         <h5>
             <span>
-                <?php echo esc_html__('Assign workers', 'stephino-rpg');?>
+                <?php echo esc_html__('Assign workers', 'wp-rpg');?>
             </span>
         </h5>
     </div>
@@ -82,12 +82,12 @@ $currentWorkers = 0;
                         <b><?php echo $buildingConfig->getName(true);?></b>
                     </span>
                     <?php if ((int) $buildingData[Stephino_Rpg_Db_Table_Buildings::COL_BUILDING_LEVEL] > 0):?>
-                        <?php echo esc_html__('level', 'stephino-rpg');?> <b><?php echo $buildingData[Stephino_Rpg_Db_Table_Buildings::COL_BUILDING_LEVEL];?></b>
+                        <?php echo esc_html__('level', 'wp-rpg');?> <b><?php echo $buildingData[Stephino_Rpg_Db_Table_Buildings::COL_BUILDING_LEVEL];?></b>
                     <?php endif;?>
                 </div>
                 <div class="col-12 col-lg-9 text-center">
                     <?php if ((int) $buildingData[Stephino_Rpg_Db_Table_Buildings::COL_BUILDING_LEVEL] <= 0):?>
-                        <i><?php echo esc_html__('Under construction', 'stephino-rpg');?></i>
+                        <i><?php echo esc_html__('Under construction', 'wp-rpg');?></i>
                     <?php else:?>
                         <div class="row">
                             <input 
@@ -111,7 +111,7 @@ $currentWorkers = 0;
         <?php if (!$foundBuildings):?>
             <div class="row mb-2">
                 <div class="col-12 text-center">
-                    <?php echo esc_html__('There is no need for workers yet', 'stephino-rpg');?>
+                    <?php echo esc_html__('There is no need for workers yet', 'wp-rpg');?>
                 </div>
             </div>
         <?php endif;?>
@@ -122,7 +122,7 @@ $currentWorkers = 0;
                 <div class="col-12 col-lg-9">
                     <div 
                         data-role="assigned-workers-bar"
-                        title="<?php echo esc_attr__('Assigned workers', 'stephino-rpg');?>" 
+                        title="<?php echo esc_attr__('Assigned workers', 'wp-rpg');?>"
                         data-effect="staticBar" 
                         data-effect-args="<?php echo $currentWorkers;?>,<?php echo $maxWorkers;?>">
                     </div>
@@ -145,7 +145,7 @@ $currentWorkers = 0;
     <div class="col-12">
         <button class="btn w-100" data-click="goBack">
             <span>
-                <b><?php echo esc_html__('Go Back', 'stephino-rpg');?></b>
+                <b><?php echo esc_html__('Go Back', 'wp-rpg');?></b>
             </span>
         </button>
     </div>

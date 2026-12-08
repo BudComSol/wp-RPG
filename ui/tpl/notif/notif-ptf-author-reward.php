@@ -24,7 +24,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
             <div class="col-12">
                 <?php 
                     echo sprintf(
-                        esc_html__('%s has won your game, %s', 'stephino-rpg'),
+                        esc_html__('%s has won your game, %s', 'wp-rpg'),
                         '<span data-click="userViewProfile" data-click-args="' . abs((int) $playerId) . '"><b>' . esc_html($playerName) . '</b></span>',
                         '<span data-click="dialog" data-click-args="dialogUserArenaPlay,' . abs((int) $ptfId) . '">'
                             . esc_html($ptfName)
@@ -36,7 +36,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
                 <span class="res res-<?php echo Stephino_Rpg_Renderer_Ajax::RESULT_RES_GEM;?>">
                     <div class="icon"></div>
                     <span>
-                        <?php echo esc_html__('You have earned', 'stephino-rpg');?> <b><?php echo abs((int) $rewardGems);?></b> <?php echo Stephino_Rpg_Config::get()->core()->getResourceGemName(true);?>
+                        <?php echo esc_html__('You have earned', 'wp-rpg');?> <b><?php echo abs((int) $rewardGems);?></b> <?php echo Stephino_Rpg_Config::get()->core()->getResourceGemName(true);?>
                     </span>
                 </span>
             </div>

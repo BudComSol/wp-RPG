@@ -64,13 +64,13 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
     public static function ajaxCellsWorld($data) {
         // Sanitize X
         if (!isset($data[self::REQUEST_X])) {
-            throw new Exception(__('X coordinate not provided', 'stephino-rpg'));
+            throw new Exception(__('X coordinate not provided', 'wp-rpg'));
         }
         $coordX = intval($data[self::REQUEST_X]);
         
         // Sanitize Y
         if (!isset($data[self::REQUEST_Y])) {
-            throw new Exception(__('Y coordinate not provided', 'stephino-rpg'));
+            throw new Exception(__('Y coordinate not provided', 'wp-rpg'));
         }
         $coordY = intval($data[self::REQUEST_Y]);
         
@@ -185,7 +185,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
         if (!isset($data[self::REQUEST_ISLAND_ID])) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );
@@ -196,7 +196,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
         if (null === $islandData = Stephino_Rpg_Db::get()->tableIslands()->getById($islandId)) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );
@@ -211,7 +211,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
             ->getById($islandData[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_CONFIG_ID])) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );
@@ -223,7 +223,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
             ->getById($islandData[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_STATUE_CONFIG_ID])) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandStatueName()
                 )
             );
@@ -410,7 +410,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
     public static function ajaxCellsCity($data) {
         if (!isset($data[self::REQUEST_CITY_ID])) {
             throw new Exception(
-                __('Invalid request', 'stephino-rpg')
+                __('Invalid request', 'wp-rpg')
             );
         }
         $cityId = intval($data[self::REQUEST_CITY_ID]);
@@ -463,7 +463,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
         if (!count($buildingsData)) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -473,7 +473,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
         if (null === $configCity) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );

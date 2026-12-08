@@ -21,7 +21,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
 
     $premiumPackageName = null !== $premiumPackageConfig 
         ? $premiumPackageConfig->getName()
-        : __('Unknown premium package', 'stephino-rpg');
+        : __('Unknown premium package', 'wp-rpg');
 
     $premiumPackageGems = null !== $premiumPackageConfig
         ? $premiumPackageConfig->getGem()
@@ -30,7 +30,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
     <div class="col-12">
         <?php 
             echo sprintf(
-                esc_html__('Thank you for purchasing %s', 'stephino-rpg'),
+                esc_html__('Thank you for purchasing %s', 'wp-rpg'),
                 '<span data-click="dialog" data-click-args="dialogPremiumPackageList">'
                     . esc_html($premiumPackageName)
                 . '</span>'
@@ -39,7 +39,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
         <br/>
         <?php 
             echo sprintf(
-                esc_html__('You have acquired %s', 'stephino-rpg'),
+                esc_html__('You have acquired %s', 'wp-rpg'),
                 '<div class="res res-' . Stephino_Rpg_Renderer_Ajax::RESULT_RES_GEM . '">'
                     . '<div class="icon"></div>'
                     . '<span><b>' . number_format($premiumPackageGems) . '</b> ' . Stephino_Rpg_Config::get()->core()->getResourceGemName(true) . '</span>'

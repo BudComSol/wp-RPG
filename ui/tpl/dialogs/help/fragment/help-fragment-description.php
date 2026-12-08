@@ -38,7 +38,7 @@
                 <?php if (strlen($configObject->getDescription())):?>
                     <?php echo Stephino_Rpg_Utils_Lingo::markdown($configObject->getDescription());?>
                 <?php else:?>
-                    <i class="w-100 text-center"><?php echo esc_html__('no details available', 'stephino-rpg');?></i>
+                    <i class="w-100 text-center"><?php echo esc_html__('no details available', 'wp-rpg');?></i>
                 <?php endif;?>
             </div>
         </div>

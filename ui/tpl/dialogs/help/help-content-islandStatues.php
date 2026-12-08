@@ -25,14 +25,14 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
         <div class="col-9">
             <div class="label islandStatue-level-number">
                 <span>
-                    <?php echo esc_html__('Level', 'stephino-rpg');?>
+                    <?php echo esc_html__('Level', 'wp-rpg');?>
                     <input 
                         type="number" 
                         autocomplete="off"
                         min="1" 
                         value="1" 
                         data-role="poly-level" 
-                        title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'stephino-rpg');?>" 
+                        title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'wp-rpg');?>"
                         class="form-control" />
                 </span>
             </div>
@@ -46,12 +46,12 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
 ?>
 <?php if (count($costData) || count($productionData)):?>
     <div class="col-12 p-2">
-        <h6 class="heading"><span><?php echo esc_html__('Game rules', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Game rules', 'wp-rpg');?></span></h6>
         <ul>
-            <li><?php echo esc_html__('Upgrades are instantaneous', 'stephino-rpg');?></li>
+            <li><?php echo esc_html__('Upgrades are instantaneous', 'wp-rpg');?></li>
             <li><?php 
                 echo sprintf(
-                    esc_html__('%s: Players can anonymously upgrade them where they have established at least one %s', 'stephino-rpg'),
+                    esc_html__('%s: Players can anonymously upgrade them where they have established at least one %s', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandStatuesName(true),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                 );

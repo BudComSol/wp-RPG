@@ -105,9 +105,17 @@ All themes are licensed under Creative Commons Attribution Share-Alike 4.0
 
 == Installation ==
 
-1. Upload the `stephino-rpg` folder to the `/wp-content/plugins/` directory
+1. Upload the `wp-rpg` folder to the `/wp-content/plugins/` directory
 2. Activate the 'WP RPG' plugin through the 'Plugins' menu in WordPress
 3. Go to 'after activation' below
+
+When using a GitHub source download, rename the extracted folder (for example, `wp-rpg-master`) to `wp-rpg` before uploading it. Plugin Check uses the installed folder name as the expected text domain; this plugin and its bundled translations use `wp-rpg`.
+
+= Upgrading from the old plugin folder =
+
+Back up the database and `wp-content/uploads/stephino-rpg/`, then deactivate the existing plugin without deleting it through WordPress (deleting runs the data-removing uninstaller). Replace the old plugin directory with this release in `wp-content/plugins/wp-rpg/` and reactivate wp-RPG. Never activate both copies. On multisite, reactivate it for the same sites or network as before.
+
+Existing database tables, options, and uploaded themes and sentries keep their legacy storage names. Old admin links, `[stephino-rpg]` shortcodes, Gutenberg blocks, and REST endpoints remain compatible. Internal PHP classes and companion integration names are unchanged.
 
 = After activation =
 
@@ -126,7 +134,7 @@ You can also click on the question mark (?) symbols to learn more.
 For more information and real-time support from other players, please head on to [Discord](https://discord.gg/32gFsSm).
 
 = How do I embed this? =
-You can use either the **[stephino-rpg]** shortcode or the **WP RPG** Gutenberg block anywhere you want.
+You can use either the **[wp-rpg]** shortcode or the **WP RPG** Gutenberg block anywhere you want. Existing **[stephino-rpg]** shortcodes continue to work.
 Unauthenticated players will be greeted with a login page.
 
 = Where is the music? =

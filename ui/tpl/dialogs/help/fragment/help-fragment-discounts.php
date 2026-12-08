@@ -17,9 +17,9 @@ $validDiscountsUnits = $configObject->getEnablesDiscountUnits() && is_array($con
 $validDiscountsShips = $configObject->getEnablesDiscountShips() && is_array($configObject->getDiscountShips());
 if ($validDiscountsBuildings || $validDiscountsUnits || $validDiscountsShips): ?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Discounts', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Discounts', 'wp-rpg');?></span></h6>
         <div class="col-12">
-            <p><?php echo esc_html__('A discount is applied to the following items:', 'stephino-rpg');?></p>
+            <p><?php echo esc_html__('A discount is applied to the following items:', 'wp-rpg');?></p>
             <ul>
                 <?php if ($validDiscountsBuildings): foreach ($configObject->getDiscountBuildings() as $buildingConfig):?>
                     <li>

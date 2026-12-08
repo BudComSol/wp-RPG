@@ -106,7 +106,7 @@ class Stephino_Rpg_Task_Initializer {
             } else {
                 // Add the user
                 if (null === $userId = $db->tableUsers()->create()) {
-                    throw new Exception(__('Could not create a new user', 'stephino-rpg'));
+                    throw new Exception(__('Could not create a new user', 'wp-rpg'));
                 }
             }
             
@@ -137,7 +137,7 @@ class Stephino_Rpg_Task_Initializer {
                 if (null === $islandConfig) {
                     throw new Exception(
                         sprintf(
-                            __('Invalid configuration (%s)', 'stephino-rpg'),
+                            __('Invalid configuration (%s)', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                         )
                     );

@@ -23,11 +23,11 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
 <div class="col-12 framed p-4">
     <h4>
         <?php echo esc_html($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_NAME]);?>
-        <span title="<?php echo esc_attr__('Width and height', 'stephino-rpg');?>">
+        <span title="<?php echo esc_attr__('Width and height', 'wp-rpg');?>">
             (<?php echo $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_WIDTH];?>&times;<?php echo $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_HEIGHT];?>)
         </span>
         <?php if (0 !== $authorId):?>
-            <?php echo esc_html__('by', 'stephino-rpg');?>
+            <?php echo esc_html__('by', 'wp-rpg');?>
             <span 
                 data-click="dialog" 
                 data-click-args="dialogUserArenaList,<?php echo $authorId;?>">
@@ -42,7 +42,7 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
                 title="<?php 
                     echo '<b>' . number_format($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_RATING], 2) . '</b>, '
                         . number_format($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_RATING_COUNT]) . ' '
-                        . _n('rating', 'ratings', $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_RATING_COUNT], 'stephino-rpg');
+                        . _n('rating', 'ratings', $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_RATING_COUNT], 'wp-rpg');
                 ?>"
                 data-effect="ptfStars" 
                 data-effect-args="<?php echo round($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_RATING], 2);?>"></div>
@@ -55,12 +55,12 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
                     <span 
                         class="badge badge-warning <?php if (!$ptfPublic):?>d-inline-block<?php endif;?>"
                         data-vis="<?php echo Stephino_Rpg_Db_Table_Ptfs::PTF_VISIBILITY_PRIVATE;?>">
-                        <?php echo esc_html__('Private', 'stephino-rpg');?>
+                        <?php echo esc_html__('Private', 'wp-rpg');?>
                     </span>
                     <span 
                         class="badge badge-primary <?php if ($ptfPublic && !$ptfApproved):?>d-inline-block<?php endif;?>"
                         data-vis="<?php echo Stephino_Rpg_Db_Table_Ptfs::PTF_VISIBILITY_PUBLIC;?>">
-                        &#9989; <?php echo esc_html__('Public', 'stephino-rpg');?>
+                        &#9989; <?php echo esc_html__('Public', 'wp-rpg');?>
                     </span>
                 </div>
                 <div class="d-inline-block" data-role="ptf-review">
@@ -107,13 +107,13 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
         <div class="col-12 col-lg-6">
             <span class="label" data-html="true" title="<?php 
                 echo esc_attr(sprintf(
-                    __('Started %s, finished %s', 'stephino-rpg'),
+                    __('Started %s, finished %s', 'wp-rpg'),
                     '<b>' . number_format($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_STARTED] + 1) . '</b>&times;',
                     '<b>' . number_format($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED]) . '</b>&times;'
                 ));
             ?>">
                 <span>
-                    &#x1f3c1; <?php echo esc_html__('Times played', 'stephino-rpg');?>: 
+                    &#x1f3c1; <?php echo esc_html__('Times played', 'wp-rpg');?>:
                     <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED]);?></b>
                 </span>
             </span>
@@ -121,12 +121,12 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
         <div class="col-12 col-lg-6">
             <span class="label" data-html="true" title="<?php 
                 echo esc_attr(sprintf(
-                    __('Won %s', 'stephino-rpg'),
+                    __('Won %s', 'wp-rpg'),
                     '<b>' . number_format($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED_WON]) . '</b>&times;'
                 ));
             ?>">
                 <span>
-                    &#x1f3c6; <?php echo esc_html__('Times won', 'stephino-rpg');?>:
+                    &#x1f3c6; <?php echo esc_html__('Times won', 'wp-rpg');?>:
                     <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED_WON]);?></b>
                 </span>
             </span>
@@ -138,13 +138,13 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
                         <span 
                             data-effect="help"
                             data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_GAME_ARENA;?>">
-                            <?php echo esc_html__('Reward', 'stephino-rpg');?>:
+                            <?php echo esc_html__('Reward', 'wp-rpg');?>:
                         </span>
                         <?php if ($ptfRow[Stephino_Rpg_Db_Model_Ptfs::PTF_EXTRA_REWARD]):?>
                             <b><?php echo number_format($ptfRow[Stephino_Rpg_Db_Model_Ptfs::PTF_EXTRA_REWARD]);?></b>
                             <?php echo Stephino_Rpg_Config::get()->core()->getResourceGemName(true);?>
                         <?php else:?>
-                            <?php echo esc_html__('None', 'stephino-rpg');?>
+                            <?php echo esc_html__('None', 'wp-rpg');?>
                         <?php endif;?>
                     </span>
                 </span>
@@ -155,16 +155,16 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
                 echo (
                     0 !== $authorId 
                     ? esc_attr(
-                        __('Created', 'stephino-rpg') . ' ' 
+                        __('Created', 'wp-rpg') . ' '
                         . '<b>' . date('Y-m-d', (int) $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_CREATED_TIME]) . '</b><br/>'
-                        . __('Modified', 'stephino-rpg') . ' '
+                        . __('Modified', 'wp-rpg') . ' '
                         . '<b>' . date('Y-m-d', (int) $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_MODIFIED_TIME]) . '</b>'
                     )
                     : ''
                 );
             ?>">
                 <span>
-                    <?php echo esc_html__('Version', 'stephino-rpg');?>:
+                    <?php echo esc_html__('Version', 'wp-rpg');?>:
                     <b><?php echo number_format($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_VERSION]);?></b>
                 </span>
             </span>
@@ -177,7 +177,7 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
                     class="btn w-100"
                     data-click="dialogNH"
                     data-click-args="dialogUserArenaEdit,<?php echo $ptfId;?>">
-                    <span><?php echo esc_html__('Edit', 'stephino-rpg');?></span>
+                    <span><?php echo esc_html__('Edit', 'wp-rpg');?></span>
                 </button>
             </div>
         <?php endif;?>
@@ -185,7 +185,7 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
             <div class="col-12 col-md">
                 <div class="dropdown">
                     <button class="btn w-100 dropdown-toggle" type="button" id="ddReview" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        <span><?php echo esc_html__('Review', 'stephino-rpg');?></span>
+                        <span><?php echo esc_html__('Review', 'wp-rpg');?></span>
                     </button>
                     <div class="dropdown-menu" aria-labelledby="ddReview">
                         <?php 
@@ -207,7 +207,7 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
                     class="btn btn-warning w-100"
                     data-click="ptfArenaDelete"
                     data-click-args="<?php echo $ptfId;?>">
-                    <span><?php echo esc_html__('Delete', 'stephino-rpg');?></span>
+                    <span><?php echo esc_html__('Delete', 'wp-rpg');?></span>
                 </button>
             </div>
         <?php endif;?>

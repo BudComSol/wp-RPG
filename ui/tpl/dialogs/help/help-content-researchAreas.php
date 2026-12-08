@@ -26,11 +26,11 @@
     );
 ?>
 <div class="col-12 p-2">
-    <h6 class="heading"><span><?php echo esc_html__('Game rules', 'stephino-rpg');?></span></h6>
+    <h6 class="heading"><span><?php echo esc_html__('Game rules', 'wp-rpg');?></span></h6>
     <ul>
         <?php if (null !== $configObject->getBuilding()):?>
             <li>
-                <?php echo esc_html__('Available in', 'stephino-rpg');?> 
+                <?php echo esc_html__('Available in', 'wp-rpg');?>
                 <span
                     data-effect="helpMenuItem"
                     data-effect-args="<?php echo $configObject->getBuilding()->keyCollection();?>,<?php echo $configObject->getBuilding()->getId();?>">
@@ -41,7 +41,7 @@
             <li>
                 <?php 
                     echo sprintf(
-                        esc_html__('%s: affect all bases regardless of where they were completed', 'stephino-rpg'),
+                        esc_html__('%s: affect all bases regardless of where they were completed', 'wp-rpg'),
                         '<b>' . Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true) . '</b>'
                     );
                 ?>

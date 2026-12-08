@@ -106,7 +106,7 @@ class Stephino_Rpg_WordPress {
      */
     protected function _registerHooks() {
         register_deactivation_hook(
-            STEPHINO_RPG_ROOT . '/' . Stephino_Rpg::PLUGIN_SLUG . '.php',
+            STEPHINO_RPG_ROOT . '/wp-rpg.php',
             function() {
                 Stephino_Rpg_Cache_Game::get()->purge();
             }
@@ -131,8 +131,19 @@ class Stephino_Rpg_WordPress {
      * @return Stephino_Rpg_WordPress
      */
     protected function _registerPages() {
-        add_action('plugins_loaded', function() {
-            load_plugin_textdomain(Stephino_Rpg::PLUGIN_SLUG, false, Stephino_Rpg::PLUGIN_SLUG . '/languages');
+        add_action('plugins_loaded', array(Stephino_Rpg_Utils_Lingo::class, 'loadTranslations'));
+
+        add_action('admin_init', function() {
+            $page = Stephino_Rpg_Utils_Sanitizer::getPage();
+            if (isset($_GET['page']) && in_array($page, array(
+                Stephino_Rpg::PLUGIN_SLUG,
+                Stephino_Rpg::PLUGIN_SLUG . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_DASHBOARD,
+                Stephino_Rpg::PLUGIN_SLUG . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_THEMES,
+                Stephino_Rpg::PLUGIN_SLUG . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_OPTIONS,
+            ), true) && 0 === strpos($_GET['page'], Stephino_Rpg::LEGACY_SLUG)) {
+                wp_safe_redirect(add_query_arg('page', $page));
+                exit();
+            }
         });
         
         // Sanitize the nick-name and bio
@@ -180,7 +191,7 @@ class Stephino_Rpg_WordPress {
             add_submenu_page(
                 Stephino_Rpg::PLUGIN_SLUG, 
                 Stephino_Rpg_Utils_Lingo::getGameName(),
-                esc_html__('Play', 'stephino-rpg') . ' <span>' . esc_html(Stephino_Rpg_Utils_Lingo::getGameName()) . '</span>',
+                esc_html__('Play', 'wp-rpg') . ' <span>' . esc_html(Stephino_Rpg_Utils_Lingo::getGameName()) . '</span>',
                 'read', // Subscriber
                 Stephino_Rpg::PLUGIN_SLUG, 
                 array(Stephino_Rpg_Renderer::class, Stephino_Rpg_Renderer::INTERFACE_HTML)
@@ -189,8 +200,8 @@ class Stephino_Rpg_WordPress {
             // Dashboard
             add_submenu_page(
                 Stephino_Rpg::PLUGIN_SLUG, 
-                Stephino_Rpg_Utils_Lingo::getGameName() . ' - ' . esc_html__('Dashboard', 'stephino-rpg'),
-                esc_html__('Dashboard', 'stephino-rpg'),
+                Stephino_Rpg_Utils_Lingo::getGameName() . ' - ' . esc_html__('Dashboard', 'wp-rpg'),
+                esc_html__('Dashboard', 'wp-rpg'),
                 'activate_plugins', // Super-Admin
                 Stephino_Rpg::PLUGIN_SLUG . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_DASHBOARD, 
                 array(Stephino_Rpg_Renderer::class, Stephino_Rpg_Renderer::INTERFACE_HTML)
@@ -199,8 +210,8 @@ class Stephino_Rpg_WordPress {
             // Themes
             add_submenu_page(
                 Stephino_Rpg::PLUGIN_SLUG, 
-                Stephino_Rpg_Utils_Lingo::getGameName() . ' - ' . esc_html__('Themes', 'stephino-rpg'),
-                esc_html__('Themes', 'stephino-rpg'),
+                Stephino_Rpg_Utils_Lingo::getGameName() . ' - ' . esc_html__('Themes', 'wp-rpg'),
+                esc_html__('Themes', 'wp-rpg'),
                 'activate_plugins', // Super-Admin
                 Stephino_Rpg::PLUGIN_SLUG . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_THEMES, 
                 array(Stephino_Rpg_Renderer::class, Stephino_Rpg_Renderer::INTERFACE_HTML)
@@ -223,7 +234,7 @@ class Stephino_Rpg_WordPress {
         // Admin Menu - Multisite Network Admin
         add_action('network_admin_menu', function () use(&$addMenu) {
             if (is_multisite()) {
-                $pluginKey = Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::PLUGIN_SLUG . '.php';
+                $pluginKey = plugin_basename(STEPHINO_RPG_ROOT . '/wp-rpg.php');
                 if (is_plugin_active_for_network($pluginKey) || is_network_only_plugin($pluginKey)) {
                     $addMenu();
                 }
@@ -238,7 +249,7 @@ class Stephino_Rpg_WordPress {
                 $wp_admin_bar->add_node(array(
                     'id'    => Stephino_Rpg::PLUGIN_SLUG,
                     'title' => '<img class="ab-icon" style="width: 20px; height: 20px; margin-top: 2px;" src="' . esc_url(Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_UI_IMG . '/logo.svg') . '" alt=""/>'
-                        . esc_html__('Play', 'stephino-rpg') . ' <span>' . esc_html(Stephino_Rpg_Utils_Lingo::getGameName()) . '</span>',
+                        . esc_html__('Play', 'wp-rpg') . ' <span>' . esc_html(Stephino_Rpg_Utils_Lingo::getGameName()) . '</span>',
                     'href'  => Stephino_Rpg_Utils_Media::getAdminUrl(!is_user_logged_in()),
                 ));
 
@@ -246,7 +257,7 @@ class Stephino_Rpg_WordPress {
                     // Dashboard
                     $wp_admin_bar->add_node(array(
                         'id'     => Stephino_Rpg::PLUGIN_SLUG . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_DASHBOARD,
-                        'title'  => esc_html__('Dashboard', 'stephino-rpg'),
+                        'title'  => esc_html__('Dashboard', 'wp-rpg'),
                         'href'   => Stephino_Rpg_Utils_Media::getAdminUrl() . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_DASHBOARD,
                         'parent' => Stephino_Rpg::PLUGIN_SLUG,
                     ));
@@ -254,7 +265,7 @@ class Stephino_Rpg_WordPress {
                     // Themes
                     $wp_admin_bar->add_node(array(
                         'id'     => Stephino_Rpg::PLUGIN_SLUG . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_THEMES,
-                        'title'  => esc_html__('Themes', 'stephino-rpg'),
+                        'title'  => esc_html__('Themes', 'wp-rpg'),
                         'href'   => Stephino_Rpg_Utils_Media::getAdminUrl() . '-' . Stephino_Rpg_Renderer_Html::TEMPLATE_THEMES,
                         'parent' => Stephino_Rpg::PLUGIN_SLUG,
                     ));
@@ -299,7 +310,7 @@ class Stephino_Rpg_WordPress {
         });
         
         // Plugin links
-        add_filter('plugin_action_links_' . Stephino_Rpg::PLUGIN_SLUG . '/' . Stephino_Rpg::PLUGIN_SLUG . '.php', function($links) {
+        add_filter('plugin_action_links_' . plugin_basename(STEPHINO_RPG_ROOT . '/wp-rpg.php'), function($links) {
             do {
                 // Cannot install plugins or plugin unlocked
                 if (!current_user_can('install_plugins') || Stephino_Rpg::get()->isPro()) {
@@ -309,8 +320,8 @@ class Stephino_Rpg_WordPress {
                 if (strlen(Stephino_Rpg::PLUGIN_URL_PRO)) {
                     // Prepare the unlock text
                     $unlockText = class_exists('Stephino_Rpg_Pro') && version_compare(Stephino_Rpg_Pro::PLUGIN_VERSION, Stephino_Rpg::PLUGIN_VERSION_PRO) < 0
-                        ? sprintf(esc_html__('Upgrade Pro to version %s', 'stephino-rpg'), Stephino_Rpg::PLUGIN_VERSION_PRO . '+')
-                        : esc_html__('Unlock Game', 'stephino-rpg');
+                        ? sprintf(esc_html__('Upgrade Pro to version %s', 'wp-rpg'), Stephino_Rpg::PLUGIN_VERSION_PRO . '+')
+                        : esc_html__('Unlock Game', 'wp-rpg');
 
                     // Append the install URL
                     $links[] =  '<a target="_blank" href="' . esc_url(Stephino_Rpg::PLUGIN_URL_PRO) . '"><b>' . esc_html($unlockText) . '</b></a>';
@@ -351,8 +362,8 @@ class Stephino_Rpg_WordPress {
                         'is_demo'    => Stephino_Rpg::get()->isDemo(),
                         'is_pro'     => Stephino_Rpg::get()->isPro(),
                         'i18n'       => array(
-                            'label_log_in' => esc_html__('Log In', 'stephino-rpg'),
-                            'label_or'     => strtoupper(esc_html__('or', 'stephino-rpg')),
+                            'label_log_in' => esc_html__('Log In', 'wp-rpg'),
+                            'label_or'     => strtoupper(esc_html__('or', 'wp-rpg')),
                         )
                     )
                 );
@@ -430,20 +441,22 @@ class Stephino_Rpg_WordPress {
 
             // Register the Gutenberg Script
             wp_register_script(
-                'gutenberg-stephino-rpg', 
+                'gutenberg-wp-rpg',
                 Stephino_Rpg_Utils_Media::getPluginsUrl() . '/' . Stephino_Rpg::FOLDER_UI_JS . '/wordpress/wp-gutenberg.js', 
-                array('wp-blocks', 'wp-element', 'wp-editor', 'wp-i18n')
+                array('wp-blocks', 'wp-element', 'wp-editor', 'wp-i18n'),
+                Stephino_Rpg::PLUGIN_VERSION
             );
-            wp_set_script_translations('gutenberg-stephino-rpg', 'stephino-rpg');
+            wp_set_script_translations('gutenberg-wp-rpg', 'wp-rpg');
 
             // Define the Gutenberg Block
-            register_block_type('stephino-rpg/game', array(
-                'editor_script'   => 'gutenberg-stephino-rpg',
-                'render_callback' => $gameRender
-            ));
+            foreach (array(Stephino_Rpg::PLUGIN_SLUG, Stephino_Rpg::LEGACY_SLUG) as $slug) {
+                register_block_type($slug . '/game', array(
+                    'editor_script'   => 'gutenberg-wp-rpg',
+                    'render_callback' => $gameRender
+                ));
 
-            // Define the shortcode
-            add_shortcode('stephino-rpg', $gameRender);
+                add_shortcode($slug, $gameRender);
+            }
         });
         
         return $this;

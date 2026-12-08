@@ -15,7 +15,7 @@
 $citySlotsArray = @json_decode($configObject->getCitySlots(), true);
 $citySlotsCount = is_array($citySlotsArray) ? count($citySlotsArray) : 0;
 $costData = Stephino_Rpg_Renderer_Ajax_Action::getCostData($configObject);
-$costTitle = esc_html__('Colonization costs', 'stephino-rpg');
+$costTitle = esc_html__('Colonization costs', 'wp-rpg');
 ?>
 <div class="row p-2 text-center justify-content-center">
     <div class="col-12">
@@ -27,14 +27,14 @@ $costTitle = esc_html__('Colonization costs', 'stephino-rpg');
         <div class="col-9">
             <div class="label item-level-number">
                 <span>
-                    <?php echo esc_html__('Empire size', 'stephino-rpg');?>
+                    <?php echo esc_html__('Empire size', 'wp-rpg');?>
                     <input 
                         type="number" 
                         autocomplete="off"
                         min="1" 
                         value="1" 
                         data-role="poly-level" 
-                        title="<?php echo esc_attr__('Use this to preview colonization costs', 'stephino-rpg');?>" 
+                        title="<?php echo esc_attr__('Use this to preview colonization costs', 'wp-rpg');?>"
                         class="form-control" />
                 </span>
             </div>
@@ -47,17 +47,17 @@ $costTitle = esc_html__('Colonization costs', 'stephino-rpg');
     );
 ?>
 <div class="col-12">
-    <h6 class="heading"><span><?php echo esc_html__('Geography', 'stephino-rpg');?></span></h6>
+    <h6 class="heading"><span><?php echo esc_html__('Geography', 'wp-rpg');?></span></h6>
     <div class="col-12 p-2">
         <p>
             <?php 
                 if ($citySlotsCount > 0) {
                     echo sprintf(
-                        esc_html__('This can host a maximum of %s', 'stephino-rpg'),
+                        esc_html__('This can host a maximum of %s', 'wp-rpg'),
                         '<b>' . $citySlotsCount . '</b> ' . Stephino_Rpg_Config::get()->core()->getConfigCitiesName(true)
                     );
                 } else {
-                    echo esc_html__('Cannot be colonized', 'stephino-rpg');
+                    echo esc_html__('Cannot be colonized', 'wp-rpg');
                 }
             ?>
         </p>
@@ -71,13 +71,13 @@ $costTitle = esc_html__('Colonization costs', 'stephino-rpg');
     }
 ?>
 <div class="col-12">
-    <h6 class="heading"><span><?php echo esc_html__('Natural resources', 'stephino-rpg');?></span></h6>
+    <h6 class="heading"><span><?php echo esc_html__('Natural resources', 'wp-rpg');?></span></h6>
     <div class="col-12">
         <span class="res res-<?php echo Stephino_Rpg_Renderer_Ajax::RESULT_RES_EXTRA_1;?>">
             <div class="icon"></div>
             <span>
                 <b><?php echo Stephino_Rpg_Config::get()->core()->getResourceExtra1Name(true);?></b>
-                <?php echo esc_html__('abundance', 'stephino-rpg');?>: <b><?php echo $configObject->getResourceExtra1Abundance();?></b>%
+                <?php echo esc_html__('abundance', 'wp-rpg');?>: <b><?php echo $configObject->getResourceExtra1Abundance();?></b>%
             </span>
         </span>
     </div>
@@ -86,7 +86,7 @@ $costTitle = esc_html__('Colonization costs', 'stephino-rpg');
             <div class="icon"></div>
             <span>
                 <b><?php echo Stephino_Rpg_Config::get()->core()->getResourceExtra2Name(true);?></b>
-                <?php echo esc_html__('abundance', 'stephino-rpg');?>: <b><?php echo $configObject->getResourceExtra2Abundance();?></b>%
+                <?php echo esc_html__('abundance', 'wp-rpg');?>: <b><?php echo $configObject->getResourceExtra2Abundance();?></b>%
             </span>
         </span>
     </div>

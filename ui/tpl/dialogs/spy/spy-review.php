@@ -18,7 +18,7 @@
         <div class="col-12 framed">
             <div class="row">
                 <h5>
-                    <?php echo esc_html__('From', 'stephino-rpg');?>
+                    <?php echo esc_html__('From', 'wp-rpg');?>
                     <span
                         data-click="dialog"
                         data-click-args="dialogCityInfo,<?php echo $cityId;?>">
@@ -34,7 +34,7 @@
                 ?>
                     <div class="col-12 text-center">
                         <div class="res res-time">
-                            <div class="icon" data-html="true" title="<?php echo esc_attr__('Travel time', 'stephino-rpg');?>"></div>
+                            <div class="icon" data-html="true" title="<?php echo esc_attr__('Travel time', 'wp-rpg');?>"></div>
                             <span
                                 data-html="true" 
                                 title="<?php echo Stephino_Rpg_Utils_Lingo::secondsHR($convoyTravelTime);?>">
@@ -62,7 +62,7 @@
                             </span>
                         </div>
                         <p>
-                            <?php echo esc_html__('Success rate', 'stephino-rpg');?>: <b><?php 
+                            <?php echo esc_html__('Success rate', 'wp-rpg');?>: <b><?php
                                 $spySuccessRate = Stephino_Rpg_Utils_Config::getPolyValue(
                                     $entityConfig->getSpySuccessRatePolynomial(), 
                                     null === $buildingRow 
@@ -85,7 +85,7 @@
                             class="btn btn-warning w-100"
                             data-click="citySpyButton"
                             data-click-args="<?php echo $destinationCityId;?>,<?php echo $cityId;?>,<?php echo $entityId;?>">
-                            <span><?php echo esc_html__('Send', 'stephino-rpg');?> <b><?php echo $entityConfig->getName(true);?></b></span>
+                            <span><?php echo esc_html__('Send', 'wp-rpg');?> <b><?php echo $entityConfig->getName(true);?></b></span>
                         </button>
                     </div>
                 <?php endforeach;?>
@@ -96,9 +96,9 @@
     <?php 
         // Template variables
         $entityPrepareCapability = Stephino_Rpg_Db_Table_Convoys::CONVOY_TYPE_SPY;
-        $entityPrepareSingular   = esc_html__('Begin spying with:', 'stephino-rpg');
-        $entityPreparePlural     = esc_html__('Begin spying with one of the following:', 'stephino-rpg');
-        $entityPrepareNotAllowed = esc_html__('This game does not allow spying', 'stephino-rpg');
+        $entityPrepareSingular   = esc_html__('Begin spying with:', 'wp-rpg');
+        $entityPreparePlural     = esc_html__('Begin spying with one of the following:', 'wp-rpg');
+        $entityPrepareNotAllowed = esc_html__('This game does not allow spying', 'wp-rpg');
 
         require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
             Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_ENTITY_PREPARE

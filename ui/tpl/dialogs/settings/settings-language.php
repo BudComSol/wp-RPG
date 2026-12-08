@@ -15,7 +15,7 @@
 <div class="col-12 p-2">
     <div class="advisor"></div>
     <div class="card card-body bg-dark text-center">
-        <?php echo __('Please select your language', 'stephino-rpg');?>
+        <?php echo __('Please select your language', 'wp-rpg');?>
         <?php foreach(Stephino_Rpg_Utils_Lingo::getLanguages() as $langKey => $langValue):?>
             <button 
                 class="btn btn-default w-100"

@@ -240,7 +240,7 @@ class Stephino_Rpg_Db_Table_Users extends Stephino_Rpg_Db_Table {
         $userId = (int) $userId;
         if ($userId <= 0 || !is_numeric($delta) || !is_finite((float) $delta) || !is_array($fields)
             || array_key_exists(self::COL_USER_RESOURCE_GEM, $fields)) {
-            throw new Exception(__('Invalid gem adjustment', 'stephino-rpg'));
+            throw new Exception(__('Invalid gem adjustment', 'wp-rpg'));
         }
 
         $delta = round((float) $delta, 4);
@@ -248,7 +248,7 @@ class Stephino_Rpg_Db_Table_Users extends Stephino_Rpg_Db_Table {
         $sets = array();
         foreach ($fields as $column => $value) {
             if (!is_string($column) || !preg_match('/^[a-zA-Z0-9_]+$/', $column)) {
-                throw new Exception(__('Invalid user field', 'stephino-rpg'));
+                throw new Exception(__('Invalid user field', 'wp-rpg'));
             }
             $sets[] = '`' . $column . '` = ' . Stephino_Rpg_Utils_Db::escape($value);
         }
@@ -262,17 +262,17 @@ class Stephino_Rpg_Db_Table_Users extends Stephino_Rpg_Db_Table {
         }
         $updated = $db->query($db->prepare($query, $args));
         if (false === $updated) {
-            throw new Exception(__('Could not update gem balance', 'stephino-rpg'));
+            throw new Exception(__('Could not update gem balance', 'wp-rpg'));
         }
         if (0 === $updated && $delta < 0) {
-            throw new Exception(__('Insufficient gems or user not found', 'stephino-rpg'));
+            throw new Exception(__('Insufficient gems or user not found', 'wp-rpg'));
         }
         $balance = $db->get_var($db->prepare(
             'SELECT `' . self::COL_USER_RESOURCE_GEM . '` FROM `' . $this->getTableName() . '` WHERE `' . self::COL_ID . '` = %d',
             $userId
         ));
         if (null === $balance) {
-            throw new Exception(__('Could not read gem balance', 'stephino-rpg'));
+            throw new Exception(__('Could not read gem balance', 'wp-rpg'));
         }
         return $balance;
     }
@@ -729,7 +729,7 @@ class Stephino_Rpg_Db_Table_Users extends Stephino_Rpg_Db_Table {
             self::COL_USER_RESOURCE_GEM,
         );
         if (!in_array($resourceName, $allowedResourceNames)) {
-            throw new Exception(__('Invalid resource name', 'stephino-rpg'));
+            throw new Exception(__('Invalid resource name', 'wp-rpg'));
         }
         
         // Integer only

@@ -13,13 +13,13 @@
 
 /* @var $productionData array */
 if (!isset($productionTitle)) {
-    $productionTitle = esc_html__('Production', 'stephino-rpg');
+    $productionTitle = esc_html__('Production', 'wp-rpg');
 }
 if (!isset($productionTitleHelp)) {
     $productionTitleHelp = Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_CITY_RES;
 }
 if (!isset($militaryTitle)) {
-    $militaryTitle = esc_html__('Military capabilities', 'stephino-rpg');
+    $militaryTitle = esc_html__('Military capabilities', 'wp-rpg');
 }
 
 // Refund mode
@@ -97,7 +97,7 @@ if (!isset($productionHideZero)) {
                                     list($abundanceFactor, $abundanceConfigKey, $abundaceConfigId) = $prodAbundance;
                             ?>
                                 <span 
-                                    title="<b><?php echo number_format($prodValue) . ' ' . $prodName;?></b>, <?php echo round($abundanceFactor * 100, 0);?>% <?php echo esc_attr__('abundance', 'stephino-rpg');?>"
+                                    title="<b><?php echo number_format($prodValue) . ' ' . $prodName;?></b>, <?php echo round($abundanceFactor * 100, 0);?>% <?php echo esc_attr__('abundance', 'wp-rpg');?>"
                                     data-html="true"
                                     data-effect="help"
                                     data-effect-args="<?php echo $abundanceConfigKey;?>,<?php echo $abundaceConfigId;?>">

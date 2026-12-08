@@ -26,7 +26,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
             <?php 
                 echo null !== $researchFieldConfig && strlen($researchFieldConfig->getStory())
                     ? esc_html($researchFieldConfig->getStory())
-                    : esc_html__('Our records were mysteriously destroyed', 'stephino-rpg');
+                    : esc_html__('Our records were mysteriously destroyed', 'wp-rpg');
             ?>
         </div>
     </div>

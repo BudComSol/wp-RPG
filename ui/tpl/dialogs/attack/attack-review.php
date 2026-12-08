@@ -16,7 +16,7 @@
         <h5>
             <?php 
                 echo sprintf(
-                    esc_html__('Attack from %s on %s', 'stephino-rpg'),
+                    esc_html__('Attack from %s on %s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . $attackerCityData[Stephino_Rpg_Db_Table_Cities::COL_ID] . '">'
                         . Stephino_Rpg_Utils_Lingo::getCityName($attackerCityData)
                     . '</span>',
@@ -36,16 +36,16 @@
         ?>
             <div class="col-12 text-center">
                 <div class="res res-time">
-                    <div class="icon" data-html="true" title="<?php echo esc_attr__('Travel time', 'stephino-rpg');?>"></div>
+                    <div class="icon" data-html="true" title="<?php echo esc_attr__('Travel time', 'wp-rpg');?>"></div>
                     <span
                         data-html="true" 
                         title="<?php echo Stephino_Rpg_Utils_Lingo::secondsHR($convoyTravelTime);?>">
                         <?php echo Stephino_Rpg_Utils_Lingo::secondsGM($convoyTravelTime);?> at
                         <b>
                             <?php if ($convoyTravelFast):?>
-                                <?php echo esc_html__('full speed', 'stephino-rpg');?>
+                                <?php echo esc_html__('full speed', 'wp-rpg');?>
                             <?php else:?>
-                                <?php echo esc_html__('reduced speed', 'stephino-rpg');?>
+                                <?php echo esc_html__('reduced speed', 'wp-rpg');?>
                             <?php endif;?>
                         </b>
                     </span>
@@ -102,7 +102,7 @@
 <div class="row p2">
     <div class="col-6">
         <button class="btn w-100" data-click="goBack">
-            <span><?php echo esc_html__('Go Back', 'stephino-rpg');?></span>
+            <span><?php echo esc_html__('Go Back', 'wp-rpg');?></span>
         </button>
     </div>
     <div class="col-6">
@@ -110,7 +110,7 @@
             class="btn btn-warning w-100"
             data-click="cityAttackButton"
             data-click-args="<?php echo $attackerCityId;?>,<?php echo $defenderCityData[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
-            <span><?php echo esc_html__('Attack', 'stephino-rpg');?></span>
+            <span><?php echo esc_html__('Attack', 'wp-rpg');?></span>
         </button>
     </div>
 </div>

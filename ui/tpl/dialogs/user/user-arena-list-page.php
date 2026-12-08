@@ -17,8 +17,8 @@
     <div class="col-12 text-center">
         <h5><?php 
             echo $userId == $arenaAuthorId
-                ? esc_html__('It is time to create your first game!', 'stephino-rpg')
-                : esc_html__('There are no games available', 'stephino-rpg');
+                ? esc_html__('It is time to create your first game!', 'wp-rpg')
+                : esc_html__('There are no games available', 'wp-rpg');
         ?></h5>
     </div>
 <?php else:?>
@@ -35,7 +35,7 @@
                 <?php if ($userId == $authorId || Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_MOD_PTFS)):?>
                     <div data-role="ptf-labels">
                         <?php if (Stephino_Rpg_Db_Table_Ptfs::PTF_VISIBILITY_PRIVATE === $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_VISIBILITY]): ?>
-                            <span class="badge badge-warning"><?php echo esc_html__('Private', 'stephino-rpg');?></span>
+                            <span class="badge badge-warning"><?php echo esc_html__('Private', 'wp-rpg');?></span>
                         <?php endif;?>
                         <?php 
                             if (Stephino_Rpg_Db_Table_Ptfs::PTF_VISIBILITY_PRIVATE !== $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_VISIBILITY]
@@ -81,10 +81,10 @@
                 </div>
                 <?php if (null !== $authorName):?>
                     <div data-role="ptf-author">
-                        <?php echo esc_html__('by', 'stephino-rpg');?> <b><?php echo esc_html($authorName);?></b>
+                        <?php echo esc_html__('by', 'wp-rpg');?> <b><?php echo esc_html($authorName);?></b>
                     </div>
                 <?php endif;?>
-                <div data-role="ptf-won" title="<?php echo esc_attr__('Win rate', 'stephino-rpg');?>">
+                <div data-role="ptf-won" title="<?php echo esc_attr__('Win rate', 'wp-rpg');?>">
                     <?php 
                         $ptfSuccessRate = $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED] > 0
                             ? abs(100 * $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED_WON] / $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED])
@@ -98,7 +98,7 @@
                     ?>%
                 </div>
                 <?php if ($ptfRow[Stephino_Rpg_Db_Model_Ptfs::PTF_EXTRA_REWARD]):?>
-                <div data-role="ptf-reward" title="<?php echo esc_attr__('Reward available', 'stephino-rpg');?>">
+                <div data-role="ptf-reward" title="<?php echo esc_attr__('Reward available', 'wp-rpg');?>">
                     <div class="res res-<?php echo Stephino_Rpg_Renderer_Ajax::RESULT_RES_GEM;?>">
                         <div class="icon"></div>
                         <span><?php echo number_format($ptfRow[Stephino_Rpg_Db_Model_Ptfs::PTF_EXTRA_REWARD]);?></span>

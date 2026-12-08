@@ -49,7 +49,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         if (!is_array($buildingData)) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -60,7 +60,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         
         // Invalid worker count
         if (null === $workersAllotted || $workersAllotted < 0) {
-            throw new Exception(__('Invalid number of workers', 'stephino-rpg'));
+            throw new Exception(__('Invalid number of workers', 'wp-rpg'));
         }
         
         // Maximum allowed value
@@ -74,7 +74,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         if ($workersAllotted > $workersCapacity) {
             throw new Exception(
                 sprintf(
-                    __('Cannot assign more than %d workers', 'stephino-rpg'), 
+                    __('Cannot assign more than %d workers', 'wp-rpg'),
                     $workersCapacity
                 )
             );
@@ -138,7 +138,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         if (!is_array($buildingData)) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -146,17 +146,17 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         
         // Still not constructed
         if ($buildingData[Stephino_Rpg_Db_Table_Buildings::COL_BUILDING_LEVEL] < 1) {
-            throw new Exception(__('Under construction', 'stephino-rpg'));
+            throw new Exception(__('Under construction', 'wp-rpg'));
         }
         
         // Market not enabled
         if (!Stephino_Rpg_Config::get()->core()->getMarketEnabled() || null === Stephino_Rpg_Config::get()->core()->getMarketBuilding()) {
-            throw new Exception(__('The market is not enabled', 'stephino-rpg'));
+            throw new Exception(__('The market is not enabled', 'wp-rpg'));
         }
         
         // This is not a marketplace building
         if ($buildingConfig->getId() != Stephino_Rpg_Config::get()->core()->getMarketBuilding()->getId()) {
-            throw new Exception(__('Invalid request', 'stephino-rpg'));
+            throw new Exception(__('Invalid request', 'wp-rpg'));
         }
         
         // Get the trade type
@@ -164,13 +164,13 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         
         // Invalid trade type
         if (!in_array($tradeType, array(self::TRADE_BUY, self::TRADE_SELL))) {
-            throw new Exception(__('Invalid type of transaction', 'stephino-rpg'));
+            throw new Exception(__('Invalid type of transaction', 'wp-rpg'));
         }
         
         // Prepare the resources
         $tradeResources = isset($data[self::REQUEST_BUILDING_TRADE_RESOURCES]) ? $data[self::REQUEST_BUILDING_TRADE_RESOURCES] : null;
         if (!is_array($tradeResources)) {
-            throw new Exception(__('Invalid request', 'stephino-rpg'));
+            throw new Exception(__('Invalid request', 'wp-rpg'));
         }
         
         // Prepare the city updates
@@ -241,7 +241,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
                 if (self::TRADE_BUY == $tradeType) {
                     // Too expensive
                     if (floor($buildingData[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GOLD]) < $tradeGold) {
-                        throw new Exception(__('Could not afford this transaction', 'stephino-rpg'));
+                        throw new Exception(__('Could not afford this transaction', 'wp-rpg'));
                     }
                 }
                 
@@ -318,7 +318,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
 
         // Already in queue
         if (null !== $queueData) {
-            throw new Exception(__('Construction in progress', 'stephino-rpg'));
+            throw new Exception(__('Construction in progress', 'wp-rpg'));
         }
         
         // Check max queue for buildings
@@ -436,7 +436,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         if (!is_array($buildingData)) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );

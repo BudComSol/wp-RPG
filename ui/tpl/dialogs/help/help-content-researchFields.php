@@ -31,14 +31,14 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
     <div class="col-9">
         <div class="label research-field-level-number">
             <span>
-                <?php echo esc_html__('Level', 'stephino-rpg');?>
+                <?php echo esc_html__('Level', 'wp-rpg');?>
                 <input 
                     type="number"
                     autocomplete="off"
                     min="1" 
                     value="1" 
                     data-role="poly-level" 
-                    title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'stephino-rpg');?>" 
+                    title="<?php echo esc_attr__('Use this to preview costs, production etc.', 'wp-rpg');?>"
                     class="form-control" />
             </span>
         </div>
@@ -51,11 +51,11 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
     );
 ?>
 <div class="col-12 p-2">
-    <h6 class="heading"><span><?php echo esc_html__('Properties', 'stephino-rpg');?></span></h6>
+    <h6 class="heading"><span><?php echo esc_html__('Properties', 'wp-rpg');?></span></h6>
     <ul>
         <?php if (null !== $configObject->getResearchArea() && null !== $configObject->getResearchArea()->getBuilding()):?>
             <li>
-                <?php echo esc_html__('Available in', 'stephino-rpg');?> 
+                <?php echo esc_html__('Available in', 'wp-rpg');?>
                 <span
                     data-effect="helpMenuItem"
                     data-effect-args="<?php echo $configObject->getResearchArea()->getBuilding()->keyCollection();?>,<?php echo $configObject->getResearchArea()->getBuilding()->getId();?>">
@@ -66,8 +66,8 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
         <li>
             <?php 
                 echo $configObject->getLevelsEnabled()
-                    ? esc_html__('This can be upgraded multiple times', 'stephino-rpg')
-                    : esc_html__('This can be upgraded only once', 'stephino-rpg');
+                    ? esc_html__('This can be upgraded multiple times', 'wp-rpg')
+                    : esc_html__('This can be upgraded only once', 'wp-rpg');
             ?>
         </li>
     </ul>

@@ -23,7 +23,7 @@
             <span 
                 data-effect="help"
                 data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_ROBOTS;?>">
-                <?php echo esc_html__('Robot', 'stephino-rpg');?>
+                <?php echo esc_html__('Robot', 'wp-rpg');?>
             </span>
         </div>
     <?php elseif (Stephino_Rpg_Cache_User::get()->isGameAdmin((int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_WP_ID])):?>
@@ -31,7 +31,7 @@
             <span 
                 data-effect="help"
                 data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_GAME_ADMIN;?>">
-                <?php echo esc_html__('Game admin', 'stephino-rpg');?>
+                <?php echo esc_html__('Game admin', 'wp-rpg');?>
             </span>
         </div>
     <?php elseif (Stephino_Rpg_Cache_User::get()->isElevated(null, (int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_WP_ID])):?>
@@ -39,7 +39,7 @@
             <span 
                 data-effect="help"
                 data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_GAME_MASTER;?>">
-                <?php echo esc_html__('Game master', 'stephino-rpg');?>
+                <?php echo esc_html__('Game master', 'wp-rpg');?>
             </span>
         </div>
     <?php endif;?>
@@ -67,7 +67,7 @@
         <?php endif;?>
         <h4 class="label w-100 footer-label">
             <span>
-                <span title="<?php echo esc_attr__('Total score', 'stephino-rpg');?>: <b><?php echo number_format($userData[Stephino_Rpg_Db_Table_Users::COL_USER_SCORE]);?></b>" data-html="true">
+                <span title="<?php echo esc_attr__('Total score', 'wp-rpg');?>: <b><?php echo number_format($userData[Stephino_Rpg_Db_Table_Users::COL_USER_SCORE]);?></b>" data-html="true">
                     <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($userData[Stephino_Rpg_Db_Table_Users::COL_USER_SCORE]);?></b>
                 </span>
             </span>
@@ -78,17 +78,17 @@
             <div class="col-12">
                 <div class="icon-attack icon-attack-<?php echo Stephino_Rpg_TimeLapse_Convoys::ATTACK_VICTORY_CRUSHING;?>"></div>
                 <b><?php echo number_format($userData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_VICTORIES]);?></b>
-                <?php echo esc_html(_n('victory', 'victories', $userData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_VICTORIES], 'stephino-rpg'));?>
+                <?php echo esc_html(_n('victory', 'victories', $userData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_VICTORIES], 'wp-rpg'));?>
             </div>
             <div class="col-12">
                 <div class="icon-attack icon-attack-<?php echo Stephino_Rpg_TimeLapse_Convoys::ATTACK_VICTORY_BITTER;?>"></div>
                 <b><?php echo number_format($userData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_DRAWS]);?></b>
-                <?php echo esc_html(_n('impasse', 'impasses', $userData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_DRAWS], 'stephino-rpg'));?>
+                <?php echo esc_html(_n('impasse', 'impasses', $userData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_DRAWS], 'wp-rpg'));?>
             </div>
             <div class="col-12">
                 <div class="icon-attack icon-attack-<?php echo Stephino_Rpg_TimeLapse_Convoys::ATTACK_DEFEAT_CRUSHING;?>"></div>
                 <b><?php echo number_format($userData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_DEFEATS]);?></b>
-                <?php echo esc_html(_n('defeat', 'defeats', $userData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_DEFEATS], 'stephino-rpg'));?>
+                <?php echo esc_html(_n('defeat', 'defeats', $userData[Stephino_Rpg_Db_Table_Users::COL_USER_BATTLE_DEFEATS], 'wp-rpg'));?>
             </div>
             <div class="col-12">
                 <button class="btn btn-info w-100" data-click="dialog" data-click-args="dialogUserCities,<?php echo $userId;?>">
@@ -126,7 +126,7 @@
             <h5 
                 data-effect="help"
                 data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_GAME_ARENA;?>">
-                <?php echo esc_html__('Game arena', 'stephino-rpg');?>
+                <?php echo esc_html__('Game arena', 'wp-rpg');?>
             </h5>
         </div>
         <div class="row col-12">
@@ -143,7 +143,7 @@
         <?php if ($userStats[Stephino_Rpg_Renderer_Ajax_Dialog_User::PTF_STAT_CREATED][0] > 0 && !$ptfSuspended):?>
             <button 
                 class="btn btn-info w-100" data-click="dialog" data-click-args="dialogUserArenaList,<?php echo $userId;?>">
-                <span><?php echo esc_html__('View games', 'stephino-rpg');?></span>
+                <span><?php echo esc_html__('View games', 'wp-rpg');?></span>
             </button>
         <?php endif;?>
     </div>
@@ -152,7 +152,7 @@
     <div class="col-12 align-items-center mt-2 framed">
         <div class="col-12 text-center mb-2">
             <h5 <?php if ($userData[Stephino_Rpg_Db_Table_Users::COL_USER_BANNED]):?>class="text-danger"<?php endif;?>>
-                <?php echo esc_html__('Extra info', 'stephino-rpg');?>
+                <?php echo esc_html__('Extra info', 'wp-rpg');?>
             </h5>
         </div>
         <div class="row col-12">
@@ -163,14 +163,14 @@
                     </span>
                 </span>
             </div>
-            <div class="col-12 col-lg-4" title="<?php echo esc_html__('Joined', 'stephino-rpg');?>">
+            <div class="col-12 col-lg-4" title="<?php echo esc_html__('Joined', 'wp-rpg');?>">
                 <span class="label">
                     <span>
                         <b><?php echo date('Y-m-d H:i', (int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_CREATED]);?></b>
                     </span>
                 </span>
             </div>
-            <div class="col-12 col-lg-4" title="<?php echo esc_html__('Last active', 'stephino-rpg');?>">
+            <div class="col-12 col-lg-4" title="<?php echo esc_html__('Last active', 'wp-rpg');?>">
                 <span class="label">
                     <span>
                         <b><?php echo date('Y-m-d H:i', (int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_LAST_TICK_AJAX]);?></b>
@@ -203,7 +203,7 @@
             <div class="col-12 col-lg-6 mt-2">
                 <ul>
                     <li>
-                        <b><?php echo esc_html__('Tutorial level', 'stephino-rpg');?></b>: <?php 
+                        <b><?php echo esc_html__('Tutorial level', 'wp-rpg');?></b>: <?php
                             echo $userData[Stephino_Rpg_Db_Table_Users::COL_USER_TUTORIAL_LEVEL];
                         ?>/<?php echo count(Stephino_Rpg_Config::get()->tutorials()->getAll());?>
                     </li>
@@ -245,9 +245,9 @@
                             data-click-args="<?php echo (int) $userData[Stephino_Rpg_Db_Table_Users::COL_ID];?>">
                             <span>
                                 <?php if (Stephino_Rpg_Cache_User::get()->isElevated(null, (int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_WP_ID])):?>
-                                    <?php echo esc_html__('Demote', 'stephino-rpg');?>
+                                    <?php echo esc_html__('Demote', 'wp-rpg');?>
                                 <?php else:?>
-                                    <?php echo esc_html__('Promote to game master', 'stephino-rpg');?>
+                                    <?php echo esc_html__('Promote to game master', 'wp-rpg');?>
                                 <?php endif;?>
                             </span>
                         </button>
@@ -263,32 +263,32 @@
             <div class="col-12">
                 <div class="framed">
                     <h5>
-                        <span><?php echo esc_html__('Private message', 'stephino-rpg');?></span>
+                        <span><?php echo esc_html__('Private message', 'wp-rpg');?></span>
                     </h5>
                     <div class="row no-gutters p-3">
-                        <div data-role="label-success" class="d-none mb-2 p-2 w-100 text-center"><?php echo esc_html__('Message sent', 'stephino-rpg');?></div>
+                        <div data-role="label-success" class="d-none mb-2 p-2 w-100 text-center"><?php echo esc_html__('Message sent', 'wp-rpg');?></div>
                         <div data-role="label-error" class="d-none badge badge-danger mb-2 p-2 w-100 text-center"></div>
                         <input 
                             type="text" 
                             autocomplete="off"
                             name="message-subject" 
                             class="form-control mb-2" 
-                            placeholder="<?php echo esc_attr__('Subject', 'stephino-rpg');?> (<?php 
-                                    echo sprintf(esc_attr__('max. %d characters', 'stephino-rpg'), Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT);
+                            placeholder="<?php echo esc_attr__('Subject', 'wp-rpg');?> (<?php
+                                    echo sprintf(esc_attr__('max. %d characters', 'wp-rpg'), Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT);
                             ?>)" 
                             maxlength="<?php echo Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT;?>" />
                         <textarea 
                             name="message-content" 
                             class="form-control mb-2" 
-                            placeholder="<?php echo esc_html__('Message', 'stephino-rpg');?> (<?php 
-                                    echo sprintf(esc_attr__('max. %d characters', 'stephino-rpg'), Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT);
+                            placeholder="<?php echo esc_html__('Message', 'wp-rpg');?> (<?php
+                                    echo sprintf(esc_attr__('max. %d characters', 'wp-rpg'), Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT);
                                ?>), **Markdown**" 
                             maxlength="<?php echo Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT;?>"></textarea>
                         <button
                             class="btn btn-default w-100"
                             data-click="userSendMessage" data-click-multi="true"
                             data-click-args="<?php echo $userId;?>">
-                            <span><?php echo esc_html__('Send', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('Send', 'wp-rpg');?></span>
                         </button>
                     </div>
                 </div>
@@ -302,8 +302,8 @@
                 <div data-name="<?php echo Stephino_Rpg_WordPress::USER_META_NICKNAME;?>" class="row p-3">
                     <div class="col-6 col-lg-4">
                         <label for="input-<?php echo Stephino_Rpg_WordPress::USER_META_NICKNAME;?>">
-                            <h5 class="text-left p-0 mb-0"><?php echo esc_html__('Nickname', 'stephino-rpg');?> <span class="text-danger">*</span></h5>
-                            <div class="param-desc"><?php echo esc_html__('Choose a nickname (no spaces)', 'stephino-rpg');?></div>
+                            <h5 class="text-left p-0 mb-0"><?php echo esc_html__('Nickname', 'wp-rpg');?> <span class="text-danger">*</span></h5>
+                            <div class="param-desc"><?php echo esc_html__('Choose a nickname (no spaces)', 'wp-rpg');?></div>
                         </label>
                     </div>
                     <div class="col-12 col-lg-8 param-input">
@@ -322,8 +322,8 @@
                 <div data-name="<?php echo Stephino_Rpg_WordPress::USER_META_DESCRIPTION;?>" class="row p-3">
                     <div class="col-6 col-lg-4">
                         <label for="input-<?php echo Stephino_Rpg_WordPress::USER_META_DESCRIPTION;?>">
-                            <h5 class="text-left p-0 mb-0"><?php echo esc_html__('Bio', 'stephino-rpg');?></h5>
-                            <div class="param-desc"><?php echo esc_html__('Describe yourself (optional)', 'stephino-rpg');?></div>
+                            <h5 class="text-left p-0 mb-0"><?php echo esc_html__('Bio', 'wp-rpg');?></h5>
+                            <div class="param-desc"><?php echo esc_html__('Describe yourself (optional)', 'wp-rpg');?></div>
                         </label>
                     </div>
                     <div class="col-12 col-lg-8 param-input">
@@ -348,8 +348,8 @@
                 <div data-name="profile" class="row p-3">
                     <div class="col-6 col-lg-4">
                         <label for="input-<?php echo Stephino_Rpg_WordPress::USER_META_PASSWORD;?>">
-                            <h5 class="text-left p-0 mb-0"><?php echo esc_html__('Password', 'stephino-rpg');?></h5>
-                            <div class="param-desc"><?php echo esc_html__('Set a new password for your account', 'stephino-rpg');?></div>
+                            <h5 class="text-left p-0 mb-0"><?php echo esc_html__('Password', 'wp-rpg');?></h5>
+                            <div class="param-desc"><?php echo esc_html__('Set a new password for your account', 'wp-rpg');?></div>
                         </label>
                     </div>
                     <div class="col-12 col-lg-8 param-input">
@@ -361,7 +361,7 @@
                             id="input-<?php echo Stephino_Rpg_WordPress::USER_META_PASSWORD;?>" 
                             value="" />
                         <button class="btn btn-warning w-100" data-click="settingsChangePassword" data-click-multi="true">
-                            <span><?php echo esc_html__('Change password', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('Change password', 'wp-rpg');?></span>
                         </button>
                     </div>
                 </div>
