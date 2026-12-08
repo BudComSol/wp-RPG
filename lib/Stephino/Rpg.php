@@ -22,7 +22,7 @@ class Stephino_Rpg {
     const PLUGIN_SLUG_PRO         = 'wp-rpg-pro';
     
     // Plugin name
-    const PLUGIN_NAME             = 'wp-RPG';
+    const PLUGIN_NAME             = 'wp-rpg';
     
     // Plugin variable name
     const PLUGIN_VARNAME          = 'stephino_rpg';

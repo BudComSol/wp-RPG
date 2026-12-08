@@ -19,7 +19,7 @@
     );
     
     var blockSettings = {
-        title: 'wp-RPG',
+        title: 'wp-rpg',
         category: 'embed',
         icon: svgIcon,
         edit: function() {
@@ -27,7 +27,7 @@
                 el(
                     'div', {className: 'components-placeholder'},
                     svgIcon,
-                    el('h2', {}, 'wp-RPG'),
+                    el('h2', {}, 'wp-rpg'),
                 )
             );
         },

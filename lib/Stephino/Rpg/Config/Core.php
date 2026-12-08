@@ -766,7 +766,7 @@ class Stephino_Rpg_Config_Core extends Stephino_Rpg_Config_Item_Single {
     
     /**
      * Show the "Free Install" WordPress.org link to your players 
-     * and embed a link in the "wp-RPG" Gutenberg block
+     * and embed a link in the "wp-rpg" Gutenberg block
      * 
      * @section User Interface
      * @return boolean Show WordPress Link
