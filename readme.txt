@@ -1,5 +1,5 @@
 === wp-RPG (Game) ===
-Contributors: BudComSol - stephino
+Contributors: BudComSol - Stephino
 Plugin link: https://w-rpg.com
 
 Tags: game, games, rpg, mmorpg, competition, platformer, pwa, strategy, gutenberg
@@ -16,7 +16,7 @@ Host a stunning browser-based multiplayer RPG (Role-Playing Game) for the first 
 
 [youtube https://youtu.be/KABh8CwpSM4]
 
-WP RPG is a browser-based multi-player strategy role-playing game.
+wp-RPG is a browser-based multi-player strategy role-playing game.
 
 The main goal is to expand your empire and complete research activities in order to uncover the history of your species.
 
@@ -26,9 +26,7 @@ Create your own platformer mini-games and play games created by others to earn r
 
 = Demo and Support =
 
-You can [access the Demo](https://stephino.com) by simply logging in with a Google or Twitter account.
-
-Real-time support and feedback are available on [Discord](https://discord.gg/32gFsSm).
+You can access the Demo here https://wp-rpg.com and try it for yourself.
 
 We strongly believe in the right to be forgotten so when you're done testing the game just click on the "Delete Account" button from the game settings.
 
@@ -65,17 +63,17 @@ Design your own platformer mini-levels and play games created by others to earn 
 The game can be played on any mobile device in landscape mode and on the desktop.
 It functions as a progressive web application, handling offline mode and file requests in a way that mimics truly native applications.
 
-= Optimized CPU usage =
+= Optimized CPU Usage =
 All game resource and queue changes, convoy updates and robot actions are computed on-demand with time-lapse procedures that are optimized for speed and memory usage.
 Database interactions are optimized with minimal and fast select queries and multi-insert and multi-update queries in order provide a seamless real-time experience for all players.
 Optional performance optimizations are available in the Game Mechanics.
 
-= Optimized bandwidth =
+= Optimized Bandwidth =
 Using progressive web apps, game assets are automatically stored in the browser **cache storage** via service workers.
 This results in 2ms fetch times and no requests made to your server, minimizing band width and drastically improving player experience.
 Image sprites are used to reduce the number of requests to your server further and all PNG files have been compressed with pngquant.
 
-= Game masters =
+= Game Masters =
 You can promote players to the rank of game master, allowing them to moderate platformer games, access the Admin Console and more.
 Game admins (WordPress site super-admins) cannot be demoted and implicitly have game master abilities.
 
