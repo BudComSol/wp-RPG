@@ -14,7 +14,7 @@
 <!--[if lt IE 10]><meta http-equiv="refresh" content="0; url=<?php echo esc_attr(get_dashboard_url());?>"><![endif]-->
 <!-- stephino-rpg -->
 <div class="content-loading">
-    <div class="loading-text" style="font-size: 30px; color: #ffffff; line-height: 40px;"><?php echo esc_html__('Loading...', 'stephino-rpg');?></div>
+    <div class="loading-text" style="font-size: 30px; color: #ffffff; line-height: 40px;"><?php echo esc_html__('Loading...', 'wp-rpg');?></div>
     <div class="left-door">
         <div class="logo-holder" style="opacity: 0;">
             <div class="logo"></div>
@@ -43,14 +43,14 @@
                 </span>
                 <?php echo Stephino_Rpg_Utils_Lingo::getOptionsLabel(true);?>
                 <?php if (!Stephino_Rpg::get()->isPro() && strlen(Stephino_Rpg::PLUGIN_URL_PRO)):?>
-                    <a class="btn btn-default ml-2" href="<?php echo esc_url(Stephino_Rpg::PLUGIN_URL_PRO);?>"><?php echo esc_html__('Unlock Game', 'stephino-rpg');?> &#x1F513;</a>
+                    <a class="btn btn-default ml-2" href="<?php echo esc_url(Stephino_Rpg::PLUGIN_URL_PRO);?>"><?php echo esc_html__('Unlock Game', 'wp-rpg');?> &#x1F513;</a>
                 <?php endif;?>
             </div>
             <ul class="nav nav-tabs">
                 <li class="nav-item">
                     <span class="nav-link<?php if (Stephino_Rpg_Utils_Lingo::LANG_EN == Stephino_Rpg_Config::lang(true)):?> active<?php endif;?>" 
                         data-lang="<?php echo Stephino_Rpg_Utils_Lingo::LANG_EN;?>">
-                        <?php echo esc_html__('Game Mechanics', 'stephino-rpg');?>
+                        <?php echo esc_html__('Game Mechanics', 'wp-rpg');?>
                     </span>
                 </li>
                 <?php if (count($allowedLanguages = Stephino_Rpg_Utils_Lingo::getLanguages()) > 1): ?>
@@ -60,7 +60,7 @@
                             role="button" 
                             aria-haspopup="true" 
                             aria-expanded="false">
-                            <?php echo esc_html__('Translations', 'stephino-rpg');?>
+                            <?php echo esc_html__('Translations', 'wp-rpg');?>
                         </span>
                         <div class="dropdown-menu">
                             <?php 

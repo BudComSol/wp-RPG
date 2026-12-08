@@ -25,7 +25,7 @@
                         <?php echo Stephino_Rpg_Utils_Lingo::getUserName($senderInfo);?>
                     </span>
                 <?php else:?>
-                    <i><?php echo esc_html__('Unknown', 'stephino-rpg');?></i>
+                    <i><?php echo esc_html__('Unknown', 'wp-rpg');?></i>
                 <?php endif;?>:
             </b>
         <?php endif;?>

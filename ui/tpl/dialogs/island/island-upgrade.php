@@ -16,7 +16,7 @@
 ?>
 <?php 
     $costTitle = sprintf(
-        esc_html__('Upgrade costs for level %s', 'stephino-rpg'),
+        esc_html__('Upgrade costs for level %s', 'wp-rpg'),
         '<b>' . ($islandData[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_STATUE_LEVEL] + 1) . '</b>'
     );
     require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
@@ -27,7 +27,7 @@
     <div class="col-6">
         <button class="btn w-100" data-click="goBack">
             <span>
-                <b><?php echo esc_html__('Go Back', 'stephino-rpg');?></b>
+                <b><?php echo esc_html__('Go Back', 'wp-rpg');?></b>
             </span>
         </button>
     </div>
@@ -36,7 +36,7 @@
             class="btn btn-warning w-100" 
             data-click="islandStatueUpgradeButton">
             <span>
-                <b><?php echo esc_html__('Upgrade', 'stephino-rpg');?></b>
+                <b><?php echo esc_html__('Upgrade', 'wp-rpg');?></b>
             </span>
         </button>
     </div>

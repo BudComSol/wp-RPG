@@ -23,7 +23,7 @@
                 <span>
                     <?php 
                         echo sprintf(
-                            esc_html__('Get %s', 'stephino-rpg'),
+                            esc_html__('Get %s', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceGemName(true) . '</b>'
                         );
                     ?>
@@ -47,7 +47,7 @@
                         <?php echo $premiumModifierConfig->getName(true);?>
                     </span>
                     <?php if (isset($premiumModifierDuration)):?>
-                        (<?php echo esc_html__('active', 'stephino-rpg');?>)
+                        (<?php echo esc_html__('active', 'wp-rpg');?>)
                     <?php endif;?>
                 </h4>
             </div>
@@ -56,13 +56,13 @@
                     <?php if (strlen($premiumModifierConfig->getDescription())):?>
                         <?php echo Stephino_Rpg_Utils_Lingo::markdown($premiumModifierConfig->getDescription());?>
                     <?php else:?>
-                        <i class="w-100 text-center"><?php echo esc_html__('no information', 'stephino-rpg');?></i>
+                        <i class="w-100 text-center"><?php echo esc_html__('no information', 'wp-rpg');?></i>
                     <?php endif;?>
                 </div>
             </div>
             <?php if ($premiumModifierConfig->getResourceExtra1Abundant() || $premiumModifierConfig->getResourceExtra2Abundant()):?>
                 <div class="col-12 mb-4">
-                    <h5><span><?php echo esc_html__('Resource abundance', 'stephino-rpg');?></span></h5>
+                    <h5><span><?php echo esc_html__('Resource abundance', 'wp-rpg');?></span></h5>
                     <?php if ($premiumModifierConfig->getResourceExtra1Abundant()):?>
                         <div class="col-12">
                             <span class="res res-<?php echo Stephino_Rpg_Renderer_Ajax::RESULT_RES_EXTRA_1;?>">
@@ -70,7 +70,7 @@
                                 <span>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s: abundance of %s for all bases', 'stephino-rpg'),
+                                            esc_html__('%s: abundance of %s for all bases', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra1Name(true). '</b>',
                                             '<b>100</b>%'
                                         );
@@ -86,7 +86,7 @@
                                 <span>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s: abundance of %s for all bases', 'stephino-rpg'),
+                                            esc_html__('%s: abundance of %s for all bases', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra2Name(true). '</b>',
                                             '<b>100</b>%'
                                         );
@@ -104,10 +104,10 @@
                 if ($validDiscountsBuildings || $validDiscountsUnits || $validDiscountsShips): 
             ?>
                 <div class="col-12 mb-4">
-                    <h5><span><?php echo esc_html__('Discounts', 'stephino-rpg');?></span></h5>
+                    <h5><span><?php echo esc_html__('Discounts', 'wp-rpg');?></span></h5>
                     <div class="col-12">
                         <p>
-                            <?php echo esc_html__('A discount is applied to the following items:', 'stephino-rpg');?>
+                            <?php echo esc_html__('A discount is applied to the following items:', 'wp-rpg');?>
                         </p>
                         <ul>
                             <?php if ($validDiscountsBuildings): foreach ($premiumModifierConfig->getDiscountBuildings() as $buildingConfig):?>
@@ -145,14 +145,14 @@
                 || null !== $premiumModifierConfig->getMaxQueueEntities()
                 || null !== $premiumModifierConfig->getMaxQueueResearchFields()):?>
                 <div class="col-12 mb-4">
-                    <h5><span><?php echo esc_html__('Maximum queues', 'stephino-rpg');?></span></h5>
+                    <h5><span><?php echo esc_html__('Maximum queues', 'wp-rpg');?></span></h5>
                     <div class="col-12">
                         <p>
-                            <?php echo esc_html__('Overrides', 'stephino-rpg');?> 
+                            <?php echo esc_html__('Overrides', 'wp-rpg');?>
                             <span 
                                 data-effect="help"
                                 data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_RULES;?>">
-                                <?php echo esc_html__('core settings', 'stephino-rpg');?>
+                                <?php echo esc_html__('core settings', 'wp-rpg');?>
                             </span>
                         </p>
                         <ul>
@@ -160,12 +160,12 @@
                                 <li>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s - Queues per %s', 'stephino-rpg'),
+                                            esc_html__('%s - Queues per %s', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true) . '</b>',
                                             Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                                         );
                                     ?>: <b><?php echo $premiumModifierConfig->getMaxQueueBuildings();?></b> 
-                                    <?php echo esc_html__('instead of', 'stephino-rpg');?> 
+                                    <?php echo esc_html__('instead of', 'wp-rpg');?>
                                     <b><?php echo Stephino_Rpg_Config::get()->core()->getMaxQueueBuildings();?></b>
                                 </li>
                             <?php endif;?>
@@ -173,12 +173,12 @@
                                 <li>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s - Queues per %s', 'stephino-rpg'),
+                                            esc_html__('%s - Queues per %s', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getConfigUnitsName(true) . '/' . Stephino_Rpg_Config::get()->core()->getConfigShipsName(true) . '</b>',
                                             Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                                         );
                                     ?>: <b><?php echo $premiumModifierConfig->getMaxQueueEntities();?></b>
-                                    <?php echo esc_html__('instead of', 'stephino-rpg');?> 
+                                    <?php echo esc_html__('instead of', 'wp-rpg');?>
                                     <b><?php echo Stephino_Rpg_Config::get()->core()->getMaxQueueEntities();?></b>
                                 </li>
                             <?php endif;?>
@@ -186,12 +186,12 @@
                                 <li>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s - Queues in %s (total)', 'stephino-rpg'),
+                                            esc_html__('%s - Queues in %s (total)', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true) . '</b>',
                                             Stephino_Rpg_Config::get()->core()->getConfigCitiesName(true)
                                         );
                                     ?>: <b><?php echo $premiumModifierConfig->getMaxQueueResearchFields();?></b>
-                                    <?php echo esc_html__('instead of', 'stephino-rpg');?> 
+                                    <?php echo esc_html__('instead of', 'wp-rpg');?>
                                     <b><?php echo Stephino_Rpg_Config::get()->core()->getMaxQueueResearchFields();?></b>
                                 </li>
                             <?php endif;?>
@@ -203,41 +203,41 @@
                 || null !== $premiumModifierConfig->getTimeContractionEntities()
                 || null !== $premiumModifierConfig->getTimeContractionResearchFields()):?>
                 <div class="col-12 mb-4">
-                    <h5><span><?php echo esc_html__('Time contraction', 'stephino-rpg');?></span></h5>
+                    <h5><span><?php echo esc_html__('Time contraction', 'wp-rpg');?></span></h5>
                     <div class="col-12">
                         <p>
-                            <?php echo esc_html__('Speed-up the expansion of your empire', 'stephino-rpg');?>
+                            <?php echo esc_html__('Speed-up the expansion of your empire', 'wp-rpg');?>
                         </p>
                         <ul>
                             <?php if (null !== $premiumModifierConfig->getTimeContractionBuildings()):?>
                                 <li>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s - construction', 'stephino-rpg'),
+                                            esc_html__('%s - construction', 'wp-rpg'),
                                             Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true)
                                         );
-                                    ?>: <b><?php echo $premiumModifierConfig->getTimeContractionBuildings();?>&times;</b> <?php echo esc_html__('faster', 'stephino-rpg');?>
+                                    ?>: <b><?php echo $premiumModifierConfig->getTimeContractionBuildings();?>&times;</b> <?php echo esc_html__('faster', 'wp-rpg');?>
                                 </li>
                             <?php endif;?>
                             <?php if (null !== $premiumModifierConfig->getTimeContractionEntities()):?>
                                 <li>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s - production', 'stephino-rpg'),
+                                            esc_html__('%s - production', 'wp-rpg'),
                                             Stephino_Rpg_Config::get()->core()->getConfigUnitsName(true) . '/'
                                             . Stephino_Rpg_Config::get()->core()->getConfigShipsName(true)
                                         );
-                                    ?>: <b><?php echo $premiumModifierConfig->getTimeContractionEntities();?>&times;</b> <?php echo esc_html__('faster', 'stephino-rpg');?>
+                                    ?>: <b><?php echo $premiumModifierConfig->getTimeContractionEntities();?>&times;</b> <?php echo esc_html__('faster', 'wp-rpg');?>
                                 </li>
                             <?php endif;?>
                             <?php if (null !== $premiumModifierConfig->getTimeContractionResearchFields()):?>
                                 <li>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s - completion', 'stephino-rpg'),
+                                            esc_html__('%s - completion', 'wp-rpg'),
                                             Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true)
                                         );
-                                    ?>: <b><?php echo $premiumModifierConfig->getTimeContractionResearchFields();?>&times;</b> <?php echo esc_html__('faster', 'stephino-rpg');?>
+                                    ?>: <b><?php echo $premiumModifierConfig->getTimeContractionResearchFields();?>&times;</b> <?php echo esc_html__('faster', 'wp-rpg');?>
                                 </li>
                             <?php endif;?>
                         </ul>
@@ -267,7 +267,7 @@
                         class="btn w-100"
                         data-click="premiumModifierBuy"
                         data-click-args="<?php echo $premiumModifierConfig->getId();?>">
-                        <span><?php echo esc_html__('Activate premium modifier', 'stephino-rpg');?></span>
+                        <span><?php echo esc_html__('Activate premium modifier', 'wp-rpg');?></span>
                     </button>
                 </div>
             <?php endif;?>
@@ -276,10 +276,10 @@
     <?php if (!Stephino_Rpg_Cache_User::get()->isElevated() && Stephino_Rpg_Config::get()->core()->getShowWpLink()): ?>
         <div class="col-12 framed mb-4">
             <div class="col-12 mb-4">
-                <div class="card card-body bg-dark mb-4"><?php echo esc_html__('Install this WordPress plugin for free and host your own game!', 'stephino-rpg');?></div>
+                <div class="card card-body bg-dark mb-4"><?php echo esc_html__('Install this WordPress plugin for free and host your own game!', 'wp-rpg');?></div>
             </div>
             <a rel="noreferrer" target="_blank" class="btn btn-warning w-100" href="<?php echo esc_url(Stephino_Rpg::PLUGIN_URL_WORDPRESS);?>">
-                <span><?php echo esc_html__('Free Install', 'stephino-rpg');?></span>
+                <span><?php echo esc_html__('Free Install', 'wp-rpg');?></span>
             </a>
         </div>
     <?php endif;?>

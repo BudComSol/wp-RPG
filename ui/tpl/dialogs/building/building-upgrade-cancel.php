@@ -16,11 +16,11 @@
 <div class="framed">
     <div class="row">
         <div class="col-12">
-            <h5><span><?php echo esc_html__('Refund Policy', 'stephino-rpg');?></span></h5>
+            <h5><span><?php echo esc_html__('Refund Policy', 'wp-rpg');?></span></h5>
             <?php if ($buildingConfig->getRefundPercent() == 0):?>
                 <div class="row no-gutters w-100">
                     <div class="col-12 text-center p-2">
-                        <?php echo esc_html__('You will not be reimbursed for canceling this upgrade', 'stephino-rpg');?>
+                        <?php echo esc_html__('You will not be reimbursed for canceling this upgrade', 'wp-rpg');?>
                     </div>
                 </div>
             <?php else:?>
@@ -28,7 +28,7 @@
                     <div class="col-12 text-center p-2">
                         <?php 
                             echo sprintf(
-                                esc_html__('Cancel the upgrade and receive a %s refund', 'stephino-rpg'),
+                                esc_html__('Cancel the upgrade and receive a %s refund', 'wp-rpg'),
                                 '<b>' . $buildingConfig->getRefundPercent() . '</b>%'
                             );
                         ?>
@@ -49,14 +49,14 @@
         <div class="col-6">
             <button class="btn w-100" data-click="goBack">
                 <span>
-                    <b><?php echo esc_html__('Go Back', 'stephino-rpg');?></b>
+                    <b><?php echo esc_html__('Go Back', 'wp-rpg');?></b>
                 </span>
             </button>
         </div>
         <div class="col-6">
             <button class="btn btn-warning w-100" data-click="buildingUpgradeCancel">
                 <span>
-                    <b><?php echo esc_html__('Stop Upgrade', 'stephino-rpg');?></b>
+                    <b><?php echo esc_html__('Stop Upgrade', 'wp-rpg');?></b>
                 </span>
             </button>
         </div>

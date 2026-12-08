@@ -124,7 +124,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Settings extends Stephino_Rpg_Renderer_A
         
         // Invalid resources
         if (!count($resourcesCities)) {
-            throw new Exception(__('Resources not initialized', 'stephino-rpg'));
+            throw new Exception(__('Resources not initialized', 'wp-rpg'));
         }
         
         // Get the main building configuration
@@ -137,7 +137,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Settings extends Stephino_Rpg_Renderer_A
         require self::dialogTemplatePath(self::TEMPLATE_RESOURCES);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Resources', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Resources', 'wp-rpg'),
             ),
             $currentCityId
         );
@@ -154,7 +154,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Settings extends Stephino_Rpg_Renderer_A
         require self::dialogTemplatePath(self::TEMPLATE_INFO);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Settings', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Settings', 'wp-rpg'),
             )
         );
     }
@@ -167,7 +167,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Settings extends Stephino_Rpg_Renderer_A
         require self::dialogTemplatePath(self::TEMPLATE_DELETE_ACCOUNT);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Delete Account', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Delete Account', 'wp-rpg'),
             )
         );
     }
@@ -193,7 +193,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Settings extends Stephino_Rpg_Renderer_A
         require self::dialogTemplatePath(self::TEMPLATE_ABOUT);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('About', 'stephino-rpg') . ' ' . Stephino_Rpg::PLUGIN_NAME,
+                self::RESULT_TITLE => __('About', 'wp-rpg') . ' ' . Stephino_Rpg::PLUGIN_NAME,
             )
         );
     }
@@ -206,7 +206,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Settings extends Stephino_Rpg_Renderer_A
         require self::dialogTemplatePath(self::TEMPLATE_LANGUAGE);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Language', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Language', 'wp-rpg'),
             )
         );
     }
@@ -246,8 +246,8 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Settings extends Stephino_Rpg_Renderer_A
             }
             
             // Nothing to show
-            $title = __('Announcements', 'stephino-rpg');
-            $paragraphs = __('No announcements', 'stephino-rpg');
+            $title = __('Announcements', 'wp-rpg');
+            $paragraphs = __('No announcements', 'wp-rpg');
         } while(false);
         
         // Show the dialog

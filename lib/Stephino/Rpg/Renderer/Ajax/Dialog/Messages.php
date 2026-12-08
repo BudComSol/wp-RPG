@@ -56,22 +56,22 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Messages extends Stephino_Rpg_Renderer_A
             : 1;
 
         // Prepare the title the title
-        $dialogTitle = __('Messages', 'stephino-rpg');
+        $dialogTitle = __('Messages', 'wp-rpg');
         switch ($messageType) {
             case Stephino_Rpg_Db_Table_Messages::MESSAGE_TYPE_DIPLOMACY:
-                $dialogTitle = __('Diplomacy', 'stephino-rpg');
+                $dialogTitle = __('Diplomacy', 'wp-rpg');
                 break;
 
             case Stephino_Rpg_Db_Table_Messages::MESSAGE_TYPE_MILITARY:
-                $dialogTitle = __('Military', 'stephino-rpg');
+                $dialogTitle = __('Military', 'wp-rpg');
                 break;
 
             case Stephino_Rpg_Db_Table_Messages::MESSAGE_TYPE_ECONOMY:
-                $dialogTitle = __('Economy', 'stephino-rpg');
+                $dialogTitle = __('Economy', 'wp-rpg');
                 break;
 
             case Stephino_Rpg_Db_Table_Messages::MESSAGE_TYPE_RESEARCH:
-                $dialogTitle = __('Research', 'stephino-rpg');
+                $dialogTitle = __('Research', 'wp-rpg');
                 break;
         }
         
@@ -126,7 +126,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Messages extends Stephino_Rpg_Renderer_A
 
         // Invalid result
         if (!is_array($messageData)) {
-            throw new Exception(__('Message not found', 'stephino-rpg'));
+            throw new Exception(__('Message not found', 'wp-rpg'));
         }
 
         // Load the template

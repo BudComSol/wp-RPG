@@ -31,7 +31,7 @@ class Stephino_Rpg_Db_Model_Buildings extends Stephino_Rpg_Db_Model {
         if (null === $buildingConfig = Stephino_Rpg_Config::get()->buildings()->getById($buildingConfigId)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -41,7 +41,7 @@ class Stephino_Rpg_Db_Model_Buildings extends Stephino_Rpg_Db_Model {
         if (!is_array($cityInfo = $this->getDb()->tableCities()->getById($cityId))) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -51,7 +51,7 @@ class Stephino_Rpg_Db_Model_Buildings extends Stephino_Rpg_Db_Model {
         if (null === $cityConfig = Stephino_Rpg_Config::get()->cities()->getById($cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_CONFIG_ID])) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -74,7 +74,7 @@ class Stephino_Rpg_Db_Model_Buildings extends Stephino_Rpg_Db_Model {
             )) {
                 throw new Exception(
                     sprintf(
-                        __('Could not update level (%s)', 'stephino-rpg'),
+                        __('Could not update level (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigCityName()
                     )
                 );
@@ -130,7 +130,7 @@ class Stephino_Rpg_Db_Model_Buildings extends Stephino_Rpg_Db_Model {
         if (null === $buildingConfig = Stephino_Rpg_Config::get()->buildings()->getById($buildingConfigId)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -140,7 +140,7 @@ class Stephino_Rpg_Db_Model_Buildings extends Stephino_Rpg_Db_Model {
         if (!is_array($cityInfo = $this->getDb()->tableCities()->getById($cityId))) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -158,7 +158,7 @@ class Stephino_Rpg_Db_Model_Buildings extends Stephino_Rpg_Db_Model {
             if (null === $buildingId = $this->create($cityId, $buildingConfigId, $buildingLevel)) {
                 throw new Exception(
                     sprintf(
-                        __('Could not create (%s)', 'stephino-rpg'),
+                        __('Could not create (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                     )
                 );
@@ -174,7 +174,7 @@ class Stephino_Rpg_Db_Model_Buildings extends Stephino_Rpg_Db_Model {
             )) {
                 throw new Exception(
                     sprintf(
-                        __('Could not update level (%s)', 'stephino-rpg'),
+                        __('Could not update level (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                     )
                 );
@@ -188,7 +188,7 @@ class Stephino_Rpg_Db_Model_Buildings extends Stephino_Rpg_Db_Model {
                 )) {
                     throw new Exception(
                         sprintf(
-                            __('Could not update level (%s)', 'stephino-rpg'),
+                            __('Could not update level (%s)', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigCityName()
                         )
                     );

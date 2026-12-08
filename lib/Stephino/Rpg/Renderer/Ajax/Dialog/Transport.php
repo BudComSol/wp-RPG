@@ -41,7 +41,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Transport extends Stephino_Rpg_Renderer_
         
         // Get the destination city information
         if (null === $destinationCityInfo = Stephino_Rpg_Db::get()->tableCities()->getById($destinationCityId)) {
-            throw new Exception(__('Destination does not exist', 'stephino-rpg'));
+            throw new Exception(__('Destination does not exist', 'wp-rpg'));
         }
         
         // Prepare the transporters list
@@ -58,7 +58,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Transport extends Stephino_Rpg_Renderer_
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Prepare transport', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Prepare transport', 'wp-rpg'),
             )
         );
     }
@@ -78,13 +78,13 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Transport extends Stephino_Rpg_Renderer_
         // Origin city info
         $originCityId = isset($data[self::REQUEST_FROM_CITY_ID]) ? intval($data[self::REQUEST_FROM_CITY_ID]) : null;
         if (null === $originCityInfo = Stephino_Rpg_Db::get()->tableCities()->getById($originCityId)) {
-            throw new Exception(__('Origin does not exist', 'stephino-rpg'));
+            throw new Exception(__('Origin does not exist', 'wp-rpg'));
         }
         
         // Destination city info
         $destinationCityId = isset($data[self::REQUEST_TO_CITY_ID]) ? intval($data[self::REQUEST_TO_CITY_ID]) : null;
         if (null === $destinationCityInfo = Stephino_Rpg_Db::get()->tableCities()->getById($destinationCityId)) {
-            throw new Exception(__('Destination does not exist', 'stephino-rpg'));
+            throw new Exception(__('Destination does not exist', 'wp-rpg'));
         }
         
         // Prepare the transporters payload
@@ -96,7 +96,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Transport extends Stephino_Rpg_Renderer_
         
         // No transporters selected
         if (!count($transporterPayload)) {
-            throw new Exception(__('You cannot send goods without transporters', 'stephino-rpg'));
+            throw new Exception(__('You cannot send goods without transporters', 'wp-rpg'));
         }
         
         // Get the total payload capacity
@@ -119,7 +119,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Transport extends Stephino_Rpg_Renderer_
         
         // Nothing found
         if (null === $allCityEntities) {
-            throw new Exception(__('No entities in garrison', 'stephino-rpg'));
+            throw new Exception(__('No entities in garrison', 'wp-rpg'));
         }
         
         // Prepare the transferable resources
@@ -136,7 +136,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Transport extends Stephino_Rpg_Renderer_
         require self::dialogTemplatePath(self::TEMPLATE_REVIEW);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Review transport', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Review transport', 'wp-rpg'),
             )
         );
     }

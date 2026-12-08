@@ -35,7 +35,7 @@
                             <?php else:?>
                                 <i><?php 
                                     echo sprintf(
-                                        esc_html__('%s: not set', 'stephino-rpg'),
+                                        esc_html__('%s: not set', 'wp-rpg'),
                                         $coreConfig->getConfigGovernmentName(true)
                                     );
                                 ?></i>
@@ -57,14 +57,14 @@
                                         <?php if (isset($governmentConfig) && null !== $governmentConfig):?>
                                             <?php 
                                                 echo sprintf(
-                                                    esc_html__('Change %s', 'stephino-rpg'),
+                                                    esc_html__('Change %s', 'wp-rpg'),
                                                     $coreConfig->getConfigGovernmentName(true)
                                                 );
                                             ?>
                                         <?php else:?>
                                             <?php 
                                                 echo sprintf(
-                                                    esc_html__('Set %s', 'stephino-rpg'),
+                                                    esc_html__('Set %s', 'wp-rpg'),
                                                     $coreConfig->getConfigGovernmentName(true)
                                                 );
                                             ?>
@@ -163,7 +163,7 @@
                                         data-html="true"
                                         title="<?php 
                                             echo sprintf(
-                                                esc_attr__('%s of %s by base level', 'stephino-rpg'),
+                                                esc_attr__('%s of %s by base level', 'wp-rpg'),
                                                 '<b>' . number_format($buildingData[$mbdKey]) . '</b>',
                                                 '<b>' . number_format($mbdMaxValue) . '</b>'
                                             );
@@ -177,7 +177,7 @@
                                     <div 
                                         class="w-100 mb-3"
                                         data-html="true"
-                                        title="<?php echo esc_attr__('Growth factor', 'stephino-rpg');?>: <b><?php echo number_format($growthFactor, 2);?></b>"
+                                        title="<?php echo esc_attr__('Growth factor', 'wp-rpg');?>: <b><?php echo number_format($growthFactor, 2);?></b>"
                                         data-effect="staticBar" 
                                         data-effect-args="<?php echo (round(($growthFactor + 1) * 20) . ',60');?>"
                                         data-click="helpDialog"
@@ -216,7 +216,7 @@
                                                             <?php echo Stephino_Rpg_Utils_Lingo::isuFormat($bdSatValue[0]);?>
                                                             <?php if (Stephino_Rpg_Db_Table_Cities::COL_CITY_METRIC_SATISFACTION != $mbdKey):?>/h<?php endif;?>
                                                         </li>
-                                                        <li><?php echo esc_html__('from', 'stephino-rpg');?>
+                                                        <li><?php echo esc_html__('from', 'wp-rpg');?>
                                                             <?php switch($bdSatConfigKey): case Stephino_Rpg_Config_Buildings::KEY:?>
                                                                 <b><?php echo round($bdSatValue[2] * 100, 1);?></b>%
                                                                 <?php
@@ -224,13 +224,13 @@
                                                                     echo (
                                                                         null !== $bdSatConfig && $bdSatConfig->isMainBuilding() && !$bdSatConfig->getUseWorkers() 
                                                                             ? $coreConfig->getMetricPopulationName(true) 
-                                                                            : esc_html__('workforce', 'stephino-rpg')
+                                                                            : esc_html__('workforce', 'wp-rpg')
                                                                     );
                                                                 ?>
                                                             <?php break; 
                                                                 case Stephino_Rpg_Config_Units::KEY: 
                                                                 case Stephino_Rpg_Config_Ships::KEY: ?>
-                                                                <b><?php echo round($bdSatValue[2], 0);?></b> <?php echo esc_html(_n('entity', 'entities', $bdSatValue[2], 'stephino-rpg'));?>
+                                                                <b><?php echo round($bdSatValue[2], 0);?></b> <?php echo esc_html(_n('entity', 'entities', $bdSatValue[2], 'wp-rpg'));?>
                                                             <?php break; endswitch;?>
                                                         </li>
                                                     </ul>
@@ -249,7 +249,7 @@
                                                 $metricTotal *= (1 + $coreConfig->getCapitalSatisfactionBonus() / 100);
                                         ?>
                                             <li>
-                                                <b><?php echo esc_html__('Metropolis bonus', 'stephino-rpg');?></b>: &plus;<?php echo $coreConfig->getCapitalSatisfactionBonus();?>%
+                                                <b><?php echo esc_html__('Metropolis bonus', 'wp-rpg');?></b>: &plus;<?php echo $coreConfig->getCapitalSatisfactionBonus();?>%
                                             </li>
                                         <?php endif;?>
                                     <?php endif;?>
@@ -269,7 +269,7 @@
                                             <span
                                                 data-effect="help"
                                                 data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_RULES;?>">
-                                                <?php echo esc_html__('Growth factor', 'stephino-rpg');?>
+                                                <?php echo esc_html__('Growth factor', 'wp-rpg');?>
                                             </span>: &times;<?php echo number_format($growthFactor, 2);?>
                                         </li>
                                     <?php endif;?>
@@ -278,21 +278,21 @@
                                     <span
                                         <?php switch ($mbdKey): case Stephino_Rpg_Db_Table_Cities::COL_CITY_METRIC_SATISFACTION:?>
                                             <?php if($metricTotal <= 0):?>
-                                                title="<?php echo esc_attr__('Minimum reached: values under 0 are ignored', 'stephino-rpg');?>"
+                                                title="<?php echo esc_attr__('Minimum reached: values under 0 are ignored', 'wp-rpg');?>"
                                             <?php endif;?>
                                         <?php break; case Stephino_Rpg_Db_Table_Cities::COL_CITY_METRIC_POPULATION:?>
                                             <?php if ($buildingData[$mbdKey] >= $mbdMaxValue):?>
                                                 <?php if ($buildingConfig->getUseWorkers()):?>
                                                     class="text-warning"
-                                                    title="<?php echo esc_attr__('Maximum reached: migration stopped', 'stephino-rpg');?>"
+                                                    title="<?php echo esc_attr__('Maximum reached: migration stopped', 'wp-rpg');?>"
                                                 <?php else:?>
                                                     class="text-success"
-                                                    title="<?php echo esc_attr__('Maximum reached: migration stopped and production at full capacity', 'stephino-rpg');?>"
+                                                    title="<?php echo esc_attr__('Maximum reached: migration stopped and production at full capacity', 'wp-rpg');?>"
                                                 <?php endif;?>
                                             <?php elseif($metricTotal <= 0): ?>
                                                 title="<?php 
                                                     echo sprintf(
-                                                        esc_attr__('Fix %s to prevent further %s loss', 'stephino-rpg'),
+                                                        esc_attr__('Fix %s to prevent further %s loss', 'wp-rpg'),
                                                         $coreConfig->getMetricSatisfactionName(true),
                                                         $coreConfig->getMetricPopulationName(true)
                                                     );
@@ -301,11 +301,11 @@
                                         <?php break; case Stephino_Rpg_Db_Table_Cities::COL_CITY_METRIC_STORAGE:?>
                                             <?php if ($buildingData[$mbdKey] >= $mbdMaxValue):?>
                                                 class="text-warning"
-                                                title="<?php echo esc_attr__('Maximum reached: expansion stopped', 'stephino-rpg');?>"
+                                                title="<?php echo esc_attr__('Maximum reached: expansion stopped', 'wp-rpg');?>"
                                             <?php endif;?>
                                         <?php break; endswitch;?>>
                                         <?php if (Stephino_Rpg_Db_Table_Cities::COL_CITY_METRIC_SATISFACTION != $mbdKey):?>
-                                            <?php echo esc_html__('TOTAL', 'stephino-rpg');?>: <b
+                                            <?php echo esc_html__('TOTAL', 'wp-rpg');?>: <b
                                                 title="<?php echo number_format($metricTotal);?>"
                                                 <?php if ($metricTotal <= 0):?>
                                                     class="text-danger"

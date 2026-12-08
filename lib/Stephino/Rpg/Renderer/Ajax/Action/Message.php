@@ -34,7 +34,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Message extends Stephino_Rpg_Renderer_Aj
         
         // Invalid message ID
         if ($messageId <= 0) {
-            throw new Exception(__('Message ID mandatory', 'stephino-rpg'));
+            throw new Exception(__('Message ID mandatory', 'wp-rpg'));
         }
         
         // Delete the message
@@ -61,7 +61,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Message extends Stephino_Rpg_Renderer_Aj
         
         // Invalid message type
         if (!in_array($messageType, Stephino_Rpg_Db_Table_Messages::MESSAGE_TYPES)) {
-            throw new Exception(__('Invalid message type', 'stephino-rpg'));
+            throw new Exception(__('Invalid message type', 'wp-rpg'));
         }
         
         // Delete the messages
@@ -92,14 +92,14 @@ class Stephino_Rpg_Renderer_Ajax_Action_Message extends Stephino_Rpg_Renderer_Aj
         
         // Validate
         if ($messageTo <= 0) {
-            throw new Exception(__('Invalid recipient', 'stephino-rpg'));
+            throw new Exception(__('Invalid recipient', 'wp-rpg'));
         }
         
         // Subject too long
         if (strlen($messageSubject) > Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT) {
             throw new Exception(
                 sprintf(
-                    __('Subject maximum lenght of %d characters exceeded', 'stephino-rpg'),
+                    __('Subject maximum lenght of %d characters exceeded', 'wp-rpg'),
                     Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT
                 )
             );
@@ -109,7 +109,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Message extends Stephino_Rpg_Renderer_Aj
         if (strlen($messageContent) > Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT) {
             throw new Exception(
                 sprintf(
-                    __('Content maximum lenght of %d characters exceeded', 'stephino-rpg'),
+                    __('Content maximum lenght of %d characters exceeded', 'wp-rpg'),
                     Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT
                 )
             );

@@ -26,7 +26,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
                 <?php 
                     if (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_PENDING != $ptfReview) {
                         echo sprintf(
-                            esc_html__('%s has received the following review: %s', 'stephino-rpg'),
+                            esc_html__('%s has received the following review: %s', 'wp-rpg'),
                             '<span data-click="dialog" data-click-args="dialogUserArenaPlay,' . abs((int) $ptfId) . '">'
                                 . esc_html($ptfName)
                             . '</span>',
@@ -34,7 +34,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
                         );
                     } else {
                         echo sprintf(
-                            esc_html__('%s was marked as under review by a game master', 'stephino-rpg'),
+                            esc_html__('%s was marked as under review by a game master', 'wp-rpg'),
                             '<span data-click="dialog" data-click-args="dialogUserArenaPlay,' . abs((int) $ptfId) . '">'
                                 . esc_html($ptfName)
                             . '</span>'
@@ -47,17 +47,17 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
                     <div data-effect="sound" data-effect-args="attackDefeat"></div>
                         <?php 
                             echo sprintf(
-                                esc_html__('You have %s suspended %s', 'stephino-rpg'),
+                                esc_html__('You have %s suspended %s', 'wp-rpg'),
                                 '<b>' . $ptfSuspended . '</b>',
-                                _n('game', 'games', $ptfSuspended, 'stephino-rpg')
+                                _n('game', 'games', $ptfSuspended, 'wp-rpg')
                             ); 
                         ?><br/>
                         <?php 
                             if ($ptfSuspended >= Stephino_Rpg_Config::get()->core()->getPtfStrikes()) {
-                                echo __('Your game arena publisher account was suspended', 'stephino-rpg');
+                                echo __('Your game arena publisher account was suspended', 'wp-rpg');
                             } else {
                                 echo sprintf( 
-                                    esc_html__('If you reach %s strikes you will not be able to edit or create new games', 'stephino-rpg'),
+                                    esc_html__('If you reach %s strikes you will not be able to edit or create new games', 'wp-rpg'),
                                     '<b>' . Stephino_Rpg_Config::get()->core()->getPtfStrikes() . '</b>'
                                 );
                             }
@@ -65,9 +65,9 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
                 <?php else:?>
                     <?php 
                         if (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED == $ptfReview) {
-                            echo __('Congratulations!', 'stephino-rpg');
+                            echo __('Congratulations!', 'wp-rpg');
                         } elseif (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_PENDING != $ptfReview) {
-                            echo __('Please correct the issue and mark your game as public when you are ready for another review', 'stephino-rpg');
+                            echo __('Please correct the issue and mark your game as public when you are ready for another review', 'wp-rpg');
                         }
                     ?>
                 <?php endif;?>

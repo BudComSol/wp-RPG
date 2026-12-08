@@ -48,7 +48,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminGetStats($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('You do not have access to the Dashboard', 'stephino-rpg'));
+            throw new Exception(__('You do not have access to the Dashboard', 'wp-rpg'));
         }
         
         return Stephino_Rpg_Db::get()->modelStatistics()->export(
@@ -67,7 +67,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminSetAnnouncement($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('You do not have access to the Announcements', 'stephino-rpg'));
+            throw new Exception(__('You do not have access to the Announcements', 'wp-rpg'));
         }
         
         // Set the announcement
@@ -91,7 +91,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminDelAnnouncement() {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('You do not have access to the Announcements', 'stephino-rpg'));
+            throw new Exception(__('You do not have access to the Announcements', 'wp-rpg'));
         }
         
         // Set the announcement
@@ -111,12 +111,12 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminExportConfig() {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('You do not have permission to export the game configuration', 'stephino-rpg'));
+            throw new Exception(__('You do not have permission to export the game configuration', 'wp-rpg'));
         }
         
         // English-only
         if (Stephino_Rpg_Config::lang() !== null) {
-            throw new Exception(__('Please refresh and try again', 'stephino-rpg'));
+            throw new Exception(__('Please refresh and try again', 'wp-rpg'));
         }
         
         return Stephino_Rpg_Config::export(false, true);
@@ -127,12 +127,12 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminResetConfig() {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('You do not have permission to reset the game configuration', 'stephino-rpg'));
+            throw new Exception(__('You do not have permission to reset the game configuration', 'wp-rpg'));
         }
         
         // English-only
         if (Stephino_Rpg_Config::lang() !== null) {
-            throw new Exception(__('Please refresh and try again', 'stephino-rpg'));
+            throw new Exception(__('Please refresh and try again', 'wp-rpg'));
         }
         
         return Stephino_Rpg_Config::reset();
@@ -145,7 +145,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminRestartGame() {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('You do not have permission to restart the game', 'stephino-rpg'));
+            throw new Exception(__('You do not have permission to restart the game', 'wp-rpg'));
         }
         
         // Remove all options (except for the PRO-level config)
@@ -163,11 +163,11 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminSetConfig($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('(DEMO) You are free to experiment but your changes will not be saved', 'stephino-rpg'));
+            throw new Exception(__('(DEMO) You are free to experiment but your changes will not be saved', 'wp-rpg'));
         }
 
         if (!Stephino_Rpg::get()->isPro()) {
-            throw new Exception(__('You need to unlock the game to save your changes', 'stephino-rpg'));
+            throw new Exception(__('You need to unlock the game to save your changes', 'wp-rpg'));
         }
         
         // Get the language and data
@@ -176,12 +176,12 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
         
         // Validate the language (maybe the user set a different language in another tab)
         if (Stephino_Rpg_Config::lang() !== $saveLang) {
-            throw new Exception(__('Please refresh and try again', 'stephino-rpg'));
+            throw new Exception(__('Please refresh and try again', 'wp-rpg'));
         }
         
         // Sanitize the data
         if (!is_array($saveData) || !count($saveData)) {
-            throw new Exception(__('Invalid configuration object', 'stephino-rpg'));
+            throw new Exception(__('Invalid configuration object', 'wp-rpg'));
         }
 
         // Set the data
@@ -203,7 +203,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminThemeCreate($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('Permission denied', 'stephino-rpg'));
+            throw new Exception(__('Permission denied', 'wp-rpg'));
         }
         
         // Get the arguments
@@ -221,7 +221,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
         
         // Validate the template
         if (null === Stephino_Rpg_Utils_Themes::getTheme($themeSlug)) {
-            throw new Exception(__('Invalid theme template', 'stephino-rpg'));
+            throw new Exception(__('Invalid theme template', 'wp-rpg'));
         }
         
         // Duplicate this theme
@@ -237,14 +237,14 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminThemeDelete($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('Permission denied', 'stephino-rpg'));
+            throw new Exception(__('Permission denied', 'wp-rpg'));
         }
         
         $themeSlug = isset($data[self::REQUEST_THEME_SLUG]) ? trim($data[self::REQUEST_THEME_SLUG]) : '';
         
         // Validate the theme
         if (null === $themeObject = Stephino_Rpg_Utils_Themes::getTheme($themeSlug)) {
-            throw new Exception(__('Theme does not exist', 'stephino-rpg'));
+            throw new Exception(__('Theme does not exist', 'wp-rpg'));
         }
         
         // Remove this theme
@@ -259,19 +259,19 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminThemeActivate($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('Permission denied', 'stephino-rpg'));
+            throw new Exception(__('Permission denied', 'wp-rpg'));
         }
         
         $themeSlug = isset($data[self::REQUEST_THEME_SLUG]) ? trim($data[self::REQUEST_THEME_SLUG]) : '';
         
         // Validate the theme
         if (null === $themeObject = Stephino_Rpg_Utils_Themes::getTheme($themeSlug)) {
-            throw new Exception(__('Theme does not exist', 'stephino-rpg'));
+            throw new Exception(__('Theme does not exist', 'wp-rpg'));
         }
         
         // Theme already active
         if ($themeObject->isActive()) {
-            throw new Exception(__('Theme already activated', 'stephino-rpg'));
+            throw new Exception(__('Theme already activated', 'wp-rpg'));
         }
         
         // Activate this theme
@@ -287,19 +287,19 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminThemeEditList($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('Permission denied', 'stephino-rpg'));
+            throw new Exception(__('Permission denied', 'wp-rpg'));
         }
         
         $themeSlug = isset($data[self::REQUEST_THEME_SLUG]) ? trim($data[self::REQUEST_THEME_SLUG]) : '';
         
         // Validate the theme
         if (null === $themeObject = Stephino_Rpg_Utils_Themes::getTheme($themeSlug)) {
-            throw new Exception(__('Theme does not exist', 'stephino-rpg'));
+            throw new Exception(__('Theme does not exist', 'wp-rpg'));
         }
         
         // Cannot edit this theme
         if ($themeObject->isDefault()) {
-            throw new Exception(__('Cannot edit the default theme', 'stephino-rpg'));
+            throw new Exception(__('Cannot edit the default theme', 'wp-rpg'));
         }
         
         // List the files in this theme
@@ -316,7 +316,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminThemeEditUpload($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('Permission denied', 'stephino-rpg'));
+            throw new Exception(__('Permission denied', 'wp-rpg'));
         }
         
         // Prepare the file path and slug
@@ -325,34 +325,34 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
         
         // Validate the theme
         if (null === $themeObject = Stephino_Rpg_Utils_Themes::getTheme($themeSlug)) {
-            throw new Exception(__('Theme does not exist', 'stephino-rpg'));
+            throw new Exception(__('Theme does not exist', 'wp-rpg'));
         }
         
         // Cannot edit this theme
         if ($themeObject->isDefault()) {
-            throw new Exception(__('Cannot edit the default theme', 'stephino-rpg'));
+            throw new Exception(__('Cannot edit the default theme', 'wp-rpg'));
         }
         
         // No files uploaded
         if (!isset($_FILES) || !isset($_FILES['file']) || !isset($_FILES['file']['tmp_name'])) {
-            throw new Exception(__('No file was uploaded', 'stephino-rpg'));
+            throw new Exception(__('No file was uploaded', 'wp-rpg'));
         }
         
         // Get the file extension
         if (!preg_match('%^.*?\.(\w+)$%i', $filePath, $matches)) {
-            throw new Exception(__('Invalid file name', 'stephino-rpg'));
+            throw new Exception(__('Invalid file name', 'wp-rpg'));
         }
         
         // Validate extension
         if (!in_array($matches[1], array('png', 'jpg', 'cur', 'mp3', 'webm', 'mp4'))) {
-            throw new Exception(__('Invalid file extension', 'stephino-rpg'));
+            throw new Exception(__('Invalid file extension', 'wp-rpg'));
         }
         
         // Validate the uploaded file extension
         if (!preg_match('%\.' . $matches[1] . '$%i', $_FILES['file']['name'])) {
             throw new Exception(
                 sprintf(
-                    __('Invalid file extension, expecting "%s"', 'stephino-rpg'),
+                    __('Invalid file extension, expecting "%s"', 'wp-rpg'),
                     '.' . strtolower($matches[1])
                 )
             );
@@ -361,7 +361,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
         // Check file on disk
         $themeFilePath = $themeObject->getFilePath($filePath);
         if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_file($themeFilePath)) {
-            throw new Exception(__('Invalid file', 'stephino-rpg'));
+            throw new Exception(__('Invalid file', 'wp-rpg'));
         }
         
         // Move uploaded file
@@ -377,7 +377,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
         if ($themeObject->isActive()) {
             Stephino_Rpg_Cache_Game::get()->write(Stephino_Rpg_Cache_Game::KEY_MEDIA_CHANGED, time());
         }
-        return __('File uploaded successfully', 'stephino-rpg');
+        return __('File uploaded successfully', 'wp-rpg');
     }
     
     /**
@@ -388,7 +388,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminThemeEditText($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('Permission denied', 'stephino-rpg'));
+            throw new Exception(__('Permission denied', 'wp-rpg'));
         }
         
         // Prepare the file path and slug
@@ -398,17 +398,17 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
         
         // Validate the theme
         if (null === $themeObject = Stephino_Rpg_Utils_Themes::getTheme($themeSlug)) {
-            throw new Exception(__('Theme does not exist', 'stephino-rpg'));
+            throw new Exception(__('Theme does not exist', 'wp-rpg'));
         }
         
         // Cannot edit this theme
         if ($themeObject->isDefault()) {
-            throw new Exception(__('Cannot edit the default theme', 'stephino-rpg'));
+            throw new Exception(__('Cannot edit the default theme', 'wp-rpg'));
         }
         
         // Get the file extension
         if (!preg_match('%^.*?\.(\w+)$%i', $filePath, $matches)) {
-            throw new Exception(__('Invalid file name', 'stephino-rpg'));
+            throw new Exception(__('Invalid file name', 'wp-rpg'));
         }
         
         // Validate text
@@ -420,18 +420,18 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
             
             case 'json':
                 if ('null' !== $fileText && null === json_decode($fileText, true)) {
-                    throw new Exception(__('Invalid JSON', 'stephino-rpg'));
+                    throw new Exception(__('Invalid JSON', 'wp-rpg'));
                 }
                 break;
             
             default:
-                throw new Exception(__('Invalid file extension', 'stephino-rpg'));
+                throw new Exception(__('Invalid file extension', 'wp-rpg'));
         }
         
         // Check file on disk
         $themeFilePath = $themeObject->getFilePath($filePath);
         if (!Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_file($themeFilePath)) {
-            throw new Exception(__('Invalid file', 'stephino-rpg'));
+            throw new Exception(__('Invalid file', 'wp-rpg'));
         }
         
         // Write to file
@@ -446,7 +446,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
         if ($themeObject->isActive()) {
             Stephino_Rpg_Cache_Game::get()->write(Stephino_Rpg_Cache_Game::KEY_MEDIA_CHANGED, time());
         }
-        return __('File saved successfully', 'stephino-rpg');
+        return __('File saved successfully', 'wp-rpg');
     }
     
     /**
@@ -457,19 +457,19 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
      */
     public static function ajaxAdminThemeExport($data) {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('Permission denied', 'stephino-rpg'));
+            throw new Exception(__('Permission denied', 'wp-rpg'));
         }
         $themeSlug = isset($data[self::REQUEST_THEME_SLUG]) ? trim($data[self::REQUEST_THEME_SLUG]) : '';
         $exportTest = isset($data[self::REQUEST_EXPORT_TEST]) ? !!$data[self::REQUEST_EXPORT_TEST] : false;
         
         // Validate the theme
         if (null === $themeObject = Stephino_Rpg_Utils_Themes::getTheme($themeSlug)) {
-            throw new Exception(__('Theme does not exist', 'stephino-rpg'));
+            throw new Exception(__('Theme does not exist', 'wp-rpg'));
         }
         
         // Cannot export this theme
         if ($themeObject->isDefault()) {
-            throw new Exception(__('Cannot export the default theme', 'stephino-rpg'));
+            throw new Exception(__('Cannot export the default theme', 'wp-rpg'));
         }
         
         // Get the file list
@@ -477,7 +477,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
             ->fileSystem()
             ->dirlist($themeObject->getFilePath(), false, true);
         if (!is_array($themeFiles)) {
-            throw new Exception(__('Could not export theme', 'stephino-rpg'));
+            throw new Exception(__('Could not export theme', 'wp-rpg'));
         }
         
         // Send the archive to the user
@@ -548,23 +548,23 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
     
     public static function ajaxAdminThemeImport() {
         if (!Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-            throw new Exception(__('Permission denied', 'stephino-rpg'));
+            throw new Exception(__('Permission denied', 'wp-rpg'));
         }
         
         // No files uploaded
         if (!isset($_FILES) || !isset($_FILES['file']) || !isset($_FILES['file']['tmp_name'])) {
-            throw new Exception(__('No file was uploaded', 'stephino-rpg'));
+            throw new Exception(__('No file was uploaded', 'wp-rpg'));
         }
         
         // Validate file name
-        if (!preg_match('%^' . Stephino_Rpg::PLUGIN_SLUG . '-theme-([a-z\-\d]+)\.zip$%', $_FILES['file']['name'], $matches)) {
-            throw new Exception(__('Invalid theme archive', 'stephino-rpg'));
+        if (!preg_match('%^(?:' . Stephino_Rpg::PLUGIN_SLUG . '|' . Stephino_Rpg::LEGACY_SLUG . ')-theme-([a-z\-\d]+)\.zip$%', $_FILES['file']['name'], $matches)) {
+            throw new Exception(__('Invalid theme archive', 'wp-rpg'));
         }
         
         // Get the theme slug
         $themeSlug = $matches[1];
         if (null !== Stephino_Rpg_Utils_Themes::getTheme($themeSlug)) {
-            throw new Exception(__('Theme already exists', 'stephino-rpg'));
+            throw new Exception(__('Theme already exists', 'wp-rpg'));
         }
         
         // Prepare the temporary path
@@ -593,7 +593,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
             || !Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_file($tempPath . '/' . $themeSlug . '/' . Stephino_Rpg_Theme::FILE_ABOUT)
             || !Stephino_Rpg_Utils_Folder::get()->fileSystem()->is_file($tempPath . '/' . $themeSlug . '/' . Stephino_Rpg_Theme::FILE_LICENSE)) {
             Stephino_Rpg_Utils_Folder::get()->fileSystem()->delete($tempPath, true);
-            throw new Exception(__('Invalid archive structure', 'stephino-rpg'));
+            throw new Exception(__('Invalid archive structure', 'wp-rpg'));
         }
         
         // Move the theme

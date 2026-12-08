@@ -43,12 +43,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_Island extends Stephino_Rpg_Renderer_Aja
         
         // Invalid index
         if (null === $islandCityIndex) {
-            throw new Exception(__('Invalid slot', 'stephino-rpg'));
+            throw new Exception(__('Invalid slot', 'wp-rpg'));
         }
         
         // This slot was occupied
         if (null !== $cityData = Stephino_Rpg_Db::get()->tableCities()->getByIslandAndIndex($islandId, $islandCityIndex)) {
-            throw new Exception(__('You can only colonize an empty slot', 'stephino-rpg'));
+            throw new Exception(__('You can only colonize an empty slot', 'wp-rpg'));
         }
         
         // Validate city belongs to us
@@ -62,7 +62,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Island extends Stephino_Rpg_Renderer_Aja
         
         // Other convoy is active
         if (null !== Stephino_Rpg_Db::get()->tableConvoys()->getByIslandAndIndex($islandId, $islandCityIndex)) {
-            throw new Exception(__('This slot was already claimed by another colonizer', 'stephino-rpg'));
+            throw new Exception(__('This slot was already claimed by another colonizer', 'wp-rpg'));
         }
         
         // Spend the resources
@@ -110,13 +110,13 @@ class Stephino_Rpg_Renderer_Ajax_Action_Island extends Stephino_Rpg_Renderer_Aja
         // Data not retrieved from time-lapse
         if (!isset($islandData[Stephino_Rpg_Db_Table_Users::COL_ID])) {
             throw new Exception(
-                __('Cannot upgrade this', 'stephino-rpg')
+                __('Cannot upgrade this', 'wp-rpg')
             );
         }
         
         // Validate cost
         if (count($affordList) && min($affordList) < 1) {
-            throw new Exception(__('Not enough resources', 'stephino-rpg'));
+            throw new Exception(__('Not enough resources', 'wp-rpg'));
         }
         
         // Spend the resources

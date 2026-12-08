@@ -18,7 +18,7 @@
         <div class="col-12 framed">
             <div class="row">
                 <h5>
-                    <?php echo esc_html__('Colonize from', 'stephino-rpg');?>
+                    <?php echo esc_html__('Colonize from', 'wp-rpg');?>
                     <span
                         data-click="dialog"
                         data-click-args="dialogCityInfo,<?php echo $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
@@ -40,7 +40,7 @@
                 $costTime = $colonizationTime + $travelTime;
 
                 // Set the section title
-                $costTitle = esc_html__('Colonization costs', 'stephino-rpg');
+                $costTitle = esc_html__('Colonization costs', 'wp-rpg');
                 require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
                     Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_COSTS
                 );
@@ -66,7 +66,7 @@
                         class="btn btn-warning w-100"
                         data-click="cityColonizeButton"
                         data-click-args="<?php echo $islandId;?>,<?php echo $islandSlot;?>,<?php echo $colonizerCityId;?>,<?php echo $entityRow[Stephino_Rpg_Db_Table_Entities::COL_ID];?>">
-                        <span><?php echo esc_html__('Send', 'stephino-rpg');?> <b><?php echo $entityConfig->getName(true);?></b></span>
+                        <span><?php echo esc_html__('Send', 'wp-rpg');?> <b><?php echo $entityConfig->getName(true);?></b></span>
                     </button>
                 </div>
             </div>
@@ -77,9 +77,9 @@
     <?php 
         // Template variables
         $entityPrepareCapability = Stephino_Rpg_Db_Table_Convoys::CONVOY_TYPE_COLONIZER;
-        $entityPrepareSingular   = esc_html__('Expand your empire with:', 'stephino-rpg');
-        $entityPreparePlural     = esc_html__('Expand your empire with one of the following:', 'stephino-rpg');
-        $entityPrepareNotAllowed = esc_html__('This game does not allow colonization', 'stephino-rpg');
+        $entityPrepareSingular   = esc_html__('Expand your empire with:', 'wp-rpg');
+        $entityPreparePlural     = esc_html__('Expand your empire with one of the following:', 'wp-rpg');
+        $entityPrepareNotAllowed = esc_html__('This game does not allow colonization', 'wp-rpg');
 
         require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
             Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_ENTITY_PREPARE

@@ -46,8 +46,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
             <?php 
                 echo sprintf(
                     $challengeSuccessful
-                        ? __('We were successful in defeating our opponent in %s and improved %s', 'stephino-rpg')
-                        : __('We could not defeat our opponent in %s and improve %s', 'stephino-rpg'),
+                        ? __('We were successful in defeating our opponent in %s and improved %s', 'wp-rpg')
+                        : __('We could not defeat our opponent in %s and improve %s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $toCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($toCityId)
                     . '</span>',
@@ -60,7 +60,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
                     && is_array($payloadArray[Stephino_Rpg_TimeLapse_Convoys::PAYLOAD_RESOURCES])
                     && count($payloadArray[Stephino_Rpg_TimeLapse_Convoys::PAYLOAD_RESOURCES])):?>
                 <div class="col-12">
-                    <h6 class="heading"><span><?php echo esc_html__('Reward for challenge', 'stephino-rpg');?></span></h6>
+                    <h6 class="heading"><span><?php echo esc_html__('Reward for challenge', 'wp-rpg');?></span></h6>
                 </div>
                 <?php
                     $resourcesList = $payloadArray[Stephino_Rpg_TimeLapse_Convoys::PAYLOAD_RESOURCES];
@@ -73,8 +73,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
             <?php 
                 echo sprintf(
                     !$challengeSuccessful
-                        ? __('We were successful in defending against a challenger from %s', 'stephino-rpg')
-                        : __('We could not defend against a challenger from %s', 'stephino-rpg'),
+                        ? __('We were successful in defending against a challenger from %s', 'wp-rpg')
+                        : __('We could not defend against a challenger from %s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                     . '</span>'
@@ -94,7 +94,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
                     if (count($resourcesList)):
             ?>
                 <div class="col-12">
-                    <h6 class="heading"><span><?php echo esc_html__('Loss', 'stephino-rpg');?></span></h6>
+                    <h6 class="heading"><span><?php echo esc_html__('Loss', 'wp-rpg');?></span></h6>
                 </div>
                 <?php
                     // Mark these resources as lost

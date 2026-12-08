@@ -35,7 +35,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
         
         // Validate the package ID
         if (null === $packageConfig = Stephino_Rpg_Config::get()->premiumPackages()->getById($packageId)) {
-            throw new Exception(__('Invalid premium package', 'stephino-rpg'));
+            throw new Exception(__('Invalid premium package', 'wp-rpg'));
         }
         
         // Buy
@@ -44,7 +44,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
             Stephino_Rpg_Renderer_Ajax::RESULT_RES_RESEARCH,
             Stephino_Rpg_Renderer_Ajax::RESULT_RES_FIAT,
         ))) {
-            throw new Exception(__('Invalid currency', 'stephino-rpg'));
+            throw new Exception(__('Invalid currency', 'wp-rpg'));
         }
         
         // Prepare the result
@@ -56,7 +56,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
                 if ($packageConfig->getCostGold() <= 0) {
                     throw new Exception(
                         sprintf(
-                            __('You cannot buy this package with %s', 'stephino-rpg'),
+                            __('You cannot buy this package with %s', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getResourceGoldName()
                         )
                     );
@@ -79,7 +79,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
                 if ($packageConfig->getCostResearch() <= 0) {
                     throw new Exception(
                         sprintf(
-                            __('You cannot buy this package with %s', 'stephino-rpg'),
+                            __('You cannot buy this package with %s', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getResourceResearchName()
                         )
                     );
@@ -102,14 +102,14 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
                 if ($packageConfig->getCostFiat() <= 0) {
                     throw new Exception(
                         sprintf(
-                            __('You cannot buy this package with %s', 'stephino-rpg'),
+                            __('You cannot buy this package with %s', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getPayPalCurrency()
                         )
                     );
                 }
 
                 // Prepare the invoice ID
-                echo esc_html__('Proceeding to checkout...', 'stephino-rpg');
+                echo esc_html__('Proceeding to checkout...', 'wp-rpg');
                 $redirectUrl = Stephino_Rpg_Db::get()->modelInvoices()->create(
                     Stephino_Rpg_TimeLapse::get()->userId(), 
                     $packageConfig
@@ -134,7 +134,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
         
         // Invalid values
         if (null === $packagePaymentId || null == $packagePayerId) {
-            throw new Exception(__('Invalid request', 'stephino-rpg'));
+            throw new Exception(__('Invalid request', 'wp-rpg'));
         }
         
         // Execute the transaction (charge the player)
@@ -163,7 +163,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
         
         // Invalid count
         if ($premiumModifierCount < 1 || $premiumModifierCount > 10) {
-            throw new Exception(__('Invalid number of premium modifiers', 'stephino-rpg'));
+            throw new Exception(__('Invalid number of premium modifiers', 'wp-rpg'));
         }
         
         // Get the modifier ID
@@ -174,7 +174,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
         
         // Invalid modifier
         if (null === $premiumModifierConfig) {
-            throw new Exception(__('Invalid premium modifier', 'stephino-rpg'));
+            throw new Exception(__('Invalid premium modifier', 'wp-rpg'));
         }
         
         // You can only buy this once
@@ -182,7 +182,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
             foreach (Stephino_Rpg_TimeLapse::get()->worker(Stephino_Rpg_TimeLapse_Queues::KEY)->getData() as $dbRow) {
                 if (Stephino_Rpg_Db_Table_Queues::ITEM_TYPE_PREMIUM == $dbRow[Stephino_Rpg_Db_Table_Queues::COL_QUEUE_ITEM_TYPE]
                     && $dbRow[Stephino_Rpg_Db_Table_Queues::COL_QUEUE_ITEM_ID] == $premiumModifierConfigId) {
-                    throw new Exception(__('Premium modifier already enabled', 'stephino-rpg'));
+                    throw new Exception(__('Premium modifier already enabled', 'wp-rpg'));
                 }
             }
         }
@@ -199,7 +199,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
         
         // Inform the user
         echo sprintf(
-            esc_html__('Premium modifier "%s" enabled', 'stephino-rpg'),
+            esc_html__('Premium modifier "%s" enabled', 'wp-rpg'),
             '<b>' . $premiumModifierConfig->getName(true) . '</b>'
         );
         
@@ -233,7 +233,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
         
         // Invalid count
         if ($premiumModifierCount < 1 || $premiumModifierCount > 10) {
-            throw new Exception(__('Invalid number of premium modifiers', 'stephino-rpg'));
+            throw new Exception(__('Invalid number of premium modifiers', 'wp-rpg'));
         }
         
         // Get the modifier ID
@@ -244,7 +244,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
         
         // Invalid modifier
         if (null === $premiumModifierConfig) {
-            throw new Exception(__('Invalid premium modifier', 'stephino-rpg'));
+            throw new Exception(__('Invalid premium modifier', 'wp-rpg'));
         }
         
         // Show the dialog
@@ -308,7 +308,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
 
         // Inform the user
         echo sprintf(
-            esc_html__('Thank you for buying %s!', 'stephino-rpg'),
+            esc_html__('Thank you for buying %s!', 'wp-rpg'),
             '<b>' . number_format($gemReward) . '</b> ' . Stephino_Rpg_Config::get()->core()->getResourceGemName(true)
         );
     }

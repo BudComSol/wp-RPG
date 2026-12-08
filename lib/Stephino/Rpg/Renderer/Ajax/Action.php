@@ -582,7 +582,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $islandId || $islandId <= 0) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );
@@ -611,7 +611,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $islandData) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );
@@ -623,7 +623,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         )) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );
@@ -635,7 +635,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         )) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandStatueName()
                 )
             );
@@ -914,7 +914,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
                 if ($exceptionOnFail) {
                     throw new Exception(
                         sprintf(
-                            __('No traits defined for "%s"', 'stephino-rpg'),
+                            __('No traits defined for "%s"', 'wp-rpg'),
                             get_class($configObject)
                         )
                     );
@@ -986,7 +986,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         
         // Fail on error
         if ($exceptionOnFail && !$requirementMet) {
-            throw new Exception(__('Requirements not met', 'stephino-rpg'));
+            throw new Exception(__('Requirements not met', 'wp-rpg'));
         }
         
         return array($requirementsData, $requirementsMet);
@@ -1341,7 +1341,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityId || $cityId <= 0) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -1365,7 +1365,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityInfo) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -1447,7 +1447,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityId || $cityId <= 0) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -1455,7 +1455,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $buildingConfigId || $buildingConfigId <= 0) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -1465,7 +1465,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $buildingConfig = Stephino_Rpg_Config::get()->buildings()->getById($buildingConfigId)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -1500,7 +1500,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityData) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -2154,7 +2154,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityId || $cityId <= 0) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -2165,15 +2165,15 @@ class Stephino_Rpg_Renderer_Ajax_Action {
             Stephino_Rpg_Db_Table_Entities::ENTITY_TYPE_UNIT,
             Stephino_Rpg_Db_Table_Entities::ENTITY_TYPE_SHIP
         ))) {
-            throw new Exception(__('Invalid entity type', 'stephino-rpg'));
+            throw new Exception(__('Invalid entity type', 'wp-rpg'));
         }
         
         // Validate entity config
         if (null === $entityConfigId || $entityConfigId <= 0) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
-                    __('entity', 'stephino-rpg')
+                    __('Invalid configuration (%s)', 'wp-rpg'),
+                    __('entity', 'wp-rpg')
                 )
             );
         }
@@ -2190,7 +2190,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
                 break;
         }
         if (null === $entityConfig) {
-            throw new Exception(__('Entity configuration ID is invalid', 'stephino-rpg'));
+            throw new Exception(__('Entity configuration ID is invalid', 'wp-rpg'));
         }
         
         // Prepare the entity data
@@ -2236,7 +2236,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityData) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -2472,7 +2472,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $researchAreaConfig = Stephino_Rpg_Config::get()->researchAreas()->getById($researchAreaConfigId)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigResearchAreaName()
                 )
             );
@@ -3143,8 +3143,8 @@ class Stephino_Rpg_Renderer_Ajax_Action {
             || !isset($cityData[Stephino_Rpg_Db_Table_Users::COL_ID])) {
             throw new Exception(
                 $refund 
-                ? __('Nothing to refund', 'stephino-rpg')
-                : __('Could not acquire item', 'stephino-rpg')
+                ? __('Nothing to refund', 'wp-rpg')
+                : __('Could not acquire item', 'wp-rpg')
             );
         }
         
@@ -3193,7 +3193,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
             if (!$refund && $costValue > $costBalance) {
                 throw new Exception(
                     sprintf(
-                        __('Insufficient resources (%s)', 'stephino-rpg'),
+                        __('Insufficient resources (%s)', 'wp-rpg'),
                         $costName
                     )
                 );

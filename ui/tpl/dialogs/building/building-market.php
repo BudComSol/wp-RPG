@@ -28,7 +28,7 @@
         <h5>
             <?php 
                 echo sprintf(
-                    esc_html__('Buy resources with %s', 'stephino-rpg'),
+                    esc_html__('Buy resources with %s', 'wp-rpg'),
                     '<span data-effect="help" data-effect-args="' . $buildingConfig->keyCollection() . ',' . $buildingConfig->getId() . '">'
                         . '<b>' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
                     . '</span>'
@@ -40,7 +40,7 @@
         <div class="col-12 text-center mb-4">
             <?php 
                 echo sprintf(
-                    esc_html__('No %s to trade for resources', 'stephino-rpg'),
+                    esc_html__('No %s to trade for resources', 'wp-rpg'),
                     '<b>' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
                 );
             ?>
@@ -51,7 +51,7 @@
                     class="btn btn-default w-100" 
                     data-click="dialog" 
                     data-click-args="dialogUserTrade,<?php echo Stephino_Rpg_Renderer_Ajax::RESULT_RES_GOLD;?>">
-                    <span><?php echo esc_html__('Buy', 'stephino-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getResourceGoldName(true);?></b></span>
+                    <span><?php echo esc_html__('Buy', 'wp-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getResourceGoldName(true);?></b></span>
                 </button>
             </div>
         <?php endif;?>
@@ -101,7 +101,7 @@
                         <?php else:?>
                             <div class="text-center">
                                 <i><?php echo sprintf(
-                                    esc_html__('Maximum %s reached', 'stephino-rpg'),
+                                    esc_html__('Maximum %s reached', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getMetricStorageName(true)
                                 );?></i>
                             </div>
@@ -117,7 +117,7 @@
                         data-role="gold-preview-bar"
                         title="<?php 
                             echo sprintf(
-                                esc_attr__('Available %s', 'stephino-rpg'), 
+                                esc_attr__('Available %s', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getResourceGoldName(true)
                             );
                         ?>" 
@@ -146,7 +146,7 @@
                 data-click-args="buy">
                 <span><?php
                     echo sprintf(
-                        esc_html__('Buy resources with %s', 'stephino-rpg'),
+                        esc_html__('Buy resources with %s', 'wp-rpg'),
                         '<b><span data-role="gold-preview-label">0</span> ' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
                     );
                 ?></span>
@@ -163,7 +163,7 @@
         <h5>
             <?php 
                 echo sprintf(
-                    esc_html__('Sell resources for %s', 'stephino-rpg'),
+                    esc_html__('Sell resources for %s', 'wp-rpg'),
                     '<span data-effect="help" data-effect-args="' . $buildingConfig->keyCollection() . ',' . $buildingConfig->getId() . '">'
                         . '<b>' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
                     . '</span>'
@@ -211,7 +211,7 @@
             data-click-args="sell">
             <span><?php
                 echo sprintf(
-                    esc_html__('Sell resources for %s', 'stephino-rpg'),
+                    esc_html__('Sell resources for %s', 'wp-rpg'),
                     '<b><span data-role="gold-preview-label">0</span> ' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
                 );
             ?></span>

@@ -21,8 +21,8 @@
             data-click-args="<?php echo $messageType;?>">
             <span><?php 
                 echo (Stephino_Rpg_Db_Table_Messages::MESSAGE_TYPE_DIPLOMACY === $messageType
-                    ? esc_attr__('Tidy up', 'stephino-rpg')
-                    : esc_attr__('Delete all', 'stephino-rpg')
+                    ? esc_attr__('Tidy up', 'wp-rpg')
+                    : esc_attr__('Delete all', 'wp-rpg')
                 );
             ?></span>
         </button>
@@ -48,7 +48,7 @@
                                     <?php if (is_array($senderInfo = Stephino_Rpg_Db::get()->tableUsers()->getById($message[Stephino_Rpg_Db_Table_Messages::COL_MESSAGE_FROM], true))): ?>
                                         <?php echo Stephino_Rpg_Utils_Lingo::getUserName($senderInfo);?>
                                     <?php else:?>
-                                        <i><?php echo esc_html__('Unknown', 'stephino-rpg');?></i>
+                                        <i><?php echo esc_html__('Unknown', 'wp-rpg');?></i>
                                     <?php endif;?>:
                                 </b>
                             <?php elseif($discoveryMessage):?>
@@ -64,7 +64,7 @@
                     </span>
                     <button 
                         class="dot dot-warning" 
-                        title="<?php echo esc_attr__('Delete message', 'stephino-rpg');?>"
+                        title="<?php echo esc_attr__('Delete message', 'wp-rpg');?>"
                         data-click="messageDelete" 
                         data-click-args="<?php echo $message[Stephino_Rpg_Db_Table_Messages::COL_ID];?>">
                         &times;
@@ -83,6 +83,6 @@
     </div>
 <?php else:?>
     <div class="col-12 p-2 framed text-center">
-        <?php echo esc_html__('You have no messages', 'stephino-rpg');?>
+        <?php echo esc_html__('You have no messages', 'wp-rpg');?>
     </div>
 <?php endif;?>

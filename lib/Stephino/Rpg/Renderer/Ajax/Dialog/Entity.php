@@ -79,7 +79,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Entity extends Stephino_Rpg_Renderer_Aja
         switch ($queueAction) {
             case self::QUEUE_ACTION_RECRUIT:
                 $dialogTemplate = self::TEMPLATE_RECRUIT;
-                $dialogTitle = __('Recruit', 'stephino-rpg');
+                $dialogTitle = __('Recruit', 'wp-rpg');
                 
                 // Get the Unit/Ship requirements
                 list($requirements, $requirementsMet) = Stephino_Rpg_Renderer_Ajax_Action::getRequirements(
@@ -97,17 +97,17 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Entity extends Stephino_Rpg_Renderer_Aja
             
             case self::QUEUE_ACTION_DISBAND:
                 $dialogTemplate = self::TEMPLATE_DISBAND;
-                $dialogTitle = __('Disband', 'stephino-rpg');
+                $dialogTitle = __('Disband', 'wp-rpg');
                 
                 // Disband not allowed
                 if (!$entityConfig->getDisbandable()) {
-                    throw new Exception(__('Cannot disband this entity', 'stephino-rpg'));
+                    throw new Exception(__('Cannot disband this entity', 'wp-rpg'));
                 }
                 break;
                 
             case self::QUEUE_ACTION_DEQUEUE:
                 $dialogTemplate = self::TEMPLATE_DEQUEUE;
-                $dialogTitle = __('Cancel', 'stephino-rpg');
+                $dialogTitle = __('Cancel', 'wp-rpg');
                 break;
         }
         

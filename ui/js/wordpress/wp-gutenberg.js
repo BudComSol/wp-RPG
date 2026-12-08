@@ -18,7 +18,7 @@
         )
     );
     
-    blocks.registerBlockType('stephino-rpg/game', {
+    var blockSettings = {
         title: 'wp-RPG',
         category: 'embed',
         icon: svgIcon,
@@ -34,7 +34,11 @@
         save: function() {
             return null;
         }
-    } );
+    };
+    blocks.registerBlockType('wp-rpg/game', blockSettings);
+    blocks.registerBlockType('stephino-rpg/game', Object.assign({}, blockSettings, {
+        supports: {inserter: false}
+    }));
 }(
     window.wp.blocks,
     window.wp.i18n,

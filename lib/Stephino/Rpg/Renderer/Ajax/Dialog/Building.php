@@ -129,7 +129,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Building extends Stephino_Rpg_Renderer_A
         if (null === $cityConfig) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -229,7 +229,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Building extends Stephino_Rpg_Renderer_A
         if (!is_array($buildingData)) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -237,17 +237,17 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Building extends Stephino_Rpg_Renderer_A
         
         // Still not constructed
         if ($buildingData[Stephino_Rpg_Db_Table_Buildings::COL_BUILDING_LEVEL] < 1) {
-            throw new Exception(__('Under construction', 'stephino-rpg'));
+            throw new Exception(__('Under construction', 'wp-rpg'));
         }
         
         // Market not enabled
         if (!Stephino_Rpg_Config::get()->core()->getMarketEnabled() || null === Stephino_Rpg_Config::get()->core()->getMarketBuilding()) {
-            throw new Exception(__('The market is not enabled', 'stephino-rpg'));
+            throw new Exception(__('The market is not enabled', 'wp-rpg'));
         }
         
         // This is not a marketplace building
         if ($buildingConfig->getId() != Stephino_Rpg_Config::get()->core()->getMarketBuilding()->getId()) {
-            throw new Exception(__('Invalid request', 'stephino-rpg'));
+            throw new Exception(__('Invalid request', 'wp-rpg'));
         }
         
         // Get the minimum trade ratio
@@ -327,7 +327,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Building extends Stephino_Rpg_Renderer_A
         require self::dialogTemplatePath(self::TEMPLATE_MARKET);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE           => __('Trade resources', 'stephino-rpg'),
+                self::RESULT_TITLE           => __('Trade resources', 'wp-rpg'),
                 self::RESULT_BUILDING_CONFIG => $buildingConfig->toArray(),
             ),
             $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID]
@@ -376,8 +376,8 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Building extends Stephino_Rpg_Renderer_A
             array(
                 self::RESULT_TITLE           => $buildingConfig->getName() . ': ' . (
                     !is_array($buildingData) 
-                        ? __('Build', 'stephino-rpg') 
-                        : __('Upgrade', 'stephino-rpg')
+                        ? __('Build', 'wp-rpg')
+                        : __('Upgrade', 'wp-rpg')
                 ),
                 self::RESULT_DATA            => $buildingData,
                 self::RESULT_BUILDING_CONFIG => $buildingConfig->toArray(),
@@ -410,7 +410,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Building extends Stephino_Rpg_Renderer_A
         if (!is_array($buildingData)) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -421,7 +421,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Building extends Stephino_Rpg_Renderer_A
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE           => $buildingConfig->getName() . ': ' . __('Cancel upgrade', 'stephino-rpg'),
+                self::RESULT_TITLE           => $buildingConfig->getName() . ': ' . __('Cancel upgrade', 'wp-rpg'),
                 self::RESULT_DATA            => $buildingData,
                 self::RESULT_BUILDING_CONFIG => $buildingConfig->toArray(),
                 self::RESULT_BUILDING_QUEUE  => $queueData,

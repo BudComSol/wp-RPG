@@ -5,7 +5,7 @@
 # Distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Stephino Rpg v.0.4.5\n"
+"Project-Id-Version: wp-RPG v.0.4.6\n"
 "POT-Creation-Date: 2021-07-05 06:40:36+00:00\n"
 "PO-Revision-Date: 2021-07-05 06:40:36+00:00\n"
 "Last-Translator: Stephino\n"
@@ -14,54 +14,54 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Report-Msgid-Bugs-To: https://stephino.com\n"
-"X-Generator: stephino-rpg\n"
+"X-Generator: wp-rpg\n"
 "Plural-Forms: nplurals=NUMBER; plural=EXPRESSION;\n"
 
 #: lib/Stephino/Rpg/Config.php:271 lib/Stephino/Rpg/Renderer/Ajax/Admin.php:170
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You need to unlock the game to save your changes"
 msgstr ""
 
 #: lib/Stephino/Rpg/Config.php:283
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You need to unlock the game to reset the game settings"
 msgstr ""
 
 #: lib/Stephino/Rpg/Config.php:288
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You can only reset the default theme"
 msgstr ""
 
 #: lib/Stephino/Rpg/Config.php:293
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You can only reset the default theme in English"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Announcement.php:80
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Announcement title is mandatory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Announcement.php:85
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum title length is %d characters"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Announcement.php:93
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Announcement content is mandatory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Announcement.php:98
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum content length is %d characters"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Announcement.php:109
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Announcements last between 1 and %d days"
 msgstr ""
 
@@ -94,7 +94,7 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:114
 #: lib/Stephino/Rpg/Task/Initializer.php:140
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid configuration (%s)"
 msgstr ""
 
@@ -116,7 +116,7 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:120
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:157
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid ID (%s)"
 msgstr ""
 
@@ -124,7 +124,7 @@ msgstr ""
 #: lib/Stephino/Rpg/Db/Model/Buildings.php:177
 #: lib/Stephino/Rpg/Db/Model/Buildings.php:191
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not update level (%s)"
 msgstr ""
 
@@ -135,7 +135,7 @@ msgstr ""
 #: lib/Stephino/Rpg/Db/Model/Queues.php:210
 #: lib/Stephino/Rpg/Db/Model/ResearchFields.php:61
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not create (%s)"
 msgstr ""
 
@@ -144,36 +144,36 @@ msgstr ""
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:596
 #: lib/Stephino/Rpg/Db/Model/Islands.php:68
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid slots configuration (%s)"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Cities.php:129
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s at maximum capacity"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Cities.php:146
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Lot already occupied"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Cities.php:365
 #: lib/Stephino/Rpg/Db/Model/ResearchFields.php:76
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not update (%s)"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Cities.php:398
 #: lib/Stephino/Rpg/Db/Table/Users.php:682
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid resource name"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Cities.php:455
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not update resource"
 msgstr ""
 
@@ -181,20 +181,20 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Sentry.php:172
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:194
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:251
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid challenge type"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:41
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:113
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:140
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid user ID"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:46
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:301
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Origin user not found"
 msgstr ""
 
@@ -202,7 +202,7 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Sentry.php:167
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:173
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:246
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Challenge is in progress..."
 msgstr ""
 
@@ -211,7 +211,7 @@ msgstr ""
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:199
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:296
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:382
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Origin not found"
 msgstr ""
 
@@ -219,18 +219,18 @@ msgstr ""
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:125
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:306
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:387
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Destination not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:99
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not initiate the challenge"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:137
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Attack.php:105
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Your army has no troops"
 msgstr ""
 
@@ -238,7 +238,7 @@ msgstr ""
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:260
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:346
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:475
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not initiate the convoy"
 msgstr ""
 
@@ -246,169 +246,169 @@ msgstr ""
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:276
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:364
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:491
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not update entities"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:210
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Colonizer entity not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:215
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Colonizer entity not present"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:225
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This entity cannot colonize"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:311
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The origin must not be the same as the destination"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:316
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Your convoy has no transporters"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:392
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spy entity not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:397
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spy entity not present"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Convoys.php:407
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This entity cannot spy"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Entities.php:64
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid entity type or configuration ID"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Entities.php:102
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not create entity"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Entities.php:112
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not update entity count"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Entities.php:160
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid entities list"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:104
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s is not enabled on your server"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:107
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:200
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Plugin not activated"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:121
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cost not set for this package"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:127
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:206
-#@ stephino-rpg
+#@ wp-rpg
 msgid "PayPal not enabled"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:211
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Payment not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:216
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Payment already processed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:226
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:38
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid premium package"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Invoices.php:248
-#@ stephino-rpg
+#@ wp-rpg
 msgid "PayPal payment failed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Islands.php:128
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not update name (%s)"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:111
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Royalties"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:122
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Your game is under review"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:123
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Your game was reviewed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:141
 #: ui/tpl/notif/notif-premium-modifier.php:24
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unknown premium modifier"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:143
-#@ stephino-rpg
+#@ wp-rpg
 msgid "activated"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:161
 #: ui/tpl/notif/notif-premium-package.php:24
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unknown premium package"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:163
-#@ stephino-rpg
+#@ wp-rpg
 msgid "acquired"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:172
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Tutorial reward"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:182
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Promoted"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:183
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Demoted"
 msgstr ""
 
@@ -424,317 +424,317 @@ msgstr ""
 #: ui/tpl/notif/timelapse/notif-economy-building.php:26
 #: ui/tpl/notif/timelapse/notif-economy-entity.php:33
 #: ui/tpl/wordpress/wp-themes.php:50
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unknown"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:203
-#@ stephino-rpg
+#@ wp-rpg
 msgid "research complete"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:212
-#@ stephino-rpg
+#@ wp-rpg
 msgid "New item unlocked"
 msgid_plural "New items unlocked"
 msgstr[0] ""
 msgstr[1] ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:223
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Transporter returned"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:224
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Goods delivered"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:244
-#@ stephino-rpg
+#@ wp-rpg
 msgid "upgraded"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:267
-#@ stephino-rpg
+#@ wp-rpg
 msgid "recruited"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:268
-#@ stephino-rpg
+#@ wp-rpg
 msgid "built"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:282
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Retreat"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:286
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Crushing Defeat"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:290
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Crushing Victory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:294
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Heroic Defeat"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:298
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Heroic Victory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:302
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Bitter Defeat"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:306
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Bitter Victory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:329
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We caught a spy"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:332
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spy mission successful"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:333
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spy mission failed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:336
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our spy has returned"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:348
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our troops have returned"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:371
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Attack successful"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:372
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Attack failed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:375
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Defense failed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:376
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Defense successful"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:387
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Colonization"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:396
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Premium modifier expired"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:405
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Discovery"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:607
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot contact yourself"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:612
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Message subject missing"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:615
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Message content missing"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:620
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Recipient not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:625
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot contact robots"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:630
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sender not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:635
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Daily message limit reached"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Messages.php:670
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid notification template"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:66
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid author ID"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:73
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot create games"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:81
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot create more games"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:171
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cannot finish this game"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:322
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Incomplete definition"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:328
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Name must be between 3 and 64 characters long"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:334
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Version must be greater than 1"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:342
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Width must be greater than %d"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:353
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Height must be greater than %d"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:361
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid tile set data"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:374
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You must place at least one gate"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:381
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid tile set size (%d instead of %d)"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:538
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Void"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:539
-#@ stephino-rpg
+#@ wp-rpg
 msgid "An empty slot"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:542
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Pipe"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:543
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A solid structure to stand on"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:546 themes/default/i18n.php:29
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Crystal"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:547
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A rare item that must be collected to open the gate"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:550
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Bomb"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:551
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Instant death"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:554
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Gate"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:555
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Escape the current level with your loot"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:800
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Creator"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:801
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Popularity"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:802 ui/tpl/wordpress/wp-dashboard.php:141
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Date"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:814
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Pending"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:815
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Approved"
 msgstr ""
 
@@ -743,123 +743,123 @@ msgstr ""
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:820
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:822
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:824
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Rejected"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:817
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:819 ui/tpl/wordpress/wp-dashboard.php:84
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Title"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:817
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:821
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spam"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:819
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:821
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:823
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:825 ui/tpl/wordpress/wp-dashboard.php:93
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Content"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:823
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Too easy"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:825
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Impossible"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Ptfs.php:826
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Suspended"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Queues.php:41
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:178
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:248
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid premium modifier"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Queues.php:46
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:167
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:237
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid number of premium modifiers"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Queues.php:270
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid entity configuration ID"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Queues.php:393
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid User or Item ID"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Queues.php:470
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:68
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid quantity"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Queues.php:553
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum queue reached"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Sentries.php:176
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Improve attack"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Sentries.php:177
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Improve defense"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Sentries.php:178
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Improve looting"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Sentries.php:181 themes/default/i18n.php:43
 #: ui/tpl/dialogs/attack/attack-review.php:113
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Attack"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Sentries.php:182 themes/default/i18n.php:44
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Defense"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Sentries.php:183
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Looting"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Sentries.php:288
 #: lib/Stephino/Rpg/Db/Model/Sentries.php:295
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not create new directory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Db/Model/Users.php:77
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Super Admin accounts cannot be deleted"
 msgstr ""
 
@@ -879,18 +879,18 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Building.php:232
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Building.php:413
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Not found (%s)"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Building.php:63
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid number of workers"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Building.php:77
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cannot assign more than %d workers"
 msgstr ""
 
@@ -898,13 +898,13 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Building.php:240
 #: ui/tpl/dialogs/city/city-advisor.php:70
 #: ui/tpl/dialogs/city/city-workforce.php:90
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Under construction"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Building.php:154
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Building.php:245
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The market is not enabled"
 msgstr ""
 
@@ -915,60 +915,60 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:445
 #: lib/Stephino/Rpg/Renderer/Ajax/Cells.php:413
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Building.php:250
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid request"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Building.php:167
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:58
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:145
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid type of transaction"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Building.php:244
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not afford this transaction"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Building.php:321
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Construction in progress"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:53
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid name provided, use alpha-numeric characters only"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:60
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Sentry.php:57
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The name is too long, please keep it shorter than %d characters"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:70
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Sentry.php:70
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not update name, please try again later"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:127
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "\"%s\" does not use workers"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:137
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "\"%s\" is still under construction"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:154
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Too many workers assigned to \"%s\""
 msgstr ""
 
@@ -977,138 +977,138 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Action.php:3196
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:156
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Insufficient resources (%s)"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:201
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This %s is already your empire's metropolis"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:230
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:128
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Metropolis cannot be changed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:243
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not move metropolis"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:247
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The metropolis moved successfully"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/City.php:270
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Not supported (%s)"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Entity.php:69
 #: ui/tpl/dialogs/entity/entity-recruit.php:32
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Recruitment cost"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Entity.php:70
 #: ui/tpl/dialogs/entity/entity-recruit.php:33
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Construction cost"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Entity.php:72
 #: ui/tpl/dialogs/entity/entity-dequeue.php:32
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Refund"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Entity.php:92
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Entity.php:260
 #: ui/tpl/dialogs/entity/entity-recruit.php:48
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Garrison effect"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Entity.php:155
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Island.php:119
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Research.php:80
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Not enough resources"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Entity.php:184
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: No entities left in the queue"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Entity.php:312
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: Cannot disband"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Entity.php:322
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: No entities left"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Island.php:46
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Island.php:173
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid slot"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Island.php:51
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You can only colonize an empty slot"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Island.php:65
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This slot was already claimed by another colonizer"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Island.php:113
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cannot upgrade this"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Message.php:37
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Message ID mandatory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Message.php:64
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid message type"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Message.php:95
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid recipient"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Message.php:102
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Subject maximum lenght of %d characters exceeded"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Message.php:112
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Content maximum lenght of %d characters exceeded"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:47
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid currency"
 msgstr ""
 
@@ -1116,39 +1116,39 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:82
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:105
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot buy this package with %s"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:112
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Proceeding to checkout..."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:186
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Premium modifier already enabled"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:203
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Premium modifier \"%s\" enabled"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Premium.php:304
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Thank you for buying %s!"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Research.php:75
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research in progress"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Research.php:105
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research maximum reached"
 msgstr ""
 
@@ -1159,7 +1159,7 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:126
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:163
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:232
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This feature is not available"
 msgstr ""
 
@@ -1176,35 +1176,35 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:284
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:471
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:521
-#@ stephino-rpg
+#@ wp-rpg
 msgid "User not initialized"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Sentry.php:102
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Sentry.php:105
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Image is missing"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Sentry.php:177
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:256
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Opponent not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Sentry.php:182
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:261
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot fight yourself"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Sentry.php:187
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Opponent cannot be attacked for now"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:40
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Passwords must be at least 6 characters long"
 msgstr ""
 
@@ -1212,89 +1212,89 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:74
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:117
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:200
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You are logged out"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:60
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Password updated successfully"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:79
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Language missing"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:84
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Language not defined"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:123
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Setting key missing"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:129
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Setting value missing"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:143
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Nickname is mandatory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:151
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Nickname is too long"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:152
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Biography is too long"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:172
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid volume specified. Expected [0, 100]"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:183
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unknown setting"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:205
 #: lib/Stephino/Rpg/Renderer.php:88
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Insufficient privileges"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:213
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Console not enabled from Game Mechanics"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:221
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No command given"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:263
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid number of arguments"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:277
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Commands are read-only for non-admins"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Settings.php:353
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Command not found, try %s"
 msgstr ""
 
@@ -1303,69 +1303,69 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Spy.php:33
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Transport.php:44
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Transport.php:87
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Destination does not exist"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Spy.php:54
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Spy.php:67
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spy not available"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Spy.php:59
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spy not initialized"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Transport.php:55
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Transport.php:82
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No transporters available"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Transport.php:60
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Origin and destination must differ"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Transport.php:76
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Entity cannot perform transport tasks"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Transport.php:101
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The transport payload cannot be empty"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/Transport.php:136
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Over capacity"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:63
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Trading is disabled"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:132
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot promote or demote other players"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:146
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid user"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:151
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Robots cannot be promoted to game masters"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:156
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Super-admins cannot be demoted"
 msgstr ""
 
@@ -1379,12 +1379,12 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:275
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:334
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:383
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The arena is not available"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:202
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot delete this game"
 msgstr ""
 
@@ -1393,7 +1393,7 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:328
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:424
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:601
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid game ID"
 msgstr ""
 
@@ -1405,149 +1405,149 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:606
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:412
 #: ui/tpl/wordpress/wp-ptf.php:66
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:241
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid rating"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:298
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Rated %s"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:299
-#@ stephino-rpg
+#@ wp-rpg
 msgid "star"
 msgid_plural "stars"
 msgstr[0] ""
 msgstr[1] ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:319
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot review this game"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:333
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid review"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:362
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not review game. Please try again later."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:416
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:395
 #: ui/tpl/notif/notif-ptf-review.php:57
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Your game arena publisher account was suspended"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:439
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:422
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot edit this game"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:453
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid game visibility"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:497
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not update game. Please try again later."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action/User.php:535
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid game"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action.php:917
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No traits defined for \"%s\""
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action.php:989
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Requirements not met"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action.php:2168
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid entity type"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action.php:2176
 #: ui/tpl/dialogs/building/building-info-metrics.php:233
 #: ui/tpl/dialogs/settings/settings-resources.php:131
-#@ stephino-rpg
+#@ wp-rpg
 msgid "entity"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action.php:2193
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Entity configuration ID is invalid"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action.php:3146
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Nothing to refund"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Action.php:3147
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not acquire item"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:51
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You do not have access to the Dashboard"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:70
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:94
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You do not have access to the Announcements"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:114
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You do not have permission to export the game configuration"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:119
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:135
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:179
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Please refresh and try again"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:130
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You do not have permission to reset the game configuration"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:148
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You do not have permission to restart the game"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:166
-#@ stephino-rpg
+#@ wp-rpg
 msgid "(DEMO) You are free to experiment but your changes will not be saved"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:184
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid configuration object"
 msgstr ""
 
@@ -1559,12 +1559,12 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:391
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:460
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:551
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Permission denied"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:224
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid theme template"
 msgstr ""
 
@@ -1574,114 +1574,114 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:328
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:401
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:467
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theme does not exist"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:274 lib/Stephino/Rpg/Theme.php:441
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theme already activated"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:302
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:333
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:406
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cannot edit the default theme"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:338
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:556
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No file was uploaded"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:343
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:411
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid file name"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:348
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:428
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid file extension"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:355
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid file extension, expecting \"%s\""
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:364
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:434
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid file"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:380
-#@ stephino-rpg
+#@ wp-rpg
 msgid "File uploaded successfully"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:423
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid JSON"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:449
-#@ stephino-rpg
+#@ wp-rpg
 msgid "File saved successfully"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:472
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cannot export the default theme"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:480
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not export theme"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:561
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid theme archive"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:567
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theme already exists"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Admin.php:596
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid archive structure"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Cells.php:67
-#@ stephino-rpg
+#@ wp-rpg
 msgid "X coordinate not provided"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Cells.php:73
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Y coordinate not provided"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Attack.php:62
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Prepare army"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Attack.php:113
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Confirm attack"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Building.php:330
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Trade resources"
 msgstr ""
 
@@ -1692,7 +1692,7 @@ msgstr ""
 #: ui/tpl/dialogs/city/city-advisor.php:73
 #: ui/tpl/dialogs/city/city-garrison.php:87
 #: ui/tpl/dialogs/entity/entity-recruit.php:86
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Build"
 msgstr ""
 
@@ -1704,78 +1704,78 @@ msgstr ""
 #: ui/tpl/dialogs/island/island-info.php:46
 #: ui/tpl/dialogs/island/island-upgrade.php:39
 #: ui/tpl/dialogs/settings/settings-resources.php:230
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Upgrade"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Building.php:424
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cancel upgrade"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:79
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Information"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:102
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This is already your empire's metropolis"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:136
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Move metropolis"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:219
 #: ui/tpl/wordpress/wp-game.php:83
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Garrison"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:253
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Workers are not needed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:259
 #: ui/tpl/dialogs/building/building-info.php:82
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Workforce"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:292
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No stages to unlock"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:298
 #: ui/tpl/dialogs/building/building-info.php:89
 #: ui/tpl/dialogs/city/city-queues.php:165
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Progress"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:322
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:327
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Has no owner"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/City.php:442
 #: ui/tpl/wordpress/wp-game.php:135
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Queues"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Convoy.php:30
 #: ui/tpl/wordpress/wp-game.php:82 ui/tpl/wordpress/wp-game.php:99
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Convoys"
 msgstr ""
 
@@ -1783,7 +1783,7 @@ msgstr ""
 #: ui/tpl/dialogs/building/building-info-entities.php:245
 #: ui/tpl/dialogs/city/city-garrison.php:85
 #: ui/tpl/dialogs/entity/entity-recruit.php:85
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Recruit"
 msgstr ""
 
@@ -1791,12 +1791,12 @@ msgstr ""
 #: ui/tpl/dialogs/building/building-info-entities.php:233
 #: ui/tpl/dialogs/city/city-garrison.php:77
 #: ui/tpl/dialogs/entity/entity-disband.php:71
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Disband"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Entity.php:104
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cannot disband this entity"
 msgstr ""
 
@@ -1805,73 +1805,73 @@ msgstr ""
 #: ui/tpl/dialogs/city/city-queues.php:181
 #: ui/tpl/dialogs/city/city-queues.php:188
 #: ui/tpl/dialogs/research/research-info.php:181
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cancel"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Help.php:62
 #: ui/tpl/dialogs/settings/settings-info.php:118
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Codex"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Help.php:89
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid help item type"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Help.php:99
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid help item ID"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Help.php:105
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Item"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Island.php:83
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Upgrade not allowed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Island.php:122
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid lot"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Island.php:144
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Vacant slot"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Island.php:201
 #: ui/tpl/dialogs/island/island-colonize-prepare.php:24
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Colonize"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Messages.php:59
 #: ui/tpl/wordpress/wp-game.php:140
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Messages"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Messages.php:62
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:372
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Diplomacy"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Messages.php:66
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:374 themes/default/i18n.php:148
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Military"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Messages.php:70
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:373 themes/default/i18n.php:146
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Economy"
 msgstr ""
 
@@ -1879,173 +1879,173 @@ msgstr ""
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:375
 #: ui/tpl/dialogs/city/city-advisor.php:80
 #: ui/tpl/dialogs/research/research-info.php:193
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Messages.php:129
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Message not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Premium.php:29
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No premium packages available"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Premium.php:37
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Packages"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Premium.php:48
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No premium modifiers available"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Premium.php:72
 #: ui/tpl/dialogs/help/help.php:76 ui/tpl/wordpress/wp-game.php:117
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Modifiers"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:67
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:59
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:463
-#@ stephino-rpg
+#@ wp-rpg
 msgid "User not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:114
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Details"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:146
 #: ui/tpl/dialogs/sentry/sentry-info.php:33
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Customize"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Sentry.php:270
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Challenge"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Settings.php:127
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Resources not initialized"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Settings.php:140
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Resources"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Settings.php:157
 #: ui/tpl/wordpress/wp-game.php:84 ui/tpl/wordpress/wp-game.php:100
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Settings"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Settings.php:170
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Delete Account"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Settings.php:196
 #: ui/tpl/dialogs/settings/settings-info.php:121
-#@ stephino-rpg
+#@ wp-rpg
 msgid "About"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Settings.php:209
 #: ui/tpl/dialogs/settings/settings-info.php:125
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Language"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Settings.php:249
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Announcements"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Settings.php:250
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No announcements"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Spy.php:50
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Send a spy"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Transport.php:61
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Prepare transport"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Transport.php:81
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Origin does not exist"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Transport.php:99
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You cannot send goods without transporters"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Transport.php:122
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No entities in garrison"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/Transport.php:139
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Review transport"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:51
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:455
-#@ stephino-rpg
+#@ wp-rpg
 msgid "User ID is mandatory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:74
 #: ui/tpl/dialogs/user/user-arena-play-details.php:158
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Created"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:80
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Won"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:86
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Played"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:111
 #: ui/tpl/dialogs/settings/settings-info.php:160
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Profile"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:166
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Buying %s is not allowed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:176
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Trading"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:316
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Author page"
 msgstr ""
 
@@ -2055,410 +2055,410 @@ msgstr ""
 #: ui/tpl/dialogs/user/user-info.php:129
 #: ui/tpl/dialogs/user/user-leader-board.php:49
 #: ui/tpl/wordpress/wp-game.php:131
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game arena"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:366
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Playing"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:406
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not create a new game"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:432
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game Creator"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Dialog/User.php:555
 #: ui/tpl/wordpress/wp-dashboard.php:59 ui/tpl/wordpress/wp-game.php:133
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Leader board"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:42 ui/tpl/wordpress/wp-game.php:51
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Offline"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:84
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid coordinates"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:165
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You can only visit our own empire"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:358
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Updated workers"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:359
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Request timed out. Please try again later."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:360
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No Internet"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:361
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Please check your Internet connection and try again!"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:362
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Type \"%s\" to list all available commands"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:363
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Type a command and press Enter"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:364
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Type and press Enter"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:365 ui/tpl/wordpress/wp-game.php:138
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Chat Room"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:366
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Welcome to our chat room!"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:367
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "For more features and feedback, please visit %s"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:368
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Validating payment..."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:369
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Preparing payment..."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:370
-#@ stephino-rpg
+#@ wp-rpg
 msgid "App installed successfully!"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:371
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Step"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:376
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Close message"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:377
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Previous"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:378 ui/tpl/wordpress/wp-game.php:197
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Next"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:379
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sorry to see you go!"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:380
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Please type \"%s\" to continue. This action is permanent and irreversible!"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:381
-#@ stephino-rpg
+#@ wp-rpg
 msgid "See you soon!"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:382 ui/tpl/wordpress/wp-game.php:52
 #: ui/tpl/wordpress/wp-options.php:17
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Loading..."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:383
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Error"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:384
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Constant"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:385
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No change"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:386
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Linear"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:387
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Linear multiplicative inverse"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:388
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Quadratic"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:389
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Quadratic multiplicative inverse"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:390
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Exponential"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:391
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Exponential multiplicative inverse"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:405
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Internet connection lost"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Ajax/Html.php:409
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Retrying in 3 seconds..."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Html.php:49 lib/Stephino/Rpg/Renderer/Html.php:72
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Please try again later"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Html.php:73
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Upload"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Html.php:74
 #: ui/tpl/dialogs/sentry/sentry-customize.php:21
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Save"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Html.php:75
-#@ stephino-rpg
+#@ wp-rpg
 msgid "File not found"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Html.php:76
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Working..."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer/Html.php:77
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Uploading..."
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer.php:78
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid method specified"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer.php:83
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You have logged out. Please refresh and try again"
 msgstr ""
 
 #: lib/Stephino/Rpg/Renderer.php:126
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Method not implemented"
 msgstr ""
 
 #: lib/Stephino/Rpg/Task/Initializer.php:109
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not create a new user"
 msgstr ""
 
 #: lib/Stephino/Rpg/Task/Robot.php:635
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "More %s needed"
 msgstr ""
 
 #: lib/Stephino/Rpg/Theme.php:438
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You need to unlock the game to activate themes"
 msgstr ""
 
 #: lib/Stephino/Rpg/Theme.php:604
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theme name is mandatory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Theme.php:609
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theme name should have less than %d characters"
 msgstr ""
 
 #: lib/Stephino/Rpg/Theme.php:618
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Choose another name for your theme"
 msgstr ""
 
 #: lib/Stephino/Rpg/Theme.php:623
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theme name already used"
 msgstr ""
 
 #: lib/Stephino/Rpg/Theme.php:638
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Parent theme missing configuration file"
 msgstr ""
 
 #: lib/Stephino/Rpg/Theme.php:644
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invalid parent configuration file"
 msgstr ""
 
 #: lib/Stephino/Rpg/Theme.php:657
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not create new theme directory"
 msgstr ""
 
 #: lib/Stephino/Rpg/Utils/Config.php:379
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Requirements: %s does not allow multiple upgrades"
 msgstr ""
 
 #: lib/Stephino/Rpg/Utils/Config.php:409
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Requirements: infinite recursion on %s"
 msgstr ""
 
 #: lib/Stephino/Rpg/Utils/Config.php:478
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Requirements: all models are unreachable"
 msgstr ""
 
 #: lib/Stephino/Rpg/Utils/Config.php:590
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Requirements: %s are unreachable"
 msgstr ""
 
 #: lib/Stephino/Rpg/Utils/Lingo.php:155
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Premium Modifier"
 msgstr ""
 
 #: lib/Stephino/Rpg/Utils/Lingo.php:156
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:21
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Premium Modifiers"
 msgstr ""
 
 #: lib/Stephino/Rpg/Utils/Lingo.php:182 ui/tpl/dialogs/user/user-info.php:26
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Robot"
 msgstr ""
 
 #: lib/Stephino/Rpg/Utils/Lingo.php:275 lib/Stephino/Rpg/Utils/Lingo.php:278
 #: ui/tpl/wordpress/wp-options.php:53
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game Mechanics"
 msgstr ""
 
 #: lib/Stephino/Rpg/Utils/Media.php:290
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Free"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress/RestApi.php:190
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Too many new accounts"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress/RestApi.php:216
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not create new account"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress/RestApi.php:240
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Please re-enter your password"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress/RestApi.php:251
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Welcome to %s!"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress/RestApi.php:252
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Welcome back to %s!"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress/RestApi.php:256
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Please sign in"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress.php:181 lib/Stephino/Rpg/WordPress.php:239
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Play"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress.php:190 lib/Stephino/Rpg/WordPress.php:191
 #: lib/Stephino/Rpg/WordPress.php:247 ui/tpl/wordpress/wp-dashboard.php:27
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Dashboard"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress.php:200 lib/Stephino/Rpg/WordPress.php:201
 #: lib/Stephino/Rpg/WordPress.php:255 ui/tpl/wordpress/wp-themes.php:30
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Themes"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress.php:310
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Upgrade Pro to version %s"
 msgstr ""
 
@@ -2467,22 +2467,22 @@ msgstr ""
 #: ui/tpl/dialogs/settings/settings-info.php:237
 #: ui/tpl/wordpress/wp-dashboard.php:125 ui/tpl/wordpress/wp-notice.php:49
 #: ui/tpl/wordpress/wp-options.php:46
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unlock Game"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress.php:352
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Log In"
 msgstr ""
 
 #: lib/Stephino/Rpg/WordPress.php:353
-#@ stephino-rpg
+#@ wp-rpg
 msgid "or"
 msgstr ""
 
 #: themes/default/i18n.php:18
-#@ stephino-rpg
+#@ wp-rpg
 msgid ""
 "As you fight against other players for dominance over the resources of Mors and expand your empire, an archaeological expedition of planetary proportions is afoot. With each new technological finding you uncover bits and pieces of the true story of your origin and ultimately the dark secret that should have never been revealed.\n"
 "\n"
@@ -2490,1076 +2490,1076 @@ msgid ""
 msgstr ""
 
 #: themes/default/i18n.php:21
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Gold"
 msgstr ""
 
 #: themes/default/i18n.php:22
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Very rare mineral at the center of our economy"
 msgstr ""
 
 #: themes/default/i18n.php:23
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Diamonds"
 msgstr ""
 
 #: themes/default/i18n.php:24
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Valuable crystals and the symbol of our people"
 msgstr ""
 
 #: themes/default/i18n.php:25
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research points"
 msgstr ""
 
 #: themes/default/i18n.php:26
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Hard work and dedication are required for scientific achievement"
 msgstr ""
 
 #: themes/default/i18n.php:27
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Iron"
 msgstr ""
 
 #: themes/default/i18n.php:28
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The backbone of our infrastructure"
 msgstr ""
 
 #: themes/default/i18n.php:30
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A vital element of our technology"
 msgstr ""
 
 #: themes/default/i18n.php:31
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sulphur"
 msgstr ""
 
 #: themes/default/i18n.php:32
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Resource of military importance"
 msgstr ""
 
 #: themes/default/i18n.php:33
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Methane"
 msgstr ""
 
 #: themes/default/i18n.php:34
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A high density energy source"
 msgstr ""
 
 #: themes/default/i18n.php:35
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Oxygen"
 msgstr ""
 
 #: themes/default/i18n.php:36
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Indispensable to life but very dangerous"
 msgstr ""
 
 #: themes/default/i18n.php:37
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Population"
 msgstr ""
 
 #: themes/default/i18n.php:38
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Total number of civilians in a city"
 msgstr ""
 
 #: themes/default/i18n.php:39
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Satisfaction"
 msgstr ""
 
 #: themes/default/i18n.php:40
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cities flourish when citizens are happy"
 msgstr ""
 
 #: themes/default/i18n.php:41
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Storage"
 msgstr ""
 
 #: themes/default/i18n.php:42
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Stockpile capacity for each resource"
 msgstr ""
 
 #: themes/default/i18n.php:45
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sentry"
 msgstr ""
 
 #: themes/default/i18n.php:46
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sentries"
 msgstr ""
 
 #: themes/default/i18n.php:47
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Government"
 msgstr ""
 
 #: themes/default/i18n.php:48
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Governments"
 msgstr ""
 
 #: themes/default/i18n.php:49
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Island"
 msgstr ""
 
 #: themes/default/i18n.php:50
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Islands"
 msgstr ""
 
 #: themes/default/i18n.php:51
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Island Statue"
 msgstr ""
 
 #: themes/default/i18n.php:52
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Island Statues"
 msgstr ""
 
 #: themes/default/i18n.php:53
-#@ stephino-rpg
+#@ wp-rpg
 msgid "City"
 msgstr ""
 
 #: themes/default/i18n.php:54
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cities"
 msgstr ""
 
 #: themes/default/i18n.php:55
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building"
 msgstr ""
 
 #: themes/default/i18n.php:56
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Buildings"
 msgstr ""
 
 #: themes/default/i18n.php:57
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unit"
 msgstr ""
 
 #: themes/default/i18n.php:58
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Units"
 msgstr ""
 
 #: themes/default/i18n.php:59
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ship"
 msgstr ""
 
 #: themes/default/i18n.php:60
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ships"
 msgstr ""
 
 #: themes/default/i18n.php:61
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research Field"
 msgstr ""
 
 #: themes/default/i18n.php:62
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research Fields"
 msgstr ""
 
 #: themes/default/i18n.php:63
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research Area"
 msgstr ""
 
 #: themes/default/i18n.php:64
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research Areas"
 msgstr ""
 
 #: themes/default/i18n.php:65
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Anarchy"
 msgstr ""
 
 #: themes/default/i18n.php:66
-#@ stephino-rpg
+#@ wp-rpg
 msgid "There is nothing our people love more than freedom and we are ready to pay the cost!"
 msgstr ""
 
 #: themes/default/i18n.php:67
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Monarchy"
 msgstr ""
 
 #: themes/default/i18n.php:68
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Enough with political parties and backstabbing and lies! Our people stands strong united under our beloved king."
 msgstr ""
 
 #: themes/default/i18n.php:69
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theocracy"
 msgstr ""
 
 #: themes/default/i18n.php:70
-#@ stephino-rpg
+#@ wp-rpg
 msgid "There is only one Way, and that is the path the Ancient Gods have set for us in the Holy Scrolls."
 msgstr ""
 
 #: themes/default/i18n.php:71
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Democracy"
 msgstr ""
 
 #: themes/default/i18n.php:72
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The greatest form of government respects the will of its people and silences no voice!"
 msgstr ""
 
 #: themes/default/i18n.php:73
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Technocracy"
 msgstr ""
 
 #: themes/default/i18n.php:74
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Quantum computing ensures the absolute best life for all of our citizens."
 msgstr ""
 
 #: themes/default/i18n.php:75
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Methane field"
 msgstr ""
 
 #: themes/default/i18n.php:76
-#@ stephino-rpg
+#@ wp-rpg
 msgid "These fields are very rich in methane."
 msgstr ""
 
 #: themes/default/i18n.php:77
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Rust belt"
 msgstr ""
 
 #: themes/default/i18n.php:78
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We have found a vast reserve of oxygen in this area."
 msgstr ""
 
 #: themes/default/i18n.php:79
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The Corridors"
 msgstr ""
 
 #: themes/default/i18n.php:80
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A methane-rich area is a great place for a city."
 msgstr ""
 
 #: themes/default/i18n.php:81
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Wasteland"
 msgstr ""
 
 #: themes/default/i18n.php:82
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Nothing grows here, but at least we have plenty of oxygen!"
 msgstr ""
 
 #: themes/default/i18n.php:83
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Medusa fields"
 msgstr ""
 
 #: themes/default/i18n.php:84
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This is the best place to start a colony, with plentiful oxygen and methane."
 msgstr ""
 
 #: themes/default/i18n.php:85
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ancient Iron Forge"
 msgstr ""
 
 #: themes/default/i18n.php:86
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Among the relics on this island there is a very old artifact that yields iron for all cities."
 msgstr ""
 
 #: themes/default/i18n.php:87
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Crystal Artifact"
 msgstr ""
 
 #: themes/default/i18n.php:88
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The Ancient Gods were master glass-makers. We've uncovered a great crystal artifact that generates crystal for all cities on this island."
 msgstr ""
 
 #: themes/default/i18n.php:89
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sulphur Factory"
 msgstr ""
 
 #: themes/default/i18n.php:90
-#@ stephino-rpg
+#@ wp-rpg
 msgid "One of the great wonders of the Ancient world is a complex of factories that appears to produce extra sulphur on the entire island."
 msgstr ""
 
 #: themes/default/i18n.php:91
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Crater dome"
 msgstr ""
 
 #: themes/default/i18n.php:92
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our citizens are safe inside the domes the Ancient Gods built for us on this planet"
 msgstr ""
 
 #: themes/default/i18n.php:93
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Parliament"
 msgstr ""
 
 #: themes/default/i18n.php:94
-#@ stephino-rpg
+#@ wp-rpg
 msgid ""
 "A modern city flourishes when the citizen's will is put into action. \n"
 "Get an overview of your city and expand to allow more citizens to settle here."
 msgstr ""
 
 #: themes/default/i18n.php:96
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research Center"
 msgstr ""
 
 #: themes/default/i18n.php:97
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Uncovering the secrets of the Ancient artifacts is the best way to advance our technology and understand our place in the Universe."
 msgstr ""
 
 #: themes/default/i18n.php:98
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Warehouse"
 msgstr ""
 
 #: themes/default/i18n.php:99
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Slowly gather resources and help consolidate our city's storage capacity."
 msgstr ""
 
 #: themes/default/i18n.php:100
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Palace"
 msgstr ""
 
 #: themes/default/i18n.php:101
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The Palace collects taxes for our empire and trains Governors."
 msgstr ""
 
 #: themes/default/i18n.php:102
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Museum"
 msgstr ""
 
 #: themes/default/i18n.php:103
-#@ stephino-rpg
+#@ wp-rpg
 msgid "There is nothing more satisfying for our people than learning about our origin and the Ancient Gods."
 msgstr ""
 
 #: themes/default/i18n.php:104
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Shipyard"
 msgstr ""
 
 #: themes/default/i18n.php:105
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Large military ships require constant maintenance but they also keep us all safe."
 msgstr ""
 
 #: themes/default/i18n.php:106
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Barracks"
 msgstr ""
 
 #: themes/default/i18n.php:107
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Recruiting and building military units is an expensive task but not one we afford to spare."
 msgstr ""
 
 #: themes/default/i18n.php:108
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Artillery"
 msgstr ""
 
 #: themes/default/i18n.php:109
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This is our main defense structure against invaders."
 msgstr ""
 
 #: themes/default/i18n.php:110
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Energy Ltd"
 msgstr ""
 
 #: themes/default/i18n.php:111
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This is a privately-funded research facility that specializes in cutting-edge military technology."
 msgstr ""
 
 #: themes/default/i18n.php:112
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Tech Center"
 msgstr ""
 
 #: themes/default/i18n.php:113
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The Information Technology Center is a secondary research institute that is almost entirely privately funded. Its main goal is to speed-up the advancement of Computer Science."
 msgstr ""
 
 #: themes/default/i18n.php:114
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Stock Market"
 msgstr ""
 
 #: themes/default/i18n.php:115
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The Stock Market allows you to exchange resources instantly, with no 3rd party interference!"
 msgstr ""
 
 #: themes/default/i18n.php:116
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Extractor"
 msgstr ""
 
 #: themes/default/i18n.php:117
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Extract Iron, Crystal and Sulphur, the basic elements that our empire relies upon."
 msgstr ""
 
 #: themes/default/i18n.php:118
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Oxygen Facility"
 msgstr ""
 
 #: themes/default/i18n.php:119
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Even though the red bacteria of our seas produce it, oxygen is a rare commodity on Mors. This factory uses advanced technology to speed-up nature and supply the needs of our people."
 msgstr ""
 
 #: themes/default/i18n.php:120
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Methane Plant"
 msgstr ""
 
 #: themes/default/i18n.php:121
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Through advancements in microbiology and reverse-engineering of Ancient technology we are now able to produce the large quantities of methane our industry needs!"
 msgstr ""
 
 #: themes/default/i18n.php:122
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Black Market"
 msgstr ""
 
 #: themes/default/i18n.php:123
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A lawless place where anything and everything can be bought... for a price. There are things for sale here that are sometimes truly out of this world!"
 msgstr ""
 
 #: themes/default/i18n.php:124
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Governor"
 msgstr ""
 
 #: themes/default/i18n.php:125
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The Governor can fund new cities and expand our Empire. Our people are very happy to see a Governor walking among them, giving any host city a boost in Satisfaction"
 msgstr ""
 
 #: themes/default/i18n.php:126 ui/tpl/dialogs/convoy/convoy-list.php:77
 #: ui/tpl/dialogs/help/help-content-units.php:92
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spy"
 msgstr ""
 
 #: themes/default/i18n.php:127
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spies gather information about rival cities. Careful, spies are not loyal and they will disclose your intentions when caught!"
 msgstr ""
 
 #: themes/default/i18n.php:128
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Soldier"
 msgstr ""
 
 #: themes/default/i18n.php:129
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our most loyal citizens become soldiers, helping our Empire grow and defend itself from foes"
 msgstr ""
 
 #: themes/default/i18n.php:130
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Battle Droid"
 msgstr ""
 
 #: themes/default/i18n.php:131
-#@ stephino-rpg
+#@ wp-rpg
 msgid "These are capable military machines, remote-controlled and very agile"
 msgstr ""
 
 #: themes/default/i18n.php:132
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Clutter"
 msgstr ""
 
 #: themes/default/i18n.php:133
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This is an autonomous cluster of military vehicles that can form very complex battle formations and implement sophisticated military tactics"
 msgstr ""
 
 #: themes/default/i18n.php:134 ui/tpl/dialogs/convoy/convoy-list.php:58
 #: ui/tpl/dialogs/help/help-content-ships.php:99
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Transporter"
 msgstr ""
 
 #: themes/default/i18n.php:135
-#@ stephino-rpg
+#@ wp-rpg
 msgid "These machines are the backbone of our empire, allowing us to send goods and troops from one city to another"
 msgstr ""
 
 #: themes/default/i18n.php:136
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Tank"
 msgstr ""
 
 #: themes/default/i18n.php:137
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Very reliable war machines with heavy armor and massive damage"
 msgstr ""
 
 #: themes/default/i18n.php:138
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Drone"
 msgstr ""
 
 #: themes/default/i18n.php:139
-#@ stephino-rpg
+#@ wp-rpg
 msgid "These remote-controlled military flying vehicles will provide a tactical advantage over our enemies"
 msgstr ""
 
 #: themes/default/i18n.php:140
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Destroyer"
 msgstr ""
 
 #: themes/default/i18n.php:141
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Heavily defended and a very fast war machine. There are few cities that can withstand an attack from a fleet of Destroyers!"
 msgstr ""
 
 #: themes/default/i18n.php:142
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Mothership"
 msgstr ""
 
 #: themes/default/i18n.php:143
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This colossal war machine seems to defy all laws of physics. It is a doomsday device capable of inflicting massive damage to our opponents"
 msgstr ""
 
 #: themes/default/i18n.php:144
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Engineering"
 msgstr ""
 
 #: themes/default/i18n.php:145
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We must invest in understanding the fundamental nature of our world in order to thrive."
 msgstr ""
 
 #: themes/default/i18n.php:147
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The only way our empire stays healthy is if positive cashflow runs through its veins."
 msgstr ""
 
 #: themes/default/i18n.php:149
-#@ stephino-rpg
+#@ wp-rpg
 msgid "War is an ugly thing. We must always be prepared for it because the only good defense is a terrifying offense."
 msgstr ""
 
 #: themes/default/i18n.php:150
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Economic models"
 msgstr ""
 
 #: themes/default/i18n.php:151
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This research lays the foundation to our economic progress and ensures a smooth transition to a Technocratic society."
 msgstr ""
 
 #: themes/default/i18n.php:152
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We have discovered an ancient statue of a two-legged creature with slender wings and smooth skin, just as it is mentioned in the Holy Scrolls. Do you realize what this means? This proves that we are the sons of Gods, and our home is the Garden of Paradise! Oh, sir, this is a truly wonderful, historic moment for us all!"
 msgstr ""
 
 #: themes/default/i18n.php:153
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Military technology"
 msgstr ""
 
 #: themes/default/i18n.php:154
-#@ stephino-rpg
+#@ wp-rpg
 msgid "If our empire is to grow, it must first learn to defend itself. Weapons research is a necessary evil in order to protect peace."
 msgstr ""
 
 #: themes/default/i18n.php:155
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sir, this is truly wonderful news! We have discovered very large objects that look like landing vehicles of the Gods. This means that they once walked among us! Not only were we the chosen people, Gods even enjoyed living among us and probably blessed our ancestors with wonderful gifts."
 msgstr ""
 
 #: themes/default/i18n.php:156
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Electric engine"
 msgstr ""
 
 #: themes/default/i18n.php:157
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Moving goods between our cities requires enormous amounts of energy. Efficient electric engine research might hold the key to wonderful new transportation advancements."
 msgstr ""
 
 #: themes/default/i18n.php:158
-#@ stephino-rpg
+#@ wp-rpg
 msgid "As we dug deeper inside the sand dunes, millions of fragments of ancient, highly advanced technology came to light. These must surely be gifts the Ancient Gods sent us from the sky. We must keep funding our research, for it is clear that the Gods placed these artifacts here to test us and to teach us."
 msgstr ""
 
 #: themes/default/i18n.php:159
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Imperialism"
 msgstr ""
 
 #: themes/default/i18n.php:160
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We need to focus on building more than just one city. The entire planet shall soon be ours!"
 msgstr ""
 
 #: themes/default/i18n.php:161
-#@ stephino-rpg
+#@ wp-rpg
 msgid "As we continued the excavations, it's clear that some of the relics were, in fact, highly advanced hatcheries. This, right here, is the ultimate proof that the Gods have created us! I have devoted my entire life to the study of the Holy Scrolls and Science, and this discovery is surely my greatest achievement!"
 msgstr ""
 
 #: themes/default/i18n.php:162
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sphere of influence"
 msgstr ""
 
 #: themes/default/i18n.php:163
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Good trade deals are often better than military conquest. Our diplomats must constantly train in the fine art of persuasion."
 msgstr ""
 
 #: themes/default/i18n.php:164
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We have finally decoded their language! We still don't understand it fully but it seems the Gods were harvesting precious minerals from the asteroids between our world and theirs. Something went wrong and an explosion diverted several very large metallic asteroids towards their world."
 msgstr ""
 
 #: themes/default/i18n.php:165
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Archaeology"
 msgstr ""
 
 #: themes/default/i18n.php:166
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We have to research our past to fully understand our future. Studying the technology of the Ancient Gods will lead to the development of unimaginable new technology."
 msgstr ""
 
 #: themes/default/i18n.php:167
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sir, I just can not believe this. We have uncovered a vast system of artificial caverns that stretches out as far as the north pole. It seems the Gods created them for us but we must have lost our way and abandoned them long ago. We must start an extensive expedition right away. This is a momentous discovery for our entire race!"
 msgstr ""
 
 #: themes/default/i18n.php:168
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Espionage"
 msgstr ""
 
 #: themes/default/i18n.php:169
-#@ stephino-rpg
+#@ wp-rpg
 msgid "When the diplomats fail, a little brute force is necessary... just make sure we don't get caught!"
 msgstr ""
 
 #: themes/default/i18n.php:170
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sir, we've decoded even more of the language of the Gods. Even though not dangerous to life on Urth, a decision was made to try to divert the menacing asteroids. It would have collided with a fleet of artificial satellites, causing something called an \"economic recession\" everybody seemed to fear more than death."
 msgstr ""
 
 #: themes/default/i18n.php:171
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ion drive"
 msgstr ""
 
 #: themes/default/i18n.php:172
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This new type of propulsion promises to unlock a new era of prosperity for our cities!"
 msgstr ""
 
 #: themes/default/i18n.php:173
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sir, terrible news! We've lost 42 of our researchers in one of the caves. It appears that there is some sort of radiation build-up in the walls that poisons and kills us. We've studied the ancient scrolls and it appears that the Gods were masters of what we call \"atomic energy\". This is just a test of our faith. We surely cannot stop now!"
 msgstr ""
 
 #: themes/default/i18n.php:174
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Free markets"
 msgstr ""
 
 #: themes/default/i18n.php:175
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We are on our way to creating the very first Stock Market and establishing a financial empire like no other."
 msgstr ""
 
 #: themes/default/i18n.php:176
-#@ stephino-rpg
+#@ wp-rpg
 msgid "I'm sorry I haven't updated you lately, sir. The information is very corrupted and hard to analyze, but it appears that the Leader of the Gods decided to send a nuclear warhead to destroy the metal asteroids heading toward the satellite cluster. Something horrible went wrong. We don't know what yet, but you will be the first to know when we find out."
 msgstr ""
 
 #: themes/default/i18n.php:177
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Gunpowder"
 msgstr ""
 
 #: themes/default/i18n.php:178
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We need to reverse engineer this miraculous substance the ancient scrolls mentioned. It will forever change our military capabilities."
 msgstr ""
 
 #: themes/default/i18n.php:179
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The system of caves is much more complex than originally thought. We've discovered all sorts of ancient machinery and new ancient scrolls in the language of Gods. Our efforts were surely rewarded, as our entire civilization will advance thousands of times faster because of these discoveries. We are entering the age of true Enlightenment!"
 msgstr ""
 
 #: themes/default/i18n.php:180
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Plasma drive"
 msgstr ""
 
 #: themes/default/i18n.php:181
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We need to learn how to stabilize this highly energetic state of matter for our military and economic might!"
 msgstr ""
 
 #: themes/default/i18n.php:182
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The craters up north are much more radioactive than we thought. The Gods probably sent nuclear blasts at the north pole to heat-up the atmosphere and make Mors the Paradise it is today! Their wisdom and power is undeniable. We are truly living humbling and exciting times!"
 msgstr ""
 
 #: themes/default/i18n.php:183
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Plasma cannon"
 msgstr ""
 
 #: themes/default/i18n.php:184
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our generals see great value in using plasma devices on the battle field."
 msgstr ""
 
 #: themes/default/i18n.php:185
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We have found ancient scrolls that show how the Gods used their machines to send water asteroids from the sky and form our oceans. They were masters of everything, from the atoms to the stars! However, there are now thousands of ancient scrolls we have not yet deciphered. We need more funding to complete this wonderful work for generations to come!"
 msgstr ""
 
 #: themes/default/i18n.php:186
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Scalability"
 msgstr ""
 
 #: themes/default/i18n.php:187
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We need to learn from the Ancient Gods and increase our productivity ten-fold."
 msgstr ""
 
 #: themes/default/i18n.php:188
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sir, it's terrible news. The nuclear warheads malfunctioned and changed the asteroids' trajectories even more. Instead of going past Urth, the metal asteroids impacted it. All life vanished instantly. Without spare parts from home, technology chains started falling on this world as well, stranding the Gods on Mors."
 msgstr ""
 
 #: themes/default/i18n.php:189
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Anti-gravity engine"
 msgstr ""
 
 #: themes/default/i18n.php:190
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Mastering gravity is going to be the biggest achievement of our species. The stars will be at our fingertips!"
 msgstr ""
 
 #: themes/default/i18n.php:191
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We have discovered large burial sites. It seems that the Gods were not immortal after all. Millions of bones are stacked in neat piles, all aligned with their heads pointing north, and others are scattered around them. We have found some recordings dating thousands of years after these burials and we're doing our best to recover and decode them, sir!"
 msgstr ""
 
 #: themes/default/i18n.php:192
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Quantum computing"
 msgstr ""
 
 #: themes/default/i18n.php:193
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Solving very complex large-scale problems has become cumbersome. We could try to emulate this long-lost technology the Ancient Gods developed."
 msgstr ""
 
 #: themes/default/i18n.php:194
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The hatcheries appear to be much more complex than we originally thought. They were developing new species and making all sorts of experiments. They even engineered micro-life and viruses and the red bacteria that makes our oceans so beautiful and generate oxygen for all of us."
 msgstr ""
 
 #: themes/default/i18n.php:195
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Soft AI"
 msgstr ""
 
 #: themes/default/i18n.php:196
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We are soon reaching the point when every task can be automated!"
 msgstr ""
 
 #: themes/default/i18n.php:197
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sir, I... I don't know how to say this. This is just a theory and I don't have enough proof yet but it is clear to me that some sort of virus created by the Urth race was responsible for their extinction. We are trying to prove this but it seems the virus has since mutated and it is now the common, harmless bug we all get as children."
 msgstr ""
 
 #: themes/default/i18n.php:198
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Dark matter"
 msgstr ""
 
 #: themes/default/i18n.php:199
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This discovery brings us one step closer to uncovering one of the deepest secrets of the Universe."
 msgstr ""
 
 #: themes/default/i18n.php:200
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sir, this new discovery allowed us to repair an ancient computing device and gain access to all of the Urth Gods knowledge! We are just one step away from understanding our origin. We will be able to say exactly why our Gods created us, imperfect as they were."
 msgstr ""
 
 #: themes/default/i18n.php:201
-#@ stephino-rpg
+#@ wp-rpg
 msgid "ZPE drive"
 msgstr ""
 
 #: themes/default/i18n.php:202
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The Zero Point Energy drive is the ultimate engine! It converts dark matter into dark energy without the well-known space-time disruptions. This will allow us to truly and completely dominate Mors!"
 msgstr ""
 
 #: themes/default/i18n.php:203
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sir, it seems we were engineered for food! The Urth race brought our ancestors here and reproduced us for our sweet meat. They ate our ancestors so that they could stay alive! After their civilization collapsed so did the nuclear technology they brought here, poisoning Mors with radiation. The same virus that killed their race nearly killed us too. The virus mutated and disfigured our bodies horribly. We lost our feathers and gained scales. Most of our ancestors died of horrific mutations. Those that survived developed abnormally large brains, making them very weak physically but extremely intelligent. We must not speak of this for it will lead to the collapse of our society! The shameful secret of our origin must never be known! We will forever be the sons of Gods, not their livestock!"
 msgstr ""
 
 #: themes/default/i18n.php:204
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Government: Anarchy"
 msgstr ""
 
 #: themes/default/i18n.php:205
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Government: Monarchy"
 msgstr ""
 
 #: themes/default/i18n.php:206
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Government: Theocracy"
 msgstr ""
 
 #: themes/default/i18n.php:207
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Government: Democracy"
 msgstr ""
 
 #: themes/default/i18n.php:208
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Government: Technocracy"
 msgstr ""
 
 #: themes/default/i18n.php:209
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Island Statue: Iron"
 msgstr ""
 
 #: themes/default/i18n.php:210
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Island Statue: Crystal"
 msgstr ""
 
 #: themes/default/i18n.php:211
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Island Statue: Sulphur"
 msgstr ""
 
 #: themes/default/i18n.php:212
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Parliament"
 msgstr ""
 
 #: themes/default/i18n.php:213
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Research Center"
 msgstr ""
 
 #: themes/default/i18n.php:214
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Warehouse"
 msgstr ""
 
 #: themes/default/i18n.php:215
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Palace"
 msgstr ""
 
 #: themes/default/i18n.php:216
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Museum"
 msgstr ""
 
 #: themes/default/i18n.php:217
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Shipyard"
 msgstr ""
 
 #: themes/default/i18n.php:218
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Barracks"
 msgstr ""
 
 #: themes/default/i18n.php:219
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Artillery"
 msgstr ""
 
 #: themes/default/i18n.php:220
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Energy Ltd"
 msgstr ""
 
 #: themes/default/i18n.php:221
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Tech Center"
 msgstr ""
 
 #: themes/default/i18n.php:222
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Stock Market"
 msgstr ""
 
 #: themes/default/i18n.php:223
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Extractor"
 msgstr ""
 
 #: themes/default/i18n.php:224
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Oxygen Generator"
 msgstr ""
 
 #: themes/default/i18n.php:225
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Methane Plant"
 msgstr ""
 
 #: themes/default/i18n.php:226
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Building: Black Market"
 msgstr ""
 
 #: themes/default/i18n.php:227
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unit: Governor"
 msgstr ""
 
 #: themes/default/i18n.php:228
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Premium: Production"
 msgstr ""
 
 #: themes/default/i18n.php:229
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research Field: ZPE Drive"
 msgstr ""
 
 #: themes/default/i18n.php:230
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unit: Spy"
 msgstr ""
 
 #: themes/default/i18n.php:231
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ship: Mothership"
 msgstr ""
 
 #: themes/default/i18n.php:232
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ship: Destroyer"
 msgstr ""
 
 #: themes/default/i18n.php:233
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unit: Clutter"
 msgstr ""
 
 #: themes/default/i18n.php:234
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unit: Battle Droid"
 msgstr ""
 
 #: themes/default/i18n.php:235
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unit: Soldier"
 msgstr ""
 
 #: themes/default/i18n.php:236
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ship: Drone"
 msgstr ""
 
 #: themes/default/i18n.php:237
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ship: Tank"
 msgstr ""
 
 #: themes/default/i18n.php:238
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ship: Transporter"
 msgstr ""
 
 #: themes/default/i18n.php:239
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Welcome"
 msgstr ""
 
 #: themes/default/i18n.php:240
-#@ stephino-rpg
+#@ wp-rpg
 msgid ""
 "My name is **Moosk** and I will be your guide.\n"
 "\n"
@@ -3569,64 +3569,64 @@ msgid ""
 msgstr ""
 
 #: themes/default/i18n.php:245 ui/tpl/dialogs/city/city-advisor.php:90
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Upgrade Advisor"
 msgstr ""
 
 #: themes/default/i18n.php:246
-#@ stephino-rpg
+#@ wp-rpg
 msgid "If at any moment you are not sure what to do next, you can always consult with your **Upgrade Advisor**."
 msgstr ""
 
 #: themes/default/i18n.php:247
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our empire begins"
 msgstr ""
 
 #: themes/default/i18n.php:248
-#@ stephino-rpg
+#@ wp-rpg
 msgid ""
 "As your **Upgrade Advisor**, I recommend upgrading this item first.\n"
 "You can later check the **city progress** to better organize your actions."
 msgstr ""
 
 #: themes/default/i18n.php:250
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Premium modifiers"
 msgstr ""
 
 #: themes/default/i18n.php:251
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Help your empire grow faster with premium modifiers bought exclusively with **Diamonds**."
 msgstr ""
 
 #: themes/default/i18n.php:252
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Choose wisely"
 msgstr ""
 
 #: themes/default/i18n.php:253
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You can enable one or more premium modifiers for multiple days but choose carefully, **Diamonds** are not easy to obtain."
 msgstr ""
 
 #: themes/default/i18n.php:254
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The Game Arena"
 msgstr ""
 
 #: themes/default/i18n.php:255
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You can earn more **Diamonds** by playing short games or passively from the games you create!"
 msgstr ""
 
 #: themes/default/i18n.php:256
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The Sentry"
 msgstr ""
 
 #: themes/default/i18n.php:257
-#@ stephino-rpg
+#@ wp-rpg
 msgid ""
 "Improve your **Sentry** and earn **Diamonds** by attacking and looting other players!\n"
 "\n"
@@ -3634,144 +3634,144 @@ msgid ""
 msgstr ""
 
 #: themes/default/i18n.php:260
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Wormhole"
 msgstr ""
 
 #: themes/default/i18n.php:261
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Open a gateway to another dimension and gather methane and oxygen at 100% capacity in all cities and generate extra resources every hour!"
 msgstr ""
 
 #: themes/default/i18n.php:262
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Nanobots"
 msgstr ""
 
 #: themes/default/i18n.php:263
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A swarm of nanobots will increase your production queues in all cities!"
 msgstr ""
 
 #: themes/default/i18n.php:264
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Time machine"
 msgstr ""
 
 #: themes/default/i18n.php:265
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Decrease construction time for all queues in all cities with this time machine!"
 msgstr ""
 
 #: themes/default/i18n.php:266
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Insider trading"
 msgstr ""
 
 #: themes/default/i18n.php:267
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Get temporary access to the absolute best upgrade prices on the market!"
 msgstr ""
 
 #: themes/default/i18n.php:268
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Starter"
 msgstr ""
 
 #: themes/default/i18n.php:269
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A small package of diamonds"
 msgstr ""
 
 #: themes/default/i18n.php:270
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Budget"
 msgstr ""
 
 #: themes/default/i18n.php:271
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Give your empire the explosive growth it deserves"
 msgstr ""
 
 #: themes/default/i18n.php:272
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Mother lode"
 msgstr ""
 
 #: themes/default/i18n.php:273
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Live the life of a king!"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-prepare.php:82
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: total capacity"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-prepare.php:91
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: total mass"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-prepare.php:98
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Army speed"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-prepare.php:103
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Total loot box size"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-prepare.php:109
 #: ui/tpl/dialogs/attack/attack-prepare.php:118
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Total %s points"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-prepare.php:130
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Review army"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-prepare.php:139
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Prepare an attack with:"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-prepare.php:140
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Prepare an attack with one of the following:"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-prepare.php:141
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This game does not allow attacks"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-review.php:19
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Attack from %s on %s"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-review.php:39
 #: ui/tpl/dialogs/spy/spy-review.php:37
 #: ui/tpl/dialogs/transport/transport-review.php:48
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Travel time"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-review.php:46
-#@ stephino-rpg
+#@ wp-rpg
 msgid "full speed"
 msgstr ""
 
 #: ui/tpl/dialogs/attack/attack-review.php:48
-#@ stephino-rpg
+#@ wp-rpg
 msgid "reduced speed"
 msgstr ""
 
@@ -3782,51 +3782,51 @@ msgstr ""
 #: ui/tpl/dialogs/city/city-workforce.php:148
 #: ui/tpl/dialogs/entity/entity-recruit.php:92
 #: ui/tpl/dialogs/island/island-upgrade.php:30
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Go Back"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:84
-#@ stephino-rpg
+#@ wp-rpg
 msgid "in"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:104
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Civilian"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:104
-#@ stephino-rpg
+#@ wp-rpg
 msgid "cannot be sent to battle"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:109
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spy success probability"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:127
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Transporter capacity"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:134
 #: ui/tpl/dialogs/help/help-content-ships.php:92
 #: ui/tpl/dialogs/help/help-content-units.php:87
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Colonizer"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:134
-#@ stephino-rpg
+#@ wp-rpg
 msgid "can be used to expand your empire"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:139
 #: ui/tpl/dialogs/help/help-content-ships.php:225
 #: ui/tpl/dialogs/help/help-content-units.php:227
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Mass"
 msgstr ""
 
@@ -3836,7 +3836,7 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-ships.php:170
 #: ui/tpl/dialogs/help/help-content-units.php:124
 #: ui/tpl/dialogs/help/help-content-units.php:173
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Damage"
 msgstr ""
 
@@ -3846,7 +3846,7 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-ships.php:170
 #: ui/tpl/dialogs/help/help-content-units.php:131
 #: ui/tpl/dialogs/help/help-content-units.php:173
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ammo"
 msgstr ""
 
@@ -3856,7 +3856,7 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-ships.php:193
 #: ui/tpl/dialogs/help/help-content-units.php:138
 #: ui/tpl/dialogs/help/help-content-units.php:196
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Armour"
 msgstr ""
 
@@ -3866,111 +3866,111 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-ships.php:193
 #: ui/tpl/dialogs/help/help-content-units.php:145
 #: ui/tpl/dialogs/help/help-content-units.php:196
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Agility"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:174
 #: ui/tpl/dialogs/help/help-content-ships.php:146
 #: ui/tpl/dialogs/help/help-content-units.php:152
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Loot Box"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:182
 #: ui/tpl/dialogs/help/help-content-ships.php:154
 #: ui/tpl/dialogs/help/help-content-units.php:160
-#@ stephino-rpg
+#@ wp-rpg
 msgid "none"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:187
 #: ui/tpl/dialogs/help/help-content-ships.php:158
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Troops capacity"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-entities.php:191
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Transported mass"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:38
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: not set"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:60
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Change %s"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:67
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Set %s"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:166
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s of %s by base level"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:180
 #: ui/tpl/dialogs/building/building-info-metrics.php:272
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Growth factor"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:219
 #: ui/tpl/dialogs/settings/settings-resources.php:117
-#@ stephino-rpg
+#@ wp-rpg
 msgid "from"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:227
 #: ui/tpl/dialogs/settings/settings-resources.php:125
-#@ stephino-rpg
+#@ wp-rpg
 msgid "workforce"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:252
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Metropolis bonus"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:281
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Minimum reached: values under 0 are ignored"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:287
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum reached: migration stopped"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:290
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum reached: migration stopped and production at full capacity"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:295
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Fix %s to prevent further %s loss"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:304
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum reached: expansion stopped"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-metrics.php:308
 #: ui/tpl/dialogs/settings/settings-resources.php:183
-#@ stephino-rpg
+#@ wp-rpg
 msgid "TOTAL"
 msgstr ""
 
@@ -3978,12 +3978,12 @@ msgstr ""
 #: ui/tpl/dialogs/city/city-government.php:54
 #: ui/tpl/dialogs/help/fragment/help-fragment-description.php:41
 #: ui/tpl/dialogs/research/research-info.php:104
-#@ stephino-rpg
+#@ wp-rpg
 msgid "no details available"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info-research-areas.php:86
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Explore"
 msgstr ""
 
@@ -3997,48 +3997,48 @@ msgstr ""
 #: ui/tpl/dialogs/island/island-info.php:39
 #: ui/tpl/dialogs/research/research-info.php:76
 #: ui/tpl/dialogs/user/user-cities.php:25
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Level"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info.php:57
 #: ui/tpl/dialogs/city/city-queues.php:174
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Stop"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info.php:67
 #: ui/tpl/dialogs/settings/settings-resources.php:240
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Trade"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info.php:120
-#@ stephino-rpg
+#@ wp-rpg
 msgid "workers"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info.php:125
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Workforce overview"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-info.php:136
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Dependant on population, %s of %s by base level"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-market.php:31
 #: ui/tpl/dialogs/building/building-market.php:149
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Buy resources with %s"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-market.php:43
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No %s to trade for resources"
 msgstr ""
 
@@ -4046,65 +4046,65 @@ msgstr ""
 #: ui/tpl/dialogs/settings/settings-resources.php:201
 #: ui/tpl/dialogs/settings/settings-resources.php:220
 #: ui/tpl/dialogs/user/user-trade.php:33 ui/tpl/dialogs/user/user-trade.php:80
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Buy"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-market.php:104
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum %s reached"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-market.php:120
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Available %s"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-market.php:166
 #: ui/tpl/dialogs/building/building-market.php:214
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sell resources for %s"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-upgrade-cancel.php:19
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Refund Policy"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-upgrade-cancel.php:23
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You will not be reimbursed for canceling this upgrade"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-upgrade-cancel.php:31
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cancel the upgrade and receive a %s refund"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-upgrade-cancel.php:59
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Stop Upgrade"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-upgrade.php:24
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Build costs for level %s"
 msgstr ""
 
 #: ui/tpl/dialogs/building/building-upgrade.php:25
 #: ui/tpl/dialogs/island/island-upgrade.php:19
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Upgrade costs for level %s"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-advisor.php:33
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Metropolis"
 msgstr ""
 
@@ -4116,159 +4116,159 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-ships.php:52
 #: ui/tpl/dialogs/help/help-content-units.php:47
 #: ui/tpl/dialogs/sentry/sentry-challenge-prepare.php:87
-#@ stephino-rpg
+#@ wp-rpg
 msgid "level"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-advisor.php:55
 #: ui/tpl/dialogs/city/city-move-capital.php:39
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Move metropolis here"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-advisor.php:79
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Researching"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-advisor.php:82
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Learn about"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-advisor.php:120
 #: ui/tpl/dialogs/city/city-advisor.php:133
-#@ stephino-rpg
+#@ wp-rpg
 msgid "View progress"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-garrison.php:128
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "There are no %s or %s garrisoned in this %s"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-garrison.php:140
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s (military)"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-garrison.php:210
 #: ui/tpl/dialogs/city/city-info.php:79
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Visit %s"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-garrison.php:221
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Total military capabilities"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-government.php:71
-#@ stephino-rpg
+#@ wp-rpg
 msgid "In power"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-government.php:83
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Coup costs"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-government.php:106
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Institute %s"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-info.php:61
-#@ stephino-rpg
+#@ wp-rpg
 msgid "View my profile"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-info.php:65
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Profile of %s"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-info.php:92
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Attack %s"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-info.php:103
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Send spy"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-info.php:112
 #: ui/tpl/dialogs/transport/transport-review.php:174
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Send goods"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-move-capital.php:18
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Metropolis change cost for base level %s"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-queues.php:25
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Entities"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-queues.php:196
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The queue is empty"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-stages.php:79
-#@ stephino-rpg
+#@ wp-rpg
 msgid "missing"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-workforce.php:27
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Assign workers"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-workforce.php:114
-#@ stephino-rpg
+#@ wp-rpg
 msgid "There is no need for workers yet"
 msgstr ""
 
 #: ui/tpl/dialogs/city/city-workforce.php:125
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Assigned workers"
 msgstr ""
 
 #: ui/tpl/dialogs/common/common-costs.php:89
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Time"
 msgstr ""
 
 #: ui/tpl/dialogs/common/common-costs.php:93
-#@ stephino-rpg
+#@ wp-rpg
 msgid "instant"
 msgstr ""
 
 #: ui/tpl/dialogs/common/common-costs.php:111
-#@ stephino-rpg
+#@ wp-rpg
 msgid "discount applied"
 msgstr ""
 
 #: ui/tpl/dialogs/common/common-costs.php:125
-#@ stephino-rpg
+#@ wp-rpg
 msgid "faster than normal"
 msgstr ""
 
 #: ui/tpl/dialogs/common/common-production.php:16
 #: ui/tpl/dialogs/help/fragment/help-fragment-production.php:23
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Production"
 msgstr ""
 
@@ -4276,7 +4276,7 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-buildings.php:228
 #: ui/tpl/dialogs/help/help-content-ships.php:115
 #: ui/tpl/dialogs/help/help-content-units.php:121
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Military capabilities"
 msgstr ""
 
@@ -4285,20 +4285,20 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-islands.php:89
 #: ui/tpl/dialogs/settings/settings-resources.php:147
 #: ui/tpl/dialogs/settings/settings-resources.php:170
-#@ stephino-rpg
+#@ wp-rpg
 msgid "abundance"
 msgstr ""
 
 #: ui/tpl/dialogs/common/common-requirements.php:44
 #: ui/tpl/dialogs/help/fragment/help-fragment-requirements.php:18
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Requirements"
 msgstr ""
 
 #: ui/tpl/dialogs/convoy/convoy-list.php:16
 #: ui/tpl/dialogs/convoy/convoy-list.php:20
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: Unknown"
 msgstr ""
 
@@ -4307,7 +4307,7 @@ msgstr ""
 #: ui/tpl/dialogs/convoy/convoy-list.php:75
 #: ui/tpl/dialogs/convoy/convoy-list.php:94
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: returning to %s from %s"
 msgstr ""
 
@@ -4316,121 +4316,121 @@ msgstr ""
 #: ui/tpl/dialogs/convoy/convoy-list.php:76
 #: ui/tpl/dialogs/convoy/convoy-list.php:95
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: from %s to %s"
 msgstr ""
 
 #: ui/tpl/dialogs/convoy/convoy-list.php:39
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Army"
 msgstr ""
 
 #: ui/tpl/dialogs/convoy/convoy-list.php:122
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Colonizer from %s to vacant lot on %s"
 msgstr ""
 
 #: ui/tpl/dialogs/convoy/convoy-list.php:139
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Convoy returning to %s from %s"
 msgstr ""
 
 #: ui/tpl/dialogs/convoy/convoy-list.php:140
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Convoy from %s to %s"
 msgstr ""
 
 #: ui/tpl/dialogs/convoy/convoy-list.php:183
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You have no active convoys"
 msgstr ""
 
 #: ui/tpl/dialogs/entity/entity-dequeue.php:58
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Remove from queue"
 msgstr ""
 
 #: ui/tpl/dialogs/entity/entity-dequeue.php:61
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This entity is not queued"
 msgstr ""
 
 #: ui/tpl/dialogs/entity/entity-disband.php:32
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Disband effect"
 msgstr ""
 
 #: ui/tpl/dialogs/entity/entity-disband.php:38
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Disbanding these entities will generate %s in this %s"
 msgstr ""
 
 #: ui/tpl/dialogs/entity/entity-disband.php:39
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Disbanding these entities will not generate %s in this %s"
 msgstr ""
 
 #: ui/tpl/dialogs/entity/entity-disband.php:66
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Disband for %s"
 msgstr ""
 
 #: ui/tpl/dialogs/entity/entity-disband.php:77
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No entities to disband"
 msgstr ""
 
 #: ui/tpl/dialogs/help/fragment/help-fragment-abundance.php:18
 #: ui/tpl/dialogs/premium/premium-modifiers.php:65
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Resource abundance"
 msgstr ""
 
 #: ui/tpl/dialogs/help/fragment/help-fragment-abundance.php:27
 #: ui/tpl/dialogs/help/fragment/help-fragment-abundance.php:43
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "abundance of %s for all bases"
 msgstr ""
 
 #: ui/tpl/dialogs/help/fragment/help-fragment-costs.php:21
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Costs"
 msgstr ""
 
 #: ui/tpl/dialogs/help/fragment/help-fragment-discounts.php:20
 #: ui/tpl/dialogs/premium/premium-modifiers.php:107
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Discounts"
 msgstr ""
 
 #: ui/tpl/dialogs/help/fragment/help-fragment-discounts.php:22
 #: ui/tpl/dialogs/premium/premium-modifiers.php:110
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A discount is applied to the following items:"
 msgstr ""
 
 #: ui/tpl/dialogs/help/fragment/help-fragment-unlocks.php:19
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unlocks"
 msgstr ""
 
 #: ui/tpl/dialogs/help/fragment/help-fragment-unlocks.php:60
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "at level %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:44
 #: ui/tpl/dialogs/help/help-content-core.php:603
 #: ui/tpl/dialogs/help/help-content-core.php:622
-#@ stephino-rpg
+#@ wp-rpg
 msgid "main"
 msgstr ""
 
@@ -4440,61 +4440,61 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-islandStatues.php:35
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:35
 #: ui/tpl/dialogs/help/help-content-researchFields.php:41
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Use this to preview costs, production etc."
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:80
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Market sell rates"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:83
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You can sell resources at the exchange rates below"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:88
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Buying resources costs %s more"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:123
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Designation"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:159
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Workers"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:176
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Requires %s workers to function at full capacity"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:181
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Requires maximum %s to function at full capacity"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:211
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cancellation policy"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:215
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You will not be reimbursed when canceling an upgrade"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-buildings.php:218
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You will receive a %s refund when canceling an upgrade"
 msgstr ""
 
@@ -4505,231 +4505,231 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-units.php:176
 #: ui/tpl/dialogs/help/help-content-units.php:199
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s points"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-cities.php:44
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Metropolis change costs"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-cities.php:52
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Metropolis embargo"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-cities.php:57
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You may not choose this type of %s as your empire's metropolis"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-cities.php:61
-#@ stephino-rpg
+#@ wp-rpg
 msgid "It may only be randomly delegated as your metropolis at the start of the game"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-cities.php:70
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Metrics: %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-cities.php:81
 #: ui/tpl/dialogs/help/help-content-cities.php:99
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-cities.php:117
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Baseline"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:22
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Customized by"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:31
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game admins"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:34
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You are a game admin"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:36
-#@ stephino-rpg
+#@ wp-rpg
 msgid "They decide the rules of the game, as they are presented here"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:40
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "They have full control over all players and %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:44
 #: ui/tpl/dialogs/help/help-content-core.php:53
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game masters"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:49
-#@ stephino-rpg
+#@ wp-rpg
 msgid "They cannot be demoted"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:56
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You are a game master"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:58
-#@ stephino-rpg
+#@ wp-rpg
 msgid "They get access to extra information about players"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:62
-#@ stephino-rpg
+#@ wp-rpg
 msgid "They promote and demote other players and game masters, including themselves"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:63
-#@ stephino-rpg
+#@ wp-rpg
 msgid "They cannot promote or demote other players"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:67
-#@ stephino-rpg
+#@ wp-rpg
 msgid "They can moderate the chat room"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:75
-#@ stephino-rpg
+#@ wp-rpg
 msgid "They can review, edit and delete games"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:83
 #: ui/tpl/dialogs/help/help-content-core.php:312
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game console"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:84
-#@ stephino-rpg
+#@ wp-rpg
 msgid "They can control all game resources, including the flow of time"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:94
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Challenge other players in order to improve your abilities"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:105
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The maximum level you can achieve for each ability is %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:108
-#@ stephino-rpg
+#@ wp-rpg
 msgid "There is no limit to how much you can improve your abilities"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:113
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You can take loot from your enemies if you win the challenge"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:119
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You will also earn rewards (%s)"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:128
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s chance of success or lower: you will receive the entire reward"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:133
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s chance of success: your final reward will be reduced to %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:140
-#@ stephino-rpg
+#@ wp-rpg
 msgid "If leave your base when you are attacked you automatically lose"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:145
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Common resources"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:149
-#@ stephino-rpg
+#@ wp-rpg
 msgid "These resources are accessible everywhere"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:191
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: resources"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:198
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "These resources are generated and stored in: %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:263
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: metrics"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:271
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: these metrics are not affected by workers"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:317
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You can toggle the game console visibility with %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:323
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The console allows you a fine level of control over the game"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:329
 #: ui/tpl/dialogs/user/user-info.php:70
 #: ui/tpl/dialogs/user/user-leader-board.php:31
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Total score"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:331
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Your total score is calculated as follows:"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:338
 #: ui/tpl/dialogs/help/help-content-core.php:361
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s for each upgrade (%s) multiplied by level"
 msgstr ""
 
@@ -4741,7 +4741,7 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-core.php:397
 #: ui/tpl/dialogs/help/help-content-core.php:408
 #: ui/tpl/dialogs/help/help-content-core.php:419
-#@ stephino-rpg
+#@ wp-rpg
 msgid "point"
 msgid_plural "points"
 msgstr[0] ""
@@ -4749,66 +4749,66 @@ msgstr[1] ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:350
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s for each entity recruited"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:373
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s for each defeat"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:384
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s for each impasse"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:395
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s for each victory"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:406
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s for each game arena victory"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:417
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s for each challenge you win (%s)"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:443
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Objective: collect all the gems then pass through the gate"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:448
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Win to get %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:459
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Earn %s each time a game you created is won"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:468
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Each player can create a maximum of %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:470
 #: ui/tpl/notif/notif-ptf-review.php:52
-#@ stephino-rpg
+#@ wp-rpg
 msgid "game"
 msgid_plural "games"
 msgstr[0] ""
@@ -4816,7 +4816,7 @@ msgstr[1] ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:480
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Rewards reset after %s"
 msgstr ""
 
@@ -4824,104 +4824,104 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-core.php:524
 #: ui/tpl/dialogs/premium/premium-modifiers-details.php:59
 #: ui/tpl/notif/notif-premium-modifier.php:45
-#@ stephino-rpg
+#@ wp-rpg
 msgid "hour"
 msgid_plural "hours"
 msgstr[0] ""
 msgstr[1] ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:485
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Rewards are earned only once"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:490
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Players are not allowed to delete games"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:494
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Players are not allowed to edit or create games after %s strikes (suspended games)"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:497
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Players are not allowed to edit or create new games after one of their games gets suspended"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:503
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Robots"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:510
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s new %s are spawned for each player"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:512
-#@ stephino-rpg
+#@ wp-rpg
 msgid "robot"
 msgid_plural "robots"
 msgstr[0] ""
 msgstr[1] ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:515
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No new robots are spawned with new players"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:522
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Robots wait for %s between attacks"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:529
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Robots aggression"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:533
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Low"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:537
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Medium"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:541
-#@ stephino-rpg
+#@ wp-rpg
 msgid "High"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:548
-#@ stephino-rpg
+#@ wp-rpg
 msgid "do not fight back, do not initiate attacks"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:552
-#@ stephino-rpg
+#@ wp-rpg
 msgid "fight back, do not initiate attacks"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:556
-#@ stephino-rpg
+#@ wp-rpg
 msgid "fight back, initiate attacks"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:573
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The fervor of robots"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:576
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Robots are disabled"
 msgstr ""
 
@@ -4929,40 +4929,40 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-governments.php:53
 #: ui/tpl/dialogs/help/help-content-islandStatues.php:49
 #: ui/tpl/dialogs/help/help-content-researchAreas.php:29
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game rules"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:583
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Resource gathering may require workers"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:589
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: when newly founded, they get the following %s:"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:614
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: Initialized with a level 1 %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:630
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Contact between players is forbidden"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:633
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Each player can send a maximum of %s %s per day"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:635
-#@ stephino-rpg
+#@ wp-rpg
 msgid "message"
 msgid_plural "messages"
 msgstr[0] ""
@@ -4970,20 +4970,20 @@ msgstr[1] ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:643
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Your inbox can hold a maximum of %s messages"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:651
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Messages are automatically deleted after %s %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:653
 #: ui/tpl/notif/timelapse/notif-diplomacy-premium.php:30
 #: ui/tpl/wordpress/wp-dashboard.php:100
-#@ stephino-rpg
+#@ wp-rpg
 msgid "day"
 msgid_plural "days"
 msgstr[0] ""
@@ -4991,71 +4991,71 @@ msgstr[1] ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:661
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The distance between %s is traveled in %s seconds"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:666
-#@ stephino-rpg
+#@ wp-rpg
 msgid "All travel is instantaneous"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:674
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The game world was initialized with %s %s (empty)"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:682
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The game world was initialized with no %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:692
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s new %s are created for each player"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:698
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "No new %s are created with new players"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:708
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Each player action triggers %s %s by robots"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:710
-#@ stephino-rpg
+#@ wp-rpg
 msgid "action"
 msgid_plural "actions"
 msgstr[0] ""
 msgstr[1] ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:713
-#@ stephino-rpg
+#@ wp-rpg
 msgid "All robots are inactive"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:721
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The cool-down period between time-lapse procedures is %s seconds for each player"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:730
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s needs to be higher than %s to ensure growth of our bases (%s)"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:737
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The growth factor is calculated as follows"
 msgstr ""
 
@@ -5063,39 +5063,39 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-core.php:744
 #: ui/tpl/dialogs/help/help-content-core.php:748
 #: ui/tpl/dialogs/help/help-content-core.php:752
-#@ stephino-rpg
+#@ wp-rpg
 msgid "if"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:760
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Metropolises are marked with \"%s\""
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:769
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Metropolises get a %s boost of %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:780
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Players get the following resources with their first base (%s)"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:801
 #: ui/tpl/dialogs/help/help-content-core.php:812
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Players can trade %s for %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-core.php:820
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:79
 #: ui/tpl/dialogs/premium/premium-modifiers.php:148
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum queues"
 msgstr ""
 
@@ -5106,7 +5106,7 @@ msgstr ""
 #: ui/tpl/dialogs/premium/premium-modifiers.php:163
 #: ui/tpl/dialogs/premium/premium-modifiers.php:176
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s - Queues per %s"
 msgstr ""
 
@@ -5114,104 +5114,104 @@ msgstr ""
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:120
 #: ui/tpl/dialogs/premium/premium-modifiers.php:189
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s - Queues in %s (total)"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-governments.php:30
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: level"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-governments.php:57
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: changes are instantaneous"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-governments.php:64
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: changes are more expensive as the base advances"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-islandStatues.php:51
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Upgrades are instantaneous"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-islandStatues.php:54
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: Players can anonymously upgrade them where they have established at least one %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-islands.php:18
 #: ui/tpl/dialogs/island/island-colonize-review.php:43
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Colonization costs"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-islands.php:30
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Empire size"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-islands.php:37
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Use this to preview colonization costs"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-islands.php:50
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Geography"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-islands.php:56
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This can host a maximum of %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-islands.php:60
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cannot be colonized"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-islands.php:74
 #: ui/tpl/dialogs/island/island-info.php:55
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Natural resources"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:28
 #: ui/tpl/dialogs/help/help-content-ships.php:67
 #: ui/tpl/dialogs/help/help-content-units.php:62
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Count"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:48
 #: ui/tpl/dialogs/premium/premium-modifiers-details.php:58
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Duration"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:63
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Expiration time"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:82
 #: ui/tpl/dialogs/premium/premium-modifiers.php:151
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Overrides"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:86
 #: ui/tpl/dialogs/premium/premium-modifiers.php:155
-#@ stephino-rpg
+#@ wp-rpg
 msgid "core settings"
 msgstr ""
 
@@ -5221,26 +5221,26 @@ msgstr ""
 #: ui/tpl/dialogs/premium/premium-modifiers.php:168
 #: ui/tpl/dialogs/premium/premium-modifiers.php:181
 #: ui/tpl/dialogs/premium/premium-modifiers.php:194
-#@ stephino-rpg
+#@ wp-rpg
 msgid "instead of"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:137
 #: ui/tpl/dialogs/premium/premium-modifiers.php:206
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Time contraction"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:140
 #: ui/tpl/dialogs/premium/premium-modifiers.php:209
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Speed-up the expansion of your empire"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:147
 #: ui/tpl/dialogs/premium/premium-modifiers.php:216
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s - construction"
 msgstr ""
 
@@ -5250,308 +5250,308 @@ msgstr ""
 #: ui/tpl/dialogs/premium/premium-modifiers.php:219
 #: ui/tpl/dialogs/premium/premium-modifiers.php:230
 #: ui/tpl/dialogs/premium/premium-modifiers.php:240
-#@ stephino-rpg
+#@ wp-rpg
 msgid "faster"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:157
 #: ui/tpl/dialogs/premium/premium-modifiers.php:226
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s - production"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-premiumModifiers.php:167
 #: ui/tpl/dialogs/premium/premium-modifiers.php:237
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s - completion"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-researchAreas.php:33
 #: ui/tpl/dialogs/help/help-content-researchFields.php:58
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Available in"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-researchAreas.php:44
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: affect all bases regardless of where they were completed"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-researchFields.php:54
 #: ui/tpl/dialogs/help/help-content-ships.php:212
 #: ui/tpl/dialogs/help/help-content-units.php:215
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Properties"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-researchFields.php:69
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This can be upgraded multiple times"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-researchFields.php:70
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This can be upgraded only once"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-ships.php:59
 #: ui/tpl/dialogs/help/help-content-units.php:54
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Use this to preview individual costs, abilities etc."
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-ships.php:74
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Use this to preview fleet costs, abilities etc."
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-ships.php:88
 #: ui/tpl/dialogs/help/help-content-units.php:83
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Special abilities"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-ships.php:93
 #: ui/tpl/dialogs/help/help-content-units.php:87
-#@ stephino-rpg
+#@ wp-rpg
 msgid "claim empty lots, expanding your empire"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-ships.php:216
 #: ui/tpl/dialogs/help/help-content-units.php:219
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Recruited in"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-ships.php:228
 #: ui/tpl/dialogs/help/help-content-units.php:239
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "when carried with a transporter (%s) between %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-ships.php:237
 #: ui/tpl/dialogs/help/help-content-units.php:247
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Disbandable"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-ships.php:240
 #: ui/tpl/dialogs/help/help-content-units.php:250
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "generates %s when disbanded"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-ships.php:245
 #: ui/tpl/dialogs/help/help-content-units.php:255
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Not disbandable"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-units.php:69
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Use this to preview group costs, abilities etc."
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-units.php:92
-#@ stephino-rpg
+#@ wp-rpg
 msgid "gather information on rivals"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-units.php:110
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The spy has a success probability of %s"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-units.php:232
-#@ stephino-rpg
+#@ wp-rpg
 msgid "ignored"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help-content-units.php:234
-#@ stephino-rpg
+#@ wp-rpg
 msgid "when part of a military convoy"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help.php:117
-#@ stephino-rpg
+#@ wp-rpg
 msgid "About the game"
 msgstr ""
 
 #: ui/tpl/dialogs/help/help.php:142 ui/tpl/dialogs/help/help.php:159
-#@ stephino-rpg
+#@ wp-rpg
 msgid "empty"
 msgstr ""
 
 #: ui/tpl/dialogs/island/island-colonize-review.php:21
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Colonize from"
 msgstr ""
 
 #: ui/tpl/dialogs/island/island-colonize-review.php:69
 #: ui/tpl/dialogs/spy/spy-review.php:88 ui/tpl/dialogs/user/user-info.php:291
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Send"
 msgstr ""
 
 #: ui/tpl/dialogs/island/island-colonize-review.php:80
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Expand your empire with:"
 msgstr ""
 
 #: ui/tpl/dialogs/island/island-colonize-review.php:81
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Expand your empire with one of the following:"
 msgstr ""
 
 #: ui/tpl/dialogs/island/island-colonize-review.php:82
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This game does not allow colonization"
 msgstr ""
 
 #: ui/tpl/dialogs/island/island-info.php:25
-#@ stephino-rpg
+#@ wp-rpg
 msgid "on"
 msgstr ""
 
 #: ui/tpl/dialogs/island/island-info.php:64
 #: ui/tpl/dialogs/island/island-info.php:78
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s abundance: %s"
 msgstr ""
 
 #: ui/tpl/dialogs/messages/messages-list.php:24
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Tidy up"
 msgstr ""
 
 #: ui/tpl/dialogs/messages/messages-list.php:25
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Delete all"
 msgstr ""
 
 #: ui/tpl/dialogs/messages/messages-list.php:67
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Delete message"
 msgstr ""
 
 #: ui/tpl/dialogs/messages/messages-list.php:86
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You have no messages"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers-details.php:27
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Production in all bases"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers-details.php:36
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cost"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers-details.php:51
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Remaining"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers-details.php:68
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Premium modifier expiration time"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers.php:26
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Get %s"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers.php:50
-#@ stephino-rpg
+#@ wp-rpg
 msgid "active"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers.php:59
 #: ui/tpl/dialogs/premium/premium-packages.php:41
-#@ stephino-rpg
+#@ wp-rpg
 msgid "no information"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers.php:73
 #: ui/tpl/dialogs/premium/premium-modifiers.php:89
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: abundance of %s for all bases"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers.php:270
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Activate premium modifier"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers.php:279
 #: ui/tpl/dialogs/settings/settings-info.php:249
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Install this WordPress plugin for free and host your own game!"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-modifiers.php:282
 #: ui/tpl/dialogs/settings/settings-info.php:248
 #: ui/tpl/dialogs/settings/settings-info.php:254
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Free Install"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-packages.php:68
 #: ui/tpl/dialogs/premium/premium-packages.php:96
-#@ stephino-rpg
+#@ wp-rpg
 msgid "OR"
 msgstr ""
 
 #: ui/tpl/dialogs/premium/premium-packages.php:116
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Coming soon..."
 msgstr ""
 
 #: ui/tpl/dialogs/research/research-info.php:78
 #: ui/tpl/dialogs/research/research-info.php:89
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Done"
 msgstr ""
 
 #: ui/tpl/dialogs/research/research-info.php:115
 #: ui/tpl/dialogs/research/research-info.php:131
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sets %s abundance to %s for all bases"
 msgstr ""
 
 #: ui/tpl/dialogs/research/research-info.php:157
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research cost"
 msgstr ""
 
 #: ui/tpl/dialogs/research/research-info.php:195
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Start"
 msgstr ""
 
 #: ui/tpl/dialogs/research/research-info.php:210
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%: none defined for this %s"
 msgstr ""
 
 #: ui/tpl/dialogs/sentry/sentry-challenge-list.php:57
 #: ui/tpl/dialogs/sentry/sentry-challenge-prepare.php:73
 #: ui/tpl/dialogs/sentry/sentry-info.php:114
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Chance of success"
 msgstr ""
 
@@ -5559,413 +5559,413 @@ msgstr ""
 #: ui/tpl/dialogs/sentry/sentry-challenge-prepare.php:157
 #: ui/tpl/dialogs/sentry/sentry-info.php:175
 #: ui/tpl/dialogs/sentry/sentry-info.php:184
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Fight"
 msgstr ""
 
 #: ui/tpl/dialogs/sentry/sentry-challenge-list.php:91
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Searching for viable targets"
 msgstr ""
 
 #: ui/tpl/dialogs/sentry/sentry-challenge-prepare.php:77
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Yield"
 msgstr ""
 
 #: ui/tpl/dialogs/sentry/sentry-challenge-prepare.php:118
 #: ui/tpl/dialogs/sentry/sentry-challenge-prepare.php:121
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Maximum loot"
 msgstr ""
 
 #: ui/tpl/dialogs/sentry/sentry-challenge-prepare.php:118
 #: ui/tpl/dialogs/sentry/sentry-challenge-prepare.php:119
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Challenge reward"
 msgstr ""
 
 #: ui/tpl/dialogs/sentry/sentry-challenge-prepare.php:145
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Cost of challenge"
 msgstr ""
 
 #: ui/tpl/dialogs/sentry/sentry-info.php:152
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Returning home"
 msgstr ""
 
 #: ui/tpl/dialogs/sentry/sentry-info.php:153
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Attacking"
 msgstr ""
 
 #: ui/tpl/dialogs/sentry/sentry-info.php:191
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Not back from mission yet"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-about.php:24
 #: ui/tpl/dialogs/settings/settings-info.php:143
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Feedback"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-about.php:29
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Credits"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-delete-account.php:18
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Are you sure?"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-delete-account.php:19
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This action is permanent and cannot be undone."
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-delete-account.php:29
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Type %s to continue"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-delete-account.php:34
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Delete my account"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:18
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Music"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:19
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Set the volume for the game soundtrack"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:36
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Music, ambience, sounds (%s), sound effects, animations, videos and themes are unlocked with the PRO version"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:48
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Ambience"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:49
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Set the volume for the environment sounds"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:68
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Sounds (%s)"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:74
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Set the volume for the sound effects - %s"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:94
-#@ stephino-rpg
+#@ wp-rpg
 msgid "UI sounds"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:95
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Set the volume for taps, clicks and other interactions"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:113
-#@ stephino-rpg
+#@ wp-rpg
 msgid "My game"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:147
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Install app"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:148
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Prepare app"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:155
-#@ stephino-rpg
+#@ wp-rpg
 msgid "My account"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:164
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Log Out"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:169
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Delete account"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:180
-#@ stephino-rpg
+#@ wp-rpg
 msgid "My rules"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:182
 #: ui/tpl/dialogs/settings/settings-info.php:206
-#@ stephino-rpg
+#@ wp-rpg
 msgid "demo"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:204
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Console"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:210
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Show the in-game console %s"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:215
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Command Line Interface"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-info.php:228
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Buy %s to unlock the Game Mechanics, enable PayPal micro-transactions and more!"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-language.php:18
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Please select your language"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-resources.php:78
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s of %s total storage"
 msgstr ""
 
 #: ui/tpl/dialogs/settings/settings-resources.php:257
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Visit"
 msgstr ""
 
 #: ui/tpl/dialogs/spy/spy-review.php:21
-#@ stephino-rpg
+#@ wp-rpg
 msgid "From"
 msgstr ""
 
 #: ui/tpl/dialogs/spy/spy-review.php:65
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Success rate"
 msgstr ""
 
 #: ui/tpl/dialogs/spy/spy-review.php:99
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Begin spying with:"
 msgstr ""
 
 #: ui/tpl/dialogs/spy/spy-review.php:100
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Begin spying with one of the following:"
 msgstr ""
 
 #: ui/tpl/dialogs/spy/spy-review.php:101
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This game does not allow spying"
 msgstr ""
 
 #: ui/tpl/dialogs/transport/transport-prepare.php:67
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Total capacity"
 msgstr ""
 
 #: ui/tpl/dialogs/transport/transport-prepare.php:77
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Prepare payload"
 msgstr ""
 
 #: ui/tpl/dialogs/transport/transport-prepare.php:87
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Begin transporting goods with:"
 msgstr ""
 
 #: ui/tpl/dialogs/transport/transport-prepare.php:88
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Begin transporting goods with one of the following:"
 msgstr ""
 
 #: ui/tpl/dialogs/transport/transport-prepare.php:89
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This game does not allow transporters"
 msgstr ""
 
 #: ui/tpl/dialogs/transport/transport-review.php:26
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Transport from"
 msgstr ""
 
 #: ui/tpl/dialogs/transport/transport-review.php:32
 #: ui/tpl/dialogs/user/user-trade.php:44
-#@ stephino-rpg
+#@ wp-rpg
 msgid "to"
 msgstr ""
 
 #: ui/tpl/dialogs/transport/transport-review.php:155
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Total cargo"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:34
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Tiles"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:35
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Click on a tile then place it on the canvas above"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:41
 #: ui/tpl/dialogs/user/user-cities.php:24
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Name"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:42
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Name of your game"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:60
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Width"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:62
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game width"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:63
 #: ui/tpl/dialogs/user/user-arena-edit.php:85
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Navigate with %s"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:82
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Height"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:84
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game height"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:104
 #: ui/tpl/wordpress/wp-dashboard.php:97
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Visibility"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:105
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Get others to play your game by making it public"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:121
 #: ui/tpl/dialogs/user/user-arena-play-details.php:63
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Public"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:125
 #: ui/tpl/dialogs/user/user-arena-list-page.php:38
 #: ui/tpl/dialogs/user/user-arena-play-details.php:58
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Private"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-edit.php:136
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Save and Play"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list-page.php:20
-#@ stephino-rpg
+#@ wp-rpg
 msgid "It is time to create your first game!"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list-page.php:21
-#@ stephino-rpg
+#@ wp-rpg
 msgid "There are no games available"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list-page.php:84
 #: ui/tpl/dialogs/user/user-arena-play-details.php:30
 #: ui/tpl/wordpress/wp-themes.php:48 ui/tpl/wordpress/wp-themes.php:213
-#@ stephino-rpg
+#@ wp-rpg
 msgid "by"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list-page.php:87
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Win rate"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list-page.php:101
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Reward available"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list.php:39
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Games by"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list.php:44
-#@ stephino-rpg
+#@ wp-rpg
 msgid "All games"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list.php:50
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Rules"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list.php:55
-#@ stephino-rpg
+#@ wp-rpg
 msgid "My games"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-list.php:75
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Create game"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:26
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Width and height"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:45
-#@ stephino-rpg
+#@ wp-rpg
 msgid "rating"
 msgid_plural "ratings"
 msgstr[0] ""
@@ -5973,740 +5973,740 @@ msgstr[1] ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:110
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Started %s, finished %s"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:116
 #: ui/tpl/dialogs/user/user-leader-board.php:105
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Times played"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:124
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Won %s"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:129
 #: ui/tpl/dialogs/user/user-leader-board.php:102
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Times won"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:141
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Reward"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:147
-#@ stephino-rpg
+#@ wp-rpg
 msgid "None"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:160
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Modified"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:167
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Version"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:180
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Edit"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:188
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Review"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-arena-play-details.php:210
 #: ui/tpl/wordpress/wp-dashboard.php:111
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Delete"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:34
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game admin"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:42
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game master"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:81
-#@ stephino-rpg
+#@ wp-rpg
 msgid "victory"
 msgid_plural "victories"
 msgstr[0] ""
 msgstr[1] ""
 
 #: ui/tpl/dialogs/user/user-info.php:86
-#@ stephino-rpg
+#@ wp-rpg
 msgid "impasse"
 msgid_plural "impasses"
 msgstr[0] ""
 msgstr[1] ""
 
 #: ui/tpl/dialogs/user/user-info.php:91
-#@ stephino-rpg
+#@ wp-rpg
 msgid "defeat"
 msgid_plural "defeats"
 msgstr[0] ""
 msgstr[1] ""
 
 #: ui/tpl/dialogs/user/user-info.php:146
-#@ stephino-rpg
+#@ wp-rpg
 msgid "View games"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:155
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Extra info"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:166
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Joined"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:173
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Last active"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:206
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Tutorial level"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:248
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Demote"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:250
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Promote to game master"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:266
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Private message"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:269
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Message sent"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:276
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Subject"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:277 ui/tpl/dialogs/user/user-info.php:284
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "max. %d characters"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:283
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Message"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:305
 #: ui/tpl/dialogs/user/user-leader-board.php:26
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Nickname"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:306
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Choose a nickname (no spaces)"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:325
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Bio"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:326
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Describe yourself (optional)"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:351
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Password"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:352
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Set a new password for your account"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-info.php:364
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Change password"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-leader-board.php:20
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The leader board did not initialize correctly, please try again"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-leader-board.php:43
 #: ui/tpl/wordpress/wp-dashboard.php:66
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Battles"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-leader-board.php:53
 #: ui/tpl/wordpress/wp-dashboard.php:68
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Online"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-leader-board.php:90
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Victories"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-leader-board.php:93
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Impasses"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-leader-board.php:96
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Defeats"
 msgstr ""
 
 #: ui/tpl/dialogs/user/user-trade.php:19
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You have no %s to trade"
 msgstr ""
 
 #: ui/tpl/notif/common/invalid-data.php:16
-#@ stephino-rpg
+#@ wp-rpg
 msgid "This message was corrupted"
 msgstr ""
 
 #: ui/tpl/notif/notif-premium-modifier.php:36
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You have just activated the %s premium modifier"
 msgstr ""
 
 #: ui/tpl/notif/notif-premium-modifier.php:49
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The effects of the premium modifier will last for %s"
 msgstr ""
 
 #: ui/tpl/notif/notif-premium-package.php:33
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Thank you for purchasing %s"
 msgstr ""
 
 #: ui/tpl/notif/notif-premium-package.php:42
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You have acquired %s"
 msgstr ""
 
 #: ui/tpl/notif/notif-ptf-author-reward.php:27
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s has won your game, %s"
 msgstr ""
 
 #: ui/tpl/notif/notif-ptf-author-reward.php:39 ui/tpl/wordpress/wp-ptf.php:78
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You have earned"
 msgstr ""
 
 #: ui/tpl/notif/notif-ptf-review.php:29
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s has received the following review: %s"
 msgstr ""
 
 #: ui/tpl/notif/notif-ptf-review.php:37
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s was marked as under review by a game master"
 msgstr ""
 
 #: ui/tpl/notif/notif-ptf-review.php:50
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You have %s suspended %s"
 msgstr ""
 
 #: ui/tpl/notif/notif-ptf-review.php:60
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "If you reach %s strikes you will not be able to edit or create new games"
 msgstr ""
 
 #: ui/tpl/notif/notif-ptf-review.php:68
 #: ui/tpl/notif/notif-tutorial-rewards.php:41 ui/tpl/wordpress/wp-ptf.php:73
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Congratulations!"
 msgstr ""
 
 #: ui/tpl/notif/notif-ptf-review.php:70
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Please correct the issue and mark your game as public when you are ready for another review"
 msgstr ""
 
 #: ui/tpl/notif/notif-tutorial-rewards.php:44
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "For reaching step %s of the tutorial, you have received"
 msgstr ""
 
 #: ui/tpl/notif/notif-user-game-master.php:23
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Congratulations! You are now a game master."
 msgstr ""
 
 #: ui/tpl/notif/notif-user-game-master.php:25
-#@ stephino-rpg
+#@ wp-rpg
 msgid "You are no longer a game master."
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-challenge.php:49
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We were successful in defeating our opponent in %s and improved %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-challenge.php:50
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We could not defeat our opponent in %s and improve %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-challenge.php:63
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Reward for challenge"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-challenge.php:76
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We were successful in defending against a challenger from %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-challenge.php:77
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "We could not defend against a challenger from %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-challenge.php:97
 #: ui/tpl/notif/timelapse/notif-military-attack.php:109
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Loss"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-colony.php:36
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s is now part of our empire!"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-colony.php:40
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Colonization attempt failed"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-discovery.php:29
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our records were mysteriously destroyed"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-premium.php:38
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Premium modifier %s has expired after %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-diplomacy-premium.php:45
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unknown premium modifier %s has expired after %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-economy-building.php:43
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s constructed in %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-economy-building.php:50
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s upgraded to level %s in %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-economy-entity.php:49
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "recruitment finished in %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-economy-entity.php:50
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "construction finished in %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-economy-transport.php:25
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Transport returned from %s to %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-economy-transport.php:37
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Transport from %s arrived at %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-attack.php:57
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: defenses remained intact"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-attack.php:58
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s: defenses were destroyed"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-attack.php:68
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our army from %s has attacked %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-attack.php:80
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A rival army from %s has attacked %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-return.php:23
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Army has returned to %s from attack on %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-return.php:49
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Loot"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-spy.php:27
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "A spy from %s tried to infiltrate %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-spy.php:40
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our spy managed to infiltrate into %s and will return to %s with details"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-spy.php:52
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Our spy was caught in %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-spy.php:63
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Spy mission report for %s"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-military-spy.php:91
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Could not gather any information"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-research-done.php:47
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research %s level %s complete"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-research-done.php:48
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Research %s complete"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-research-done.php:53
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Unknown research complete"
 msgstr ""
 
 #: ui/tpl/notif/timelapse/notif-research-unlock.php:89
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "%s unlocked in %s"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:35
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Online users"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:43
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Active users"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:51
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Total users"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:64 ui/tpl/wordpress/wp-dashboard.php:138
-#@ stephino-rpg
+#@ wp-rpg
 msgid "User"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:65
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Score"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:67
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Join date"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:80
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Announcement"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:90
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Announcement title"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:93
-#@ stephino-rpg
+#@ wp-rpg
 msgid "MarkDown enabled"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:94
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Announcement content"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:104
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Announce"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:120
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Revenue"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:133
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Transactions"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:139
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Package"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:140
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Invoice ID"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:142
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Amount"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-dashboard.php:143
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Status"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-game.php:38 ui/tpl/wordpress/wp-ptf.php:52
-#@ stephino-rpg
+#@ wp-rpg
 msgid "The first-ever RPG developed for WordPress"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-game.php:59
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Please rotate your device to landscape"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-game.php:69 ui/tpl/wordpress/wp-game.php:89
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Refresh"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-game.php:71 ui/tpl/wordpress/wp-game.php:91
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Fullscreen"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-game.php:198
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Skip tutorial"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-notice.php:44
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Buy %s version %s to unlock the Game Mechanics, enable PayPal micro-transactions and more!"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-notice.php:52
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Dismiss"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-options.php:63
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Translations"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-ptf.php:85
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Game over"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-ptf.php:100
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Play again"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-ptf.php:106
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Next game"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:33
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Inactive"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:46
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theme"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:52
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Design locked"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:56
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Export"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:80
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Design"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:93
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Activate"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:99
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Modify design"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:125
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theme assets"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:146
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Create your first theme"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:147
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Create a new theme"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:158
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Design modifications are only allowed as part of themes"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:165
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Theme name"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:181
-#@ stephino-rpg
+#@ wp-rpg
 msgid "License"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:184
 #, php-format
-#@ stephino-rpg
+#@ wp-rpg
 msgid "All themes are licensed under %s"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:202
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Template"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:204
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Start a new theme by modifying an existing one"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:225
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Create theme"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:231
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Or"
 msgstr ""
 
 #: ui/tpl/wordpress/wp-themes.php:232
-#@ stephino-rpg
+#@ wp-rpg
 msgid "Import theme"
 msgstr ""

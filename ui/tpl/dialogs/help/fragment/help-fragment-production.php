@@ -20,7 +20,7 @@ if (!isset($productionData)) {
 ?>
 <?php if (is_array($productionData) && count($productionData)):?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Production', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Production', 'wp-rpg');?></span></h6>
         <div class="row no-gutters w-100 mb-4">
             <?php 
                 foreach ($productionData as $prodKey => $prodInfo):

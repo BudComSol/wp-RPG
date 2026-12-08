@@ -93,30 +93,32 @@ class Stephino_Rpg_WordPress_RestApi extends WP_REST_Controller {
             };
         };
         
-        // Plugin version
-        register_rest_route($this->namespace, '/version', array(
-            self::REST_METHODS => WP_REST_Server::READABLE,
-            self::REST_CALLBACK => $getCallback('getVersion'),
-            self::REST_CALLBACK_PERMISSION => self::CALLBACK_ALL
-        ));
+        foreach (array($this->namespace, Stephino_Rpg::LEGACY_SLUG . '/v1') as $namespace) {
+            // Plugin version
+            register_rest_route($namespace, '/version', array(
+                self::REST_METHODS => WP_REST_Server::READABLE,
+                self::REST_CALLBACK => $getCallback('getVersion'),
+                self::REST_CALLBACK_PERMISSION => self::CALLBACK_ALL
+            ));
 
-        // Get auth key for remote clients (Desktop and Android)
-        register_rest_route($this->namespace, '/auth', array(
-            self::REST_METHODS => WP_REST_Server::CREATABLE,
-            self::REST_CALLBACK => $getCallback('getAuth'),
-            self::REST_CALLBACK_PERMISSION => self::CALLBACK_ALL,
-            self::REST_ARGS => array(
-                self::REQ_USER_EMAIL => array(
-                    self::REST_ARGS_VALIDATE_CALLBACK => function($arg) {
-                        return strlen($arg) && filter_var($arg, FILTER_VALIDATE_EMAIL);
-                    },
-                    self::REST_ARGS_REQUIRED => true,
-                ),
-                self::REQ_USER_PASSWORD => array(
-                    self::REST_ARGS_DEFAULT => '',
+            // Get auth key for remote clients (Desktop and Android)
+            register_rest_route($namespace, '/auth', array(
+                self::REST_METHODS => WP_REST_Server::CREATABLE,
+                self::REST_CALLBACK => $getCallback('getAuth'),
+                self::REST_CALLBACK_PERMISSION => self::CALLBACK_ALL,
+                self::REST_ARGS => array(
+                    self::REQ_USER_EMAIL => array(
+                        self::REST_ARGS_VALIDATE_CALLBACK => function($arg) {
+                            return strlen($arg) && filter_var($arg, FILTER_VALIDATE_EMAIL);
+                        },
+                        self::REST_ARGS_REQUIRED => true,
+                    ),
+                    self::REQ_USER_PASSWORD => array(
+                        self::REST_ARGS_DEFAULT => '',
+                    )
                 )
-            )
-        ));
+            ));
+        }
     }
 
     /**
@@ -187,7 +189,7 @@ class Stephino_Rpg_WordPress_RestApi extends WP_REST_Controller {
                 if ($transientData[0] > Stephino_Rpg_Config::get()->core()->getRestAuthHourly()) {
                     $resultError = new WP_Error(
                         'stephino_rpg_exc', 
-                        __('Too many new accounts', 'stephino-rpg'), 
+                        __('Too many new accounts', 'wp-rpg'),
                         array('status' => 400)
                     );
                     break;
@@ -213,7 +215,7 @@ class Stephino_Rpg_WordPress_RestApi extends WP_REST_Controller {
                 if ($userIdOrError instanceof WP_Error) {
                     $resultError = new WP_Error(
                         'stephino_rpg_exc', 
-                        __('Could not create new account', 'stephino-rpg'), 
+                        __('Could not create new account', 'wp-rpg'),
                         array('status' => 400)
                     );
                     break;
@@ -237,7 +239,7 @@ class Stephino_Rpg_WordPress_RestApi extends WP_REST_Controller {
                     $resultUser = false;
                     $resultError = new WP_Error(
                         'stephino_rpg_exc', 
-                        __('Please re-enter your password', 'stephino-rpg'), 
+                        __('Please re-enter your password', 'wp-rpg'),
                         array('status' => 400)
                     );
                 }
@@ -248,12 +250,12 @@ class Stephino_Rpg_WordPress_RestApi extends WP_REST_Controller {
         if ($resultUser instanceof WP_User) {
             echo sprintf(
                 null !== $resultPassword
-                    ? __('Welcome to %s!', 'stephino-rpg')
-                    : __('Welcome back to %s!', 'stephino-rpg'),
+                    ? __('Welcome to %s!', 'wp-rpg')
+                    : __('Welcome back to %s!', 'wp-rpg'),
                 '<b>' . Stephino_Rpg_Config::get()->core()->getName(true) . '</b>'
             );
         } else {
-            echo __('Please sign in', 'stephino-rpg');
+            echo __('Please sign in', 'wp-rpg');
         }
         
         // Prepare the result

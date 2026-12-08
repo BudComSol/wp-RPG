@@ -16,7 +16,7 @@ $configUnlocks = Stephino_Rpg_Utils_Config::getUnlocks($configObject);
 ?>
 <?php if (count($configUnlocks)): ?>
     <div class="col-12">
-        <h6 class="heading"><span><?php echo esc_html__('Unlocks', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Unlocks', 'wp-rpg');?></span></h6>
         <div class="col-12">
             <ul>
                 <?php 
@@ -57,7 +57,7 @@ $configUnlocks = Stephino_Rpg_Utils_Config::getUnlocks($configObject);
                         </span>
                         <?php 
                             echo sprintf(
-                                esc_html__('at level %s', 'stephino-rpg'), 
+                                esc_html__('at level %s', 'wp-rpg'),
                                 '<b>' . $configUnlockedLevel . '</b>'
                             );
                         ?>

@@ -76,7 +76,7 @@
                         <?php if ($itemReqB && $itemReqRF && null !== $unlockCurrentLevel):?>
                             <div class="level">
                                 <?php switch(true): case ($unlockCurrentLevel < 0): ?>
-                                    <?php echo esc_html__('missing', 'stephino-rpg');?>
+                                    <?php echo esc_html__('missing', 'wp-rpg');?>
                                 <?php break; case (0 == $unlockCurrentLevel):?>
                                     &#8230;
                                 <?php break; default:?>

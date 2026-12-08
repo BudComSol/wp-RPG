@@ -30,7 +30,7 @@ $sentryChallengeIcons   = Stephino_Rpg_Db::get()->modelSentries()->getIcons();
                 class="btn btn-default" 
                 data-click="dialog" 
                 data-click-args="dialogSentryCustomize">
-                <span><?php echo esc_html__('Customize', 'stephino-rpg');?></span>
+                <span><?php echo esc_html__('Customize', 'wp-rpg');?></span>
             </button>
         <?php endif;?>
         <?php if (is_array($opponentData)):?>
@@ -111,7 +111,7 @@ $sentryChallengeIcons   = Stephino_Rpg_Db::get()->modelSentries()->getIcons();
             <?php endforeach;?>
             <?php if (!$sentryOwn): $ourData = Stephino_Rpg_TimeLapse::get()->userData();?>
                 <div class="col-12 text-center mb-2">
-                    <?php echo esc_html__('Chance of success', 'stephino-rpg');?>: <b><?php 
+                    <?php echo esc_html__('Chance of success', 'wp-rpg');?>: <b><?php
                         echo number_format(
                             Stephino_Rpg_Db::get()->modelSentries()->getSuccessRate(
                                 (int) $ourData[Stephino_Rpg_Db_Table_Users::COL_USER_SENTRY_LEVEL_ATTACK], 
@@ -149,8 +149,8 @@ $sentryChallengeIcons   = Stephino_Rpg_Db::get()->modelSentries()->getIcons();
                     ) - time();
                 $timeTotal = intval($sentryConvoy[Stephino_Rpg_Db_Table_Convoys::COL_CONVOY_TRAVEL_DURATION]);
                 $convoyTitle = (int) $sentryConvoy[Stephino_Rpg_Db_Table_Convoys::COL_CONVOY_RETREAT_TIME] > 0 
-                    ? __('Returning home', 'stephino-rpg')
-                    : __('Attacking', 'stephino-rpg')
+                    ? __('Returning home', 'wp-rpg')
+                    : __('Attacking', 'wp-rpg')
             ?>
                 <h5 class="mb-4"><span><?php echo $convoyTitle;?></span></h5>
                 <div class="col-12 col-md-10">
@@ -172,7 +172,7 @@ $sentryChallengeIcons   = Stephino_Rpg_Db::get()->modelSentries()->getIcons();
                     class="btn btn-default w-100"
                     data-click="sentryChallengePrepare" 
                     data-click-args="<?php echo (int) $sentryOwnerData[Stephino_Rpg_Db_Table_Users::COL_ID];?>,<?php echo $sentryChallenge;?>">
-                    <span><?php echo esc_html__('Fight', 'stephino-rpg');?> (<?php echo esc_html($sentryLabelsAction[$sentryChallenge]);?>)</span>
+                    <span><?php echo esc_html__('Fight', 'wp-rpg');?> (<?php echo esc_html($sentryLabelsAction[$sentryChallenge]);?>)</span>
                 </button>
             <?php else:?>
                 <?php foreach ($sentryLabels as $sentryChallengeKey => $sentryChallengeName): ?>
@@ -181,14 +181,14 @@ $sentryChallengeIcons   = Stephino_Rpg_Db::get()->modelSentries()->getIcons();
                             class="btn btn-default w-100" 
                             data-click="sentryChallengePrepare" 
                             data-click-args="<?php echo (int) $sentryOwnerData[Stephino_Rpg_Db_Table_Users::COL_ID];?>,<?php echo $sentryChallengeKey;?>">
-                            <span><?php echo esc_html__('Fight', 'stephino-rpg');?> (<?php echo esc_html($sentryChallengeName);?> &utrif;)</span>
+                            <span><?php echo esc_html__('Fight', 'wp-rpg');?> (<?php echo esc_html($sentryChallengeName);?> &utrif;)</span>
                         </button>
                     </div>
                 <?php endforeach;?>
             <?php endif;?>
         <?php else:?>
             <div class="col-12 text-center align-items-center">
-                <?php echo esc_html__('Not back from mission yet', 'stephino-rpg');?>
+                <?php echo esc_html__('Not back from mission yet', 'wp-rpg');?>
                 <span data-effect="countdownTime" data-effect-args="0,3"></span>
             </div>
         <?php endif;?>

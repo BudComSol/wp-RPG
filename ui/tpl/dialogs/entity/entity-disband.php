@@ -29,14 +29,14 @@
         <div class="framed">
             <div class="row">
                 <div class="col-12">
-                    <h5><span><?php echo __('Disband effect', 'stephino-rpg');?></span></h5>
+                    <h5><span><?php echo __('Disband effect', 'wp-rpg');?></span></h5>
                 </div>
                 <div class="col-12 mb-4 text-center">
                     <?php 
                         echo sprintf(
                             $entityConfig->getDisbandablePopulation() > 0
-                                ? __('Disbanding these entities will generate %s in this %s', 'stephino-rpg')
-                                : __('Disbanding these entities will not generate %s in this %s', 'stephino-rpg'),
+                                ? __('Disbanding these entities will generate %s in this %s', 'wp-rpg')
+                                : __('Disbanding these entities will not generate %s in this %s', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true) . '</b>',
                             Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                         );
@@ -63,18 +63,18 @@
                 <?php if ($entityConfig->getDisbandablePopulation() > 0):?>
                     <span><?php
                         echo sprintf(
-                            esc_html__('Disband for %s', 'stephino-rpg'),
+                            esc_html__('Disband for %s', 'wp-rpg'),
                             '<b data-role="populationReward">0</b> ' . Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true)
                         );
                     ?></span>
                 <?php else:?>
-                    <span><?php echo esc_html__('Disband', 'stephino-rpg');?></span>
+                    <span><?php echo esc_html__('Disband', 'wp-rpg');?></span>
                 <?php endif;?>
             </button>
         </div>
     <?php else:?>
         <div class="framed">
-            <span class="alert alert-warning"><?php echo esc_html__('No entities to disband', 'stephino-rpg');?></span>
+            <span class="alert alert-warning"><?php echo esc_html__('No entities to disband', 'wp-rpg');?></span>
         </div>
     <?php endif; ?>
 </div>

@@ -73,9 +73,9 @@
                                 <span>
                                     <?php if ($researchFieldMaxLevelReached):?>&#9989;<?php endif;?>
                                     <?php if ($researchFieldConfig->getLevelsEnabled()):?>
-                                        <?php echo esc_html__('Level', 'stephino-rpg');?> <b><?php echo $researchFieldData[$rfId][Stephino_Rpg_Db_Table_ResearchFields::COL_RESEARCH_FIELD_LEVEL];?></b>
+                                        <?php echo esc_html__('Level', 'wp-rpg');?> <b><?php echo $researchFieldData[$rfId][Stephino_Rpg_Db_Table_ResearchFields::COL_RESEARCH_FIELD_LEVEL];?></b>
                                     <?php else:?>
-                                        <b><?php echo esc_html__('Done', 'stephino-rpg');?></b> 
+                                        <b><?php echo esc_html__('Done', 'wp-rpg');?></b>
                                     <?php endif;?>
                                 </span>
                             </span>
@@ -86,7 +86,7 @@
                             <?php if ($researchFieldConfig->getLevelsEnabled()):?>
                                 &plus;<b><?php echo $researchQueue[$rfId][Stephino_Rpg_Renderer_Ajax_Action_Research::DATA_QUEUE_QUANTITY];?></b>
                             <?php else:?>
-                                <?php echo esc_html__('Done', 'stephino-rpg');?>
+                                <?php echo esc_html__('Done', 'wp-rpg');?>
                             <?php endif;?> in
                             <span 
                                 data-effect="countdownTime" 
@@ -101,7 +101,7 @@
                         <?php if (strlen($researchFieldConfig->getDescription())):?>
                             <?php echo Stephino_Rpg_Utils_Lingo::markdown($researchFieldConfig->getDescription());?>
                         <?php else:?>
-                            <i class="w-100 text-center"><?php echo esc_html__('no details available', 'stephino-rpg');?></i>
+                            <i class="w-100 text-center"><?php echo esc_html__('no details available', 'wp-rpg');?></i>
                         <?php endif;?>
                         <?php if ($researchFieldConfig->getResourceExtra1Abundant() || $researchFieldConfig->getResourceExtra2Abundant()):?>
                             <hr/>
@@ -112,7 +112,7 @@
                                         <span>
                                             <?php 
                                                 echo sprintf(
-                                                    esc_html__('Sets %s abundance to %s for all bases', 'stephino-rpg'),
+                                                    esc_html__('Sets %s abundance to %s for all bases', 'wp-rpg'),
                                                     '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra1Name(true). '</b>',
                                                     '<b>100</b>%'
                                                 );
@@ -128,7 +128,7 @@
                                         <span>
                                             <?php 
                                                 echo sprintf(
-                                                    esc_html__('Sets %s abundance to %s for all bases', 'stephino-rpg'),
+                                                    esc_html__('Sets %s abundance to %s for all bases', 'wp-rpg'),
                                                     '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra2Name(true). '</b>',
                                                     '<b>100</b>%'
                                                 );
@@ -154,7 +154,7 @@
                     <?php if (!$researchFieldMaxLevelReached && (!isset($researchQueue[$rfId]) || !is_array($researchQueue[$rfId]))):?>
                         <div data-role="totalCost">
                             <?php 
-                                $costTitle = esc_html__('Research cost', 'stephino-rpg');
+                                $costTitle = esc_html__('Research cost', 'wp-rpg');
                                 $costData = isset($researchCostData[$rfId]) ? $researchCostData[$rfId] : null;
                                 $costTime = isset($researchCostTime[$rfId]) ? $researchCostTime[$rfId] : null;
                                 require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
@@ -178,7 +178,7 @@
                             class="btn btn-warning w-100" 
                             data-click="researchFieldQueue" 
                             data-click-args="<?php echo $researchFieldConfig->getId();?>,0">
-                            <span><?php echo esc_html__('Cancel', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('Cancel', 'wp-rpg');?></span>
                         </button>
                     </div>
                 <?php else:?>
@@ -190,9 +190,9 @@
                                 data-click-args="<?php echo $researchFieldConfig->getId();?>">
                                 <span>
                                     <?php if (isset($researchFieldData[$rfId]) && $researchFieldData[$rfId][Stephino_Rpg_Db_Table_ResearchFields::COL_RESEARCH_FIELD_LEVEL] > 0):?>
-                                        <?php echo esc_html__('Research', 'stephino-rpg');?>
+                                        <?php echo esc_html__('Research', 'wp-rpg');?>
                                     <?php else:?>
-                                        <?php echo esc_html__('Start', 'stephino-rpg');?>
+                                        <?php echo esc_html__('Start', 'wp-rpg');?>
                                     <?php endif;?>
                                 </span>
                             </button>
@@ -207,7 +207,7 @@
     <div class="alert alert-warning">
         <?php 
             echo sprintf(
-                esc_html__('%: none defined for this %s', 'stephino-rpg'),
+                esc_html__('%: none defined for this %s', 'wp-rpg'),
                 Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true),
                 Stephino_Rpg_Config::get()->core()->getConfigResearchAreaName(true)
             );

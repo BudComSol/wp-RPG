@@ -7,8 +7,8 @@
  * Description: Host a stunning browser-based multiplayer RPG (Role-Playing Game) for the first time ever on WordPress
  * Author:      BudComSol
  * Author URI:  https://github.com/BudComSol
- * Version:     0.4.5
- * Text Domain: stephino-rpg
+ * Version:     0.4.6
+ * Text Domain: wp-rpg
  * Domain Path: /languages
  * License:     GPL v3+
  * License URI: https://gnu.org/licenses/gpl-3.0.txt

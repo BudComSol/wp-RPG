@@ -81,7 +81,7 @@ foreach ($entitiesData as list($entityConfig)) {
                         </div>
                         <?php if (null !== $entityQueueData):?>
                             <div class="col-12 text-center" data-html="true" title="&plus; <?php echo number_format($entityQueueData[Stephino_Rpg_Renderer_Ajax_Action_Entity::DATA_QUEUE_QUANTITY]);?>">
-                                &plus;<b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityQueueData[Stephino_Rpg_Renderer_Ajax_Action_Entity::DATA_QUEUE_QUANTITY]);?></b> <?php echo esc_html__('in', 'stephino-rpg');?>
+                                &plus;<b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityQueueData[Stephino_Rpg_Renderer_Ajax_Action_Entity::DATA_QUEUE_QUANTITY]);?></b> <?php echo esc_html__('in', 'wp-rpg');?>
                                 <span 
                                     data-effect="countdownTime" 
                                     data-effect-args="<?php echo ($entityQueueData[Stephino_Rpg_Renderer_Ajax_Action_Entity::DATA_QUEUE_TIME_LEFT] . ',' 
@@ -91,7 +91,7 @@ foreach ($entitiesData as list($entityConfig)) {
                                     class="w-100 text-center"
                                     data-click="entityDialog" 
                                     data-click-args="<?php echo $entityConfig->keyCollection();?>,<?php echo $entityConfig->getId();?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Entity::QUEUE_ACTION_DEQUEUE;?>">
-                                    <b><?php echo esc_html__('Cancel', 'stephino-rpg');?></b>
+                                    <b><?php echo esc_html__('Cancel', 'wp-rpg');?></b>
                                 </span>
                             </div>
                         <?php endif;?>
@@ -101,12 +101,12 @@ foreach ($entitiesData as list($entityConfig)) {
                             <?php if ($entityConfig->getCivilian()):?>
                                 <ul class="mt-4">
                                     <li>
-                                        <b><?php echo esc_html__('Civilian', 'stephino-rpg');?></b> - <?php echo esc_html__('cannot be sent to battle', 'stephino-rpg');?>
+                                        <b><?php echo esc_html__('Civilian', 'wp-rpg');?></b> - <?php echo esc_html__('cannot be sent to battle', 'wp-rpg');?>
                                     </li>
                                     <?php if ($entityConfig instanceof Stephino_Rpg_Config_Unit):?>
                                         <?php if ($entityConfig->getAbilitySpy()):?>
                                             <li>
-                                                <?php echo esc_html__('Spy success probability', 'stephino-rpg');?>: 
+                                                <?php echo esc_html__('Spy success probability', 'wp-rpg');?>:
                                                 <b><?php 
                                                     echo number_format(
                                                         Stephino_Rpg_Utils_Config::getPolyValue(
@@ -124,54 +124,54 @@ foreach ($entitiesData as list($entityConfig)) {
                                     <?php else:?>
                                         <?php if ($entityConfig->getAbilityTransport()):?>
                                             <li data-html="true" title="<b><?php echo number_format($entityConfig->getAbilityTransportCapacity());?></b>">
-                                                <?php echo esc_html__('Transporter capacity', 'stephino-rpg');?>: 
+                                                <?php echo esc_html__('Transporter capacity', 'wp-rpg');?>:
                                                 <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityConfig->getAbilityTransportCapacity());?></b>
                                             </li>
                                         <?php endif;?>
                                     <?php endif;?>
                                     <?php if ($entityConfig->getAbilityColonize()):?>
                                         <li>
-                                            <b><?php echo esc_html__('Colonizer', 'stephino-rpg');?></b> - <?php echo esc_html__('can be used to expand your empire', 'stephino-rpg');?>
+                                            <b><?php echo esc_html__('Colonizer', 'wp-rpg');?></b> - <?php echo esc_html__('can be used to expand your empire', 'wp-rpg');?>
                                         </li>
                                     <?php endif;?>
                                     <?php if ($entityConfig instanceof Stephino_Rpg_Config_Unit || !$entityConfig->getAbilityTransport()):?>
                                         <li data-html="true" title="<b><?php echo number_format($entityConfig->getTransportMass());?></b> ">
-                                            <b><?php echo esc_html__('Mass', 'stephino-rpg');?></b>: <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityConfig->getTransportMass());?></b> 
+                                            <b><?php echo esc_html__('Mass', 'wp-rpg');?></b>: <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityConfig->getTransportMass());?></b>
                                         </li>
                                     <?php endif;?>
                                 </ul>
                             <?php else:?>
                                 <ul class="mt-4">
                                     <li>
-                                        <b><?php echo esc_html__('Damage', 'stephino-rpg');?></b>: <b><?php echo $entityConfig->getDamage();?></b> / <?php echo $maxDamage;?>
+                                        <b><?php echo esc_html__('Damage', 'wp-rpg');?></b>: <b><?php echo $entityConfig->getDamage();?></b> / <?php echo $maxDamage;?>
                                         <div 
                                             data-effect="staticBar" 
                                             data-effect-args="<?php echo $entityConfig->getDamage();?>,<?php echo $maxDamage;?>">
                                         </div>
                                     </li>
                                     <li>
-                                        <b><?php echo esc_html__('Ammo', 'stephino-rpg');?></b>: <b><?php echo $entityConfig->getAmmo();?></b> / <?php echo $maxAmmo;?>
+                                        <b><?php echo esc_html__('Ammo', 'wp-rpg');?></b>: <b><?php echo $entityConfig->getAmmo();?></b> / <?php echo $maxAmmo;?>
                                         <div 
                                             data-effect="staticBar" 
                                             data-effect-args="<?php echo $entityConfig->getAmmo();?>,<?php echo $maxAmmo;?>">
                                         </div>
                                     </li>
                                     <li>
-                                        <b><?php echo esc_html__('Armour', 'stephino-rpg');?></b>: <b><?php echo $entityConfig->getArmour();?></b> / <?php echo $maxArmour;?>
+                                        <b><?php echo esc_html__('Armour', 'wp-rpg');?></b>: <b><?php echo $entityConfig->getArmour();?></b> / <?php echo $maxArmour;?>
                                         <div 
                                             data-effect="staticBar" 
                                             data-effect-args="<?php echo $entityConfig->getArmour();?>,<?php echo $maxArmour;?>">
                                         </div>
                                     </li>
                                     <li>
-                                        <b><?php echo esc_html__('Agility', 'stephino-rpg');?></b>: <b><?php echo $entityConfig->getAgility();?></b> / <?php echo $maxAgility;?>
+                                        <b><?php echo esc_html__('Agility', 'wp-rpg');?></b>: <b><?php echo $entityConfig->getAgility();?></b> / <?php echo $maxAgility;?>
                                         <div 
                                             data-effect="staticBar" 
                                             data-effect-args="<?php echo $entityConfig->getAgility();?>,<?php echo $maxAgility;?>">
                                         </div>
                                     </li>
                                     <li data-html="true" title="<b><?php echo number_format($entityConfig->getLootBox());?></b> / <b><?php echo number_format($maxLootBox);?></b>">
-                                        <b><?php echo esc_html__('Loot Box', 'stephino-rpg');?></b>: 
+                                        <b><?php echo esc_html__('Loot Box', 'wp-rpg');?></b>:
                                         <?php if ($entityConfig->getLootBox()):?>
                                             <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityConfig->getLootBox());?></b> / <?php echo Stephino_Rpg_Utils_Lingo::isuFormat($maxLootBox);?>
                                             <div 
@@ -179,23 +179,23 @@ foreach ($entitiesData as list($entityConfig)) {
                                                 data-effect-args="<?php echo $entityConfig->getLootBox();?>,<?php echo $maxLootBox;?>">
                                             </div>
                                         <?php else:?>
-                                            <i><?php echo esc_html__('none', 'stephino-rpg');?></i>
+                                            <i><?php echo esc_html__('none', 'wp-rpg');?></i>
                                         <?php endif;?>
                                     </li>
                                     <?php if (Stephino_Rpg_Config::get()->core()->getTravelTime() > 0 && $entityConfig instanceof Stephino_Rpg_Config_Ship):?>
                                         <li data-html="true" title="<b><?php echo number_format($entityConfig->getTroopCapacity());?></b> ">
-                                            <b><?php echo esc_html__('Troops capacity', 'stephino-rpg');?></b>: <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityConfig->getTroopCapacity());?></b> 
+                                            <b><?php echo esc_html__('Troops capacity', 'wp-rpg');?></b>: <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityConfig->getTroopCapacity());?></b>
                                         </li>
                                     <?php endif;?>
                                     <li data-html="true" title="<b><?php echo number_format($entityConfig->getTransportMass());?></b> ">
-                                        <b><?php echo esc_html__('Transported mass', 'stephino-rpg');?></b>: <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityConfig->getTransportMass());?></b> 
+                                        <b><?php echo esc_html__('Transported mass', 'wp-rpg');?></b>: <b><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($entityConfig->getTransportMass());?></b>
                                     </li>
                                 </ul>
                                 <div class="row">
                                     <div class="col-12 col-md-6">
                                         <div class="res res-<?php echo Stephino_Rpg_Renderer_Ajax::RESULT_MIL_ATTACK;?>">
                                             <div class="icon"></div>
-                                            <span data-html="true" title="<?php echo esc_attr__('Damage', 'stephino-rpg');?> &times; <?php echo esc_attr__('Ammo', 'stephino-rpg');?>">
+                                            <span data-html="true" title="<?php echo esc_attr__('Damage', 'wp-rpg');?> &times; <?php echo esc_attr__('Ammo', 'wp-rpg');?>">
                                                 <b><?php echo Stephino_Rpg_Config::get()->core()->getMilitaryAttackName(true);?></b>: <b><?php
                                                     echo number_format($entityConfig->getDamage() * $entityConfig->getAmmo());
                                                 ?></b>
@@ -205,7 +205,7 @@ foreach ($entitiesData as list($entityConfig)) {
                                     <div class="col-12 col-md-6">
                                         <div class="res res-<?php echo Stephino_Rpg_Renderer_Ajax::RESULT_MIL_DEFENSE;?>">
                                             <div class="icon"></div>
-                                            <span data-html="true" title="<?php echo esc_attr__('Armour', 'stephino-rpg');?> &times; <?php echo esc_attr__('Agility', 'stephino-rpg');?>">
+                                            <span data-html="true" title="<?php echo esc_attr__('Armour', 'wp-rpg');?> &times; <?php echo esc_attr__('Agility', 'wp-rpg');?>">
                                                 <b><?php echo Stephino_Rpg_Config::get()->core()->getMilitaryDefenseName(true);?></b>: <b><?php
                                                     echo number_format($entityConfig->getArmour() * $entityConfig->getAgility());
                                                 ?></b>
@@ -230,7 +230,7 @@ foreach ($entitiesData as list($entityConfig)) {
                                 class="btn btn-default w-100" 
                                 data-click="entityDialog" 
                                 data-click-args="<?php echo $entityConfig->keyCollection();?>,<?php echo $entityConfig->getId();?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Entity::QUEUE_ACTION_DISBAND;?>">
-                                <span><?php echo esc_html__('Disband', 'stephino-rpg');?></span>
+                                <span><?php echo esc_html__('Disband', 'wp-rpg');?></span>
                             </button>
                         </div>
                     <?php endif;?>
@@ -242,9 +242,9 @@ foreach ($entitiesData as list($entityConfig)) {
                                 data-click="entityDialog" 
                                 data-click-args="<?php echo $entityConfig->keyCollection();?>,<?php echo $entityConfig->getId();?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Entity::QUEUE_ACTION_RECRUIT;?>">
                                 <?php if ($entityConfig instanceof Stephino_Rpg_Config_Unit):?>
-                                    <span><?php echo esc_html__('Recruit', 'stephino-rpg');?></span>
+                                    <span><?php echo esc_html__('Recruit', 'wp-rpg');?></span>
                                 <?php else:?>
-                                    <span><?php echo esc_html__('Build', 'stephino-rpg');?></span>
+                                    <span><?php echo esc_html__('Build', 'wp-rpg');?></span>
                                 <?php endif;?>
                             </button>
                         </div>

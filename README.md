@@ -101,6 +101,12 @@ All themes are licensed under Creative Commons Attribution Share-Alike 4.0
 
 ### Frequently Asked Questions
 
+#### Why does Plugin Check expect the `wp-rpg-master` text domain?
+Plugin Check derives the expected text domain from the installed plugin folder name. GitHub source downloads may extract into `wp-rpg-master`; rename that folder to `wp-rpg` before uploading it to `wp-content/plugins/`. The plugin header, translation calls, and bundled language catalogs use `wp-rpg`.
+
+#### How do I upgrade from the old plugin folder?
+Back up the database and `wp-content/uploads/stephino-rpg/`, then deactivate the existing plugin without deleting it through WordPress (deleting runs the data-removing uninstaller). Replace the old plugin directory with this release in `wp-content/plugins/wp-rpg/` and activate **wp-RPG** again; never activate both copies. On multisite, reactivate it for the same sites or network as before. Existing database tables, options, and uploaded themes and sentries keep their legacy storage names. Old admin links, `[stephino-rpg]` shortcodes, Gutenberg blocks, and REST endpoints remain compatible. Internal PHP classes and companion integration names are unchanged.
+
 #### Why does the loading spinner never disappear?
 Check whether the game's JavaScript and CSS requests return 404. Asset URLs are resolved from the installed plugin directory, so renaming that directory is supported. If requests still fail after updating the plugin and reloading, include the failing request URL when reporting the issue.
 
@@ -110,5 +116,5 @@ The Codex is also available to learn more about how the game works (**Settings**
 You can also click on the question mark (?) symbols to learn more.
 
 #### How do I embed this?
-You can use either the **[stephino-rpg]** shortcode or the **wp-RPG** Gutenberg block anywhere you want.
+You can use either the **[wp-rpg]** shortcode or the **wp-RPG** Gutenberg block anywhere you want. Existing **[stephino-rpg]** shortcodes continue to work.
 Unauthenticated players will be greeted with a login page.

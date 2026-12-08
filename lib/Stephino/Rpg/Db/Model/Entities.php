@@ -35,7 +35,7 @@ class Stephino_Rpg_Db_Model_Entities extends Stephino_Rpg_Db_Model {
         if (!is_array($cityData = $this->getDb()->tableCities()->getById($cityId))) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -61,14 +61,14 @@ class Stephino_Rpg_Db_Model_Entities extends Stephino_Rpg_Db_Model {
         
         // Invalid configuration
         if (null === $entityConfiguration) {
-            throw new Exception(__('Invalid entity type or configuration ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid entity type or configuration ID', 'wp-rpg'));
         }
         
         // Get the building configuration
         if (null === $buildingConfiguration = $entityConfiguration->getBuilding()) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -99,7 +99,7 @@ class Stephino_Rpg_Db_Model_Entities extends Stephino_Rpg_Db_Model {
                 $entityCount
             );
             if (null === $entityDbId) {
-                throw new Exception(__('Could not create entity', 'stephino-rpg'));
+                throw new Exception(__('Could not create entity', 'wp-rpg'));
             }
         } else {
             // Attempt to update the entity
@@ -109,7 +109,7 @@ class Stephino_Rpg_Db_Model_Entities extends Stephino_Rpg_Db_Model {
                 ), 
                 $entityDbId
             )) {
-                throw new Exception(__('Could not update entity count', 'stephino-rpg'));
+                throw new Exception(__('Could not update entity count', 'wp-rpg'));
             }
         }
         return $entityDbId;
@@ -157,7 +157,7 @@ class Stephino_Rpg_Db_Model_Entities extends Stephino_Rpg_Db_Model {
      */
     public function move($entityDeltas) {
         if (!is_array($entityDeltas) || !count($entityDeltas)) {
-            throw new Exception(__('Invalid entities list', 'stephino-rpg'));
+            throw new Exception(__('Invalid entities list', 'wp-rpg'));
         }
         
         // Get the available entities

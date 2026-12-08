@@ -41,14 +41,14 @@
     <p>
         <?php 
             echo sprintf(
-                esc_html__('Buy %s version %s to unlock the Game Mechanics, enable PayPal micro-transactions and more!', 'stephino-rpg'),
+                esc_html__('Buy %s version %s to unlock the Game Mechanics, enable PayPal micro-transactions and more!', 'wp-rpg'),
                 '<b>' . Stephino_Rpg::PLUGIN_NAME . ' Pro</b>',
                 '<b>' . Stephino_Rpg::PLUGIN_VERSION_PRO . '+</b>'
             );
         ?>
-        <a href="<?php echo esc_url(Stephino_Rpg::PLUGIN_URL_PRO);?>"><b><?php echo esc_html__('Unlock Game', 'stephino-rpg');?></b></a>
+        <a href="<?php echo esc_url(Stephino_Rpg::PLUGIN_URL_PRO);?>"><b><?php echo esc_html__('Unlock Game', 'wp-rpg');?></b></a>
     </p>
     <button type="button" class="notice-dismiss stephino-rpg-unlock-notice-dismiss">
-        <span class="screen-reader-text"><?php echo esc_html__('Dismiss', 'stephino-rpg');?></span>
+        <span class="screen-reader-text"><?php echo esc_html__('Dismiss', 'wp-rpg');?></span>
     </button>
 </div>

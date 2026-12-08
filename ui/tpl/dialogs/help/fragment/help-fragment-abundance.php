@@ -15,7 +15,7 @@
 ?>
 <?php if ($configObject->getResourceExtra1Abundant() || $configObject->getResourceExtra2Abundant()):?>
     <div class="col-12 p-2">
-        <h6 class="heading"><span><?php echo esc_html__('Resource abundance', 'stephino-rpg');?></span></h6>
+        <h6 class="heading"><span><?php echo esc_html__('Resource abundance', 'wp-rpg');?></span></h6>
         <?php if ($configObject->getResourceExtra1Abundant()):?>
             <div class="col-12">
                 <span class="res res-<?php echo Stephino_Rpg_Renderer_Ajax::RESULT_RES_EXTRA_1;?>">
@@ -24,7 +24,7 @@
                         <b><?php echo Stephino_Rpg_Config::get()->core()->getResourceExtra1Name(true);?></b>
                         <?php 
                             echo sprintf(
-                                esc_html__('abundance of %s for all bases', 'stephino-rpg'),
+                                esc_html__('abundance of %s for all bases', 'wp-rpg'),
                                 '<b class="text-muted">100</b>%'
                             );
                         ?>
@@ -40,7 +40,7 @@
                         <b><?php echo Stephino_Rpg_Config::get()->core()->getResourceExtra2Name(true);?></b>
                         <?php 
                             echo sprintf(
-                                esc_html__('abundance of %s for all bases', 'stephino-rpg'),
+                                esc_html__('abundance of %s for all bases', 'wp-rpg'),
                                 '<b class="text-muted">100</b>%'
                             );
                         ?>

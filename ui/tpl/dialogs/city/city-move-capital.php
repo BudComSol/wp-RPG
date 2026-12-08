@@ -15,7 +15,7 @@
 <?php 
     // Prepare the title
     $costTitle = sprintf(
-        esc_html__('Metropolis change cost for base level %s', 'stephino-rpg'),
+        esc_html__('Metropolis change cost for base level %s', 'wp-rpg'),
         '<b>' . $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_LEVEL] . '</b>'
     );
     require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
@@ -27,7 +27,7 @@
         class="col-6">
         <button class="btn w-100" data-click="goBack">
             <span>
-                <b><?php echo esc_html__('Go Back', 'stephino-rpg');?></b>
+                <b><?php echo esc_html__('Go Back', 'wp-rpg');?></b>
             </span>
         </button>
     </div>
@@ -36,7 +36,7 @@
             class="btn btn-warning w-100" 
             data-click="cityMoveCapitalButton">
             <span>
-                <b><?php echo esc_html__('Move metropolis here', 'stephino-rpg');?></b>
+                <b><?php echo esc_html__('Move metropolis here', 'wp-rpg');?></b>
             </span>
         </button>
     </div>

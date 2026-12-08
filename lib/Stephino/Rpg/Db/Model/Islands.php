@@ -65,7 +65,7 @@ class Stephino_Rpg_Db_Model_Islands extends Stephino_Rpg_Db_Model {
         if (!$islandCitySlotsValid) {
             throw new Exception(
                 sprintf(
-                    __('Invalid slots configuration (%s)', 'stephino-rpg'),
+                    __('Invalid slots configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -82,7 +82,7 @@ class Stephino_Rpg_Db_Model_Islands extends Stephino_Rpg_Db_Model {
         if (null === $configIslandStatueObject) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandStatueName()
                 )
             );
@@ -95,7 +95,7 @@ class Stephino_Rpg_Db_Model_Islands extends Stephino_Rpg_Db_Model {
         )) {
             throw new Exception(
                 sprintf(
-                    __('Could not create (%s)', 'stephino-rpg'),
+                    __('Could not create (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );
@@ -125,7 +125,7 @@ class Stephino_Rpg_Db_Model_Islands extends Stephino_Rpg_Db_Model {
             // Inform the user
             throw new Exception(
                 sprintf(
-                    __('Could not update name (%s)', 'stephino-rpg'),
+                    __('Could not update name (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );

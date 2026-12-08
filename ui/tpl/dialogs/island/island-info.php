@@ -22,7 +22,7 @@
             data-effect-args="<?php echo $islandStatueConfig->keyCollection();?>,<?php echo $islandStatueConfig->getId();?>">
             <?php echo $islandStatueConfig->getName(true);?>
         </span>
-        <?php echo esc_html__('on', 'stephino-rpg');?> 
+        <?php echo esc_html__('on', 'wp-rpg');?>
         <span 
             data-effect="help"
             data-effect-args="<?php echo $islandConfig->keyCollection();?>,<?php echo $islandConfig->getId();?>">
@@ -36,14 +36,14 @@
             <?php if (null !== $islandData && isset($islandData[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_STATUE_LEVEL])):?>
                 <div class="label item-level-number">
                     <span>
-                        <?php echo esc_html__('Level', 'stephino-rpg');?> <b><?php echo ($islandData[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_STATUE_LEVEL]);?></b>
+                        <?php echo esc_html__('Level', 'wp-rpg');?> <b><?php echo ($islandData[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_STATUE_LEVEL]);?></b>
                     </span>
                 </div>
                 <?php if (isset($islandData[Stephino_Rpg_Db_Table_Users::COL_ID])):?>
                     <button 
                         class="btn btn-default" 
                         data-click="islandStatueUpgradeDialog">
-                        <span><?php echo esc_html__('Upgrade', 'stephino-rpg');?></span>
+                        <span><?php echo esc_html__('Upgrade', 'wp-rpg');?></span>
                     </button>
                 <?php endif;?>
             <?php endif;?>
@@ -52,7 +52,7 @@
 <?php endif;?>
 <div class="framed mb-4">
     <div class="row">
-        <h5><span><?php echo esc_html__('Natural resources', 'stephino-rpg');?></span></h5>
+        <h5><span><?php echo esc_html__('Natural resources', 'wp-rpg');?></span></h5>
     </div>
     <div class="row">
         <div class="col-6">
@@ -61,7 +61,7 @@
                 <span>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s abundance: %s', 'stephino-rpg'),
+                            esc_html__('%s abundance: %s', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra1Name(true). '</b>',
                             '<b>' . $islandConfig->getResourceExtra1Abundance() . '</b>%'
                         );
@@ -75,7 +75,7 @@
                 <span>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s abundance: %s', 'stephino-rpg'),
+                            esc_html__('%s abundance: %s', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra2Name(true). '</b>',
                             '<b>' . $islandConfig->getResourceExtra2Abundance() . '</b>%'
                         );

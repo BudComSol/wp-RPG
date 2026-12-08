@@ -48,7 +48,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
      */
     public static function ajaxInfo($data) {
         if (!isset($data[self::REQUEST_USER_ID])) {
-            throw new Exception(__('User ID is mandatory', 'stephino-rpg'));
+            throw new Exception(__('User ID is mandatory', 'wp-rpg'));
         }
         
         // Store the user ID
@@ -56,7 +56,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid user
         if (!is_array($userData = Stephino_Rpg_Db::get()->tableUsers()->getById($userId))) {
-            throw new Exception(__('User not found', 'stephino-rpg'));
+            throw new Exception(__('User not found', 'wp-rpg'));
         }
         
         // Get the user cities
@@ -71,19 +71,19 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         $userStats = array(
             self::PTF_STAT_CREATED => array(
                 count(Stephino_Rpg_Db::get()->modelPtfs()->getByUserId($userId)),
-                __('Created', 'stephino-rpg'),
+                __('Created', 'wp-rpg'),
             ),
             self::PTF_STAT_WON => array(
                 is_array($userData)
                     ? (int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_PTF_WON]
                     : 0,
-                __('Won', 'stephino-rpg'),
+                __('Won', 'wp-rpg'),
             ),
             self::PTF_STAT_PLAYED => array(
                 is_array($userData)
                     ? (int) $userData[Stephino_Rpg_Db_Table_Users::COL_USER_PTF_PLAYED]
                     : 0,
-                __('Played', 'stephino-rpg'),
+                __('Played', 'wp-rpg'),
             ),
         );
         
@@ -108,7 +108,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Profile', 'stephino-rpg') . ': ' . esc_html($userName),
+                self::RESULT_TITLE => __('Profile', 'wp-rpg') . ': ' . esc_html($userName),
             )
         );
     }
@@ -142,18 +142,18 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
                 break;
             
             default:
-                throw new Exception(__('Invalid type of transaction', 'stephino-rpg'));
+                throw new Exception(__('Invalid type of transaction', 'wp-rpg'));
         }
         
         // Invalid user data
         if (!is_array($userData = Stephino_Rpg_TimeLapse::get()->userData())) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         if (floor($userData[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM]) <= 0) {
             throw new Exception(
                 sprintf(
-                    __('Insufficient resources (%s)', 'stephino-rpg'),
+                    __('Insufficient resources (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getResourceGemName()
                 )
             );
@@ -163,7 +163,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         if ($tradeRatio <= 0) {
             throw new Exception(
                 sprintf(
-                    __('Buying %s is not allowed', 'stephino-rpg'),
+                    __('Buying %s is not allowed', 'wp-rpg'),
                     $tradeName
                 )
             );
@@ -173,7 +173,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         require self::dialogTemplatePath(self::TEMPLATE_TRADE);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Trading', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Trading', 'wp-rpg'),
             )
         );
     }
@@ -188,7 +188,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
      */
     public static function ajaxArenaListPage($data) {
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         // Prepare the user data
@@ -199,7 +199,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid user data
         if (!is_array($userData)) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         // Get the current user ID
@@ -272,7 +272,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         self::setModalSize(self::MODAL_SIZE_LARGE);
         
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         if (!is_array($commonArgs = isset($data[self::REQUEST_COMMON_ARGS]) ? $data[self::REQUEST_COMMON_ARGS] : array())) {
@@ -281,7 +281,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid user data
         if (null === $userId = Stephino_Rpg_TimeLapse::get()->userId()) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         // Get the author ID
@@ -313,8 +313,8 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
                 self::RESULT_TITLE => $authorId > 0
-                    ? __('Author page', 'stephino-rpg')
-                    : __('Game arena', 'stephino-rpg'),
+                    ? __('Author page', 'wp-rpg')
+                    : __('Game arena', 'wp-rpg'),
             )
         );
     }
@@ -331,7 +331,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         self::setModalSize(self::MODAL_SIZE_LARGE);
         
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         if (!is_array($commonArgs = isset($data[self::REQUEST_COMMON_ARGS]) ? $data[self::REQUEST_COMMON_ARGS] : array())) {
@@ -363,7 +363,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         require self::dialogTemplatePath(self::TEMPLATE_ARENA_PLAY);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Playing', 'stephino-rpg') . ': ' . esc_html($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_NAME]),
+                self::RESULT_TITLE => __('Playing', 'wp-rpg') . ': ' . esc_html($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_NAME]),
             )
         );
     }
@@ -380,7 +380,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         self::setModalSize(self::MODAL_SIZE_LARGE);
         
         if (!Stephino_Rpg_Config::get()->core()->getPtfEnabled()) {
-            throw new Exception(__('The arena is not available', 'stephino-rpg'));
+            throw new Exception(__('The arena is not available', 'wp-rpg'));
         }
         
         if (!is_array($commonArgs = isset($data[self::REQUEST_COMMON_ARGS]) ? $data[self::REQUEST_COMMON_ARGS] : array())) {
@@ -392,7 +392,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Account suspended
         if (Stephino_Rpg_Db::get()->modelPtfs()->playerIsSuspended($userId, Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_MOD_PTFS))) {
-            throw new Exception(__('Your game arena publisher account was suspended', 'stephino-rpg'));
+            throw new Exception(__('Your game arena publisher account was suspended', 'wp-rpg'));
         }
         
         // Get the platformer ID
@@ -403,13 +403,13 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
             // Prepare the new platformer
             $ptfId = Stephino_Rpg_Db::get()->modelPtfs()->create($userId);
             if (null === $ptfId) {
-                throw new Exception(__('Could not create a new game', 'stephino-rpg'));
+                throw new Exception(__('Could not create a new game', 'wp-rpg'));
             }
         }
         
         // Get the platformer details
         if (!is_array($ptfRow = Stephino_Rpg_Db::get()->tablePtfs()->getById($ptfId))) {
-            throw new Exception(__('Game not found', 'stephino-rpg'));
+            throw new Exception(__('Game not found', 'wp-rpg'));
         }
         
         // Editing rights
@@ -419,7 +419,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
             $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_USER_ID], 
             $ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_REVIEW]
         )) {
-            throw new Exception(__('You cannot edit this game', 'stephino-rpg'));
+            throw new Exception(__('You cannot edit this game', 'wp-rpg'));
         }
         
         // Get the compressed tile set (always a JSON as pre-defined platformers cannot be edited)
@@ -429,7 +429,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
                 self::RESULT_DATA  => Stephino_Rpg_Db::get()->modelPtfs()->getTileList(),
-                self::RESULT_TITLE => __('Game Creator', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Game Creator', 'wp-rpg'),
             )
         );
     }
@@ -452,7 +452,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         // Get the user ID
         $userId = abs((int) current($commonArgs));
         if ($userId < 1) {
-            throw new Exception(__('User ID is mandatory', 'stephino-rpg'));
+            throw new Exception(__('User ID is mandatory', 'wp-rpg'));
         }
         
         // Get the user information
@@ -460,7 +460,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid ID
         if (!is_array($userData)) {
-            throw new Exception(__('User not found', 'stephino-rpg'));
+            throw new Exception(__('User not found', 'wp-rpg'));
         }
         
         // Get the user name
@@ -468,7 +468,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Get the user cities
         if (null === $userCitiesList = Stephino_Rpg_Db::get()->tableCities()->getByUser($userId)) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         // Get the islands
@@ -518,7 +518,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid user data
         if (!is_array($userData = Stephino_Rpg_TimeLapse::get()->userData())) {
-            throw new Exception(__('User not initialized', 'stephino-rpg'));
+            throw new Exception(__('User not initialized', 'wp-rpg'));
         }
         
         // Get the top players
@@ -552,7 +552,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         require self::dialogTemplatePath(self::TEMPLATE_LEADER_BOARD);
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Leader board', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Leader board', 'wp-rpg'),
             )
         );
     }

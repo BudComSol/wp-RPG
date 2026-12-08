@@ -75,7 +75,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!$cityBuildingSlotsValid) {
             throw new Exception(
                 sprintf(
-                    __('Invalid slots configuration (%s)', 'stephino-rpg'),
+                    __('Invalid slots configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
             );
@@ -85,7 +85,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!is_array($islandDbRow = $this->getDb()->tableIslands()->getById($islandId))) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );
@@ -101,7 +101,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!is_array($islandCitySlots)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid slots configuration (%s)', 'stephino-rpg'),
+                    __('Invalid slots configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -126,7 +126,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
             // Stop here
             throw new Exception(
                 sprintf(
-                    __('%s at maximum capacity', 'stephino-rpg'),
+                    __('%s at maximum capacity', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
             );
@@ -143,7 +143,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
             $islandIndex = current($emptySlots);
         } else {
             if (!in_array($islandIndex, $emptySlots)) {
-                throw new Exception(__('Lot already occupied', 'stephino-rpg'));
+                throw new Exception(__('Lot already occupied', 'wp-rpg'));
             }
         }
         
@@ -171,7 +171,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (false === $cityId) {
             throw new Exception(
                 sprintf(
-                    __('Could not create (%s)', 'stephino-rpg'),
+                    __('Could not create (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -339,7 +339,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!is_array($cityData = $this->getDb()->tableCities()->getById($cityId))) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -349,7 +349,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (null === Stephino_Rpg_Config::get()->governments()->getById($governmentConfigId)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigGovernmentName()
                 )
             );
@@ -362,7 +362,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         )) {
             throw new Exception(
                 sprintf(
-                    __('Could not update (%s)', 'stephino-rpg'),
+                    __('Could not update (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigGovernmentName()
                 )
             );
@@ -395,7 +395,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
             Stephino_Rpg_Db_Table_Cities::COL_CITY_METRIC_STORAGE,
         );
         if (!in_array($resourceName, $allowedResourceNames)) {
-            throw new Exception(__('Invalid resource name', 'stephino-rpg'));
+            throw new Exception(__('Invalid resource name', 'wp-rpg'));
         }
         
         // Sanitize the resource value
@@ -405,7 +405,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!is_array($cityData = $this->getDb()->tableCities()->getById($cityId))) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -427,7 +427,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
             if (null === $cityConfig) {
                 throw new Exception(
                     sprintf(
-                        __('Invalid configuration (%s)', 'stephino-rpg'),
+                        __('Invalid configuration (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigCityName()
                     )
                 );
@@ -452,7 +452,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         
         // Update the field
         if (false === $this->getDb()->tableCities()->updateById(array($resourceName => $resourceValue), $cityId)) {
-            throw new Exception(__('Could not update resource', 'stephino-rpg'));
+            throw new Exception(__('Could not update resource', 'wp-rpg'));
         }
         return $resourceValue;
     }

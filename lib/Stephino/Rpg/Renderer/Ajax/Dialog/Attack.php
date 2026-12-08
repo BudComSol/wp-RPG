@@ -37,7 +37,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Attack extends Stephino_Rpg_Renderer_Aja
         if (null === $defenderCityInfo = Stephino_Rpg_Db::get()->tableCities()->getById($defenderCityId)) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -59,7 +59,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Attack extends Stephino_Rpg_Renderer_Aja
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Prepare army', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Prepare army', 'wp-rpg'),
             )
         );
     }
@@ -87,7 +87,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Attack extends Stephino_Rpg_Renderer_Aja
         if (null === $defenderCityData = Stephino_Rpg_Db::get()->tableCities()->getById($defenderCityId)) {
             throw new Exception(
                 sprintf(
-                    __('Not found (%s)', 'stephino-rpg'),
+                    __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -102,7 +102,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Attack extends Stephino_Rpg_Renderer_Aja
         
         // Invalid payload
         if (!count($attackerPayload)) {
-            throw new Exception(__('Your army has no troops', 'stephino-rpg'));
+            throw new Exception(__('Your army has no troops', 'wp-rpg'));
         }
         
         // Show the dialog
@@ -110,7 +110,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Attack extends Stephino_Rpg_Renderer_Aja
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Confirm attack', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Confirm attack', 'wp-rpg'),
             )
         );
     }

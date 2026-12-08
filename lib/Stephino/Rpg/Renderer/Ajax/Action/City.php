@@ -50,14 +50,14 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         
         // Cannot be an empty string
         if (!strlen($cityName)) {
-            throw new Exception(__('Invalid name provided, use alpha-numeric characters only', 'stephino-rpg'));
+            throw new Exception(__('Invalid name provided, use alpha-numeric characters only', 'wp-rpg'));
         }
         
         // Name is too long
         if (strlen($cityName) > Stephino_Rpg_Db_Model_Cities::MAX_LENGTH_NAME) {
             throw new Exception(
                 sprintf(
-                    __('The name is too long, please keep it shorter than %d characters', 'stephino-rpg'), 
+                    __('The name is too long, please keep it shorter than %d characters', 'wp-rpg'),
                     Stephino_Rpg_Db_Model_Cities::MAX_LENGTH_NAME
                 )
             );
@@ -67,7 +67,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         if (false === Stephino_Rpg_Db::get()->tableCities()->updateById(
             array(Stephino_Rpg_Db_Table_Cities::COL_CITY_NAME => $cityName), $cityId
         )) {
-            throw new Exception(__('Could not update name, please try again later', 'stephino-rpg'));
+            throw new Exception(__('Could not update name, please try again later', 'wp-rpg'));
         }
             
         return Stephino_Rpg_Renderer_Ajax::wrap(
@@ -96,7 +96,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         
         // Invalid workers type
         if (!is_array($cityWorkers)) {
-            throw new Exception(__('Invalid request', 'stephino-rpg'));
+            throw new Exception(__('Invalid request', 'wp-rpg'));
         }
         
         // Store the new worker info
@@ -114,7 +114,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
             if (!is_array($buildingData)) {
                 throw new Exception(
                     sprintf(
-                        __('Not found (%s)', 'stephino-rpg'),
+                        __('Not found (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                     )
                 );
@@ -124,7 +124,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
             if (!$buildingConfig->getUseWorkers()) {
                 throw new Exception(
                     sprintf(
-                        __('"%s" does not use workers', 'stephino-rpg'),
+                        __('"%s" does not use workers', 'wp-rpg'),
                         $buildingConfig->getName()
                     )
                 );
@@ -134,7 +134,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
             if ($buildingData[Stephino_Rpg_Db_Table_Buildings::COL_BUILDING_LEVEL] <= 0) {
                 throw new Exception(
                     sprintf(
-                        __('"%s" is still under construction', 'stephino-rpg'),
+                        __('"%s" is still under construction', 'wp-rpg'),
                         $buildingConfig->getName()
                     )
                 );
@@ -151,7 +151,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
             if ($buildingWorkers > $workersCapacity) {
                 throw new Exception(
                     sprintf(
-                        __('Too many workers assigned to "%s"', 'stephino-rpg'),
+                        __('Too many workers assigned to "%s"', 'wp-rpg'),
                         $buildingConfig->getName()
                     )
                 );
@@ -165,7 +165,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         if (array_sum($cityBuildingWorkers) > floor($cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_METRIC_POPULATION])) {
             throw new Exception(
                 sprintf(
-                    __('Insufficient resources (%s)', 'stephino-rpg'),
+                    __('Insufficient resources (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getMetricPopulationName()
                 )
             );
@@ -198,7 +198,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         if ($cityData[Stephino_Rpg_Db_Table_Cities::COL_CITY_IS_CAPITAL]) {
             throw new Exception(
                 sprintf(
-                    __('This %s is already your empire\'s metropolis', 'stephino-rpg'),
+                    __('This %s is already your empire\'s metropolis', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -213,7 +213,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         if (null === $cityConfig) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
             );
@@ -227,7 +227,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         
         // Metropolis cannot be changed
         if (!count($costData)) {
-            throw new Exception(__('Metropolis cannot be changed', 'stephino-rpg'));
+            throw new Exception(__('Metropolis cannot be changed', 'wp-rpg'));
         }
         
         // Try to pay for the Metropolis change
@@ -240,11 +240,11 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         );
         
         if (!$result) {
-            throw new Exception(__('Could not move metropolis', 'stephino-rpg'));
+            throw new Exception(__('Could not move metropolis', 'wp-rpg'));
         }
         
         // Inform the user
-        echo esc_html__('The metropolis moved successfully', 'stephino-rpg');
+        echo esc_html__('The metropolis moved successfully', 'wp-rpg');
         
         // Store the result
         return Stephino_Rpg_Renderer_Ajax::wrap(
@@ -267,7 +267,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         if (!count(Stephino_Rpg_Config::get()->governments()->getAll())) {
             throw new Exception(
                 sprintf(
-                    __('Not supported (%s)', 'stephino-rpg'),
+                    __('Not supported (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigGovernmentsName()
                 )
             );
@@ -283,7 +283,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_City extends Stephino_Rpg_Renderer_Ajax_
         if (null === $governmentConfig = Stephino_Rpg_Config::get()->governments()->getById($governmentConfigId)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigGovernmentName()
                 )
             );

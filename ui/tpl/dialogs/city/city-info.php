@@ -20,7 +20,7 @@
         </div>
         <h4 class="label w-100 footer-label">
             <span>
-                <?php echo esc_html__('Level', 'stephino-rpg');?> <b><?php echo $cityData[Stephino_Rpg_Db_Table_Cities::COL_CITY_LEVEL];?></b>
+                <?php echo esc_html__('Level', 'wp-rpg');?> <b><?php echo $cityData[Stephino_Rpg_Db_Table_Cities::COL_CITY_LEVEL];?></b>
                 <div
                     data-html="true" 
                     data-placement="bottom" 
@@ -58,11 +58,11 @@
                     data-click-args="<?php echo intval($cityData[Stephino_Rpg_Db_Table_Cities::COL_CITY_USER_ID]);?>">
                     <span>
                         <?php if (Stephino_Rpg_TimeLapse::get()->userId() == $cityData[Stephino_Rpg_Db_Table_Cities::COL_CITY_USER_ID]):?>
-                            <?php echo esc_html__('View my profile', 'stephino-rpg');?>
+                            <?php echo esc_html__('View my profile', 'wp-rpg');?>
                         <?php else:?>
                             <?php 
                                 echo sprintf(
-                                    esc_html__('Profile of %s', 'stephino-rpg'),
+                                    esc_html__('Profile of %s', 'wp-rpg'),
                                     '<b>' . esc_html(Stephino_Rpg_Utils_Lingo::getUserName($userInfo)) . '</b>'
                                 );
                             ?> 
@@ -76,7 +76,7 @@
                         data-click-args="city,<?php echo $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
                         <span><?php 
                             echo sprintf(
-                                esc_html__('Visit %s', 'stephino-rpg'),
+                                esc_html__('Visit %s', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                             );
                         ?></span>
@@ -89,7 +89,7 @@
                             data-click-args="<?php echo intval($cityData[Stephino_Rpg_Db_Table_Cities::COL_ID]);?>">
                             <span><?php 
                                 echo sprintf(
-                                    esc_html__('Attack %s', 'stephino-rpg'),
+                                    esc_html__('Attack %s', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                                 );
                             ?></span>
@@ -100,7 +100,7 @@
                             class="btn w-100"
                             data-click="citySpyReviewButton"
                             data-click-args="<?php echo intval($cityData[Stephino_Rpg_Db_Table_Cities::COL_ID]);?>">
-                            <span><?php echo esc_html__('Send spy', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('Send spy', 'wp-rpg');?></span>
                         </button>
                     <?php endif;?>
                 <?php endif;?>
@@ -109,7 +109,7 @@
                         class="btn w-100"
                         data-click="dialog"
                         data-click-args="dialogTransportPrepare,<?php echo intval($cityData[Stephino_Rpg_Db_Table_Cities::COL_ID]);?>">
-                        <span><?php echo esc_html__('Send goods', 'stephino-rpg');?></span>
+                        <span><?php echo esc_html__('Send goods', 'wp-rpg');?></span>
                     </button>
                 <?php endif;?>
             </div>

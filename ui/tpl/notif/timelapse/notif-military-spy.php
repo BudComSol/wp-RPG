@@ -24,7 +24,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
             <?php if ($currentUser && !is_array($payloadArray)):?>
                 <?php 
                     echo sprintf(
-                        esc_html__('A spy from %s tried to infiltrate %s', 'stephino-rpg'),
+                        esc_html__('A spy from %s tried to infiltrate %s', 'wp-rpg'),
                         '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                             . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                         . '</span>',
@@ -37,7 +37,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
                 <?php if (is_array($payloadArray)):?>
                     <?php 
                         echo sprintf(
-                            esc_html__('Our spy managed to infiltrate into %s and will return to %s with details', 'stephino-rpg'),
+                            esc_html__('Our spy managed to infiltrate into %s and will return to %s with details', 'wp-rpg'),
                             '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $toCityId) . '">'
                                 . Stephino_Rpg_Db::get()->modelCities()->getName($toCityId)
                             . '</span>',
@@ -49,7 +49,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
                 <?php else:?>
                     <?php 
                         echo sprintf(
-                            esc_html__('Our spy was caught in %s', 'stephino-rpg'),
+                            esc_html__('Our spy was caught in %s', 'wp-rpg'),
                             '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $toCityId) . '">'
                                 . Stephino_Rpg_Db::get()->modelCities()->getName($toCityId)
                             . '</span>'
@@ -60,7 +60,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
         <?php else:?>
             <?php 
                 echo sprintf(
-                    esc_html__('Spy mission report for %s', 'stephino-rpg'),
+                    esc_html__('Spy mission report for %s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $toCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($toCityId)
                     . '</span>'
@@ -88,7 +88,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
             ?>
         <?php else:?>
             <div class="row justify-content-center">
-                <i><?php echo esc_html__('Could not gather any information', 'stephino-rpg');?></i>
+                <i><?php echo esc_html__('Could not gather any information', 'wp-rpg');?></i>
             </div>
         <?php endif;?>
     <?php endif;?>

@@ -86,11 +86,11 @@ $costAfforded = true;
             <?php endforeach;?>
             <?php if (!$costRefundMode):?>
                 <div class="col-6 col-lg-4 res res-time">
-                    <div class="icon" data-html="true" title="<?php echo esc_attr__('Time', 'stephino-rpg');?>"></div>
+                    <div class="icon" data-html="true" title="<?php echo esc_attr__('Time', 'wp-rpg');?>"></div>
                     <span
                         data-html="true" 
                         data-placement="bottom">
-                        <?php echo $costTime > 0 ? Stephino_Rpg_Utils_Lingo::secondsGM($costTime) : esc_html__('instant', 'stephino-rpg');?>
+                        <?php echo $costTime > 0 ? Stephino_Rpg_Utils_Lingo::secondsGM($costTime) : esc_html__('instant', 'wp-rpg');?>
                     </span>
                 </div>
             <?php endif;?>
@@ -108,7 +108,7 @@ $costAfforded = true;
                             <span 
                                 data-effect="help"
                                 data-effect-args="<?php echo $discountAjaxKey;?>,<?php echo $discountConfigId;?>">
-                                <b><?php echo $discountPercent;?></b>% <?php echo esc_html__('discount applied', 'stephino-rpg');?>
+                                <b><?php echo $discountPercent;?></b>% <?php echo esc_html__('discount applied', 'wp-rpg');?>
                             </span>
                         </div>
                 <?php endif;?>
@@ -122,7 +122,7 @@ $costAfforded = true;
                         <span 
                             data-effect="help"
                             data-effect-args="<?php echo Stephino_Rpg_Config_PremiumModifiers::KEY;?>,<?php echo $ctcPremiumConfigId;?>">
-                            <b><?php echo $ctcAmount;?>&times;</b> <?php echo esc_html__('faster than normal', 'stephino-rpg');?>
+                            <b><?php echo $ctcAmount;?>&times;</b> <?php echo esc_html__('faster than normal', 'wp-rpg');?>
                         </span>
                     </div>
                 <?php endif; endif;?>

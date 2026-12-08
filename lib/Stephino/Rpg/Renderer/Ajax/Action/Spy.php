@@ -37,7 +37,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Spy extends Stephino_Rpg_Renderer_Ajax_A
         
         // Get the destination city information
         if (null === $destinationCityInfo = Stephino_Rpg_Db::get()->tableCities()->getById($destinationCityId)) {
-            throw new Exception(__('Destination does not exist', 'stephino-rpg'));
+            throw new Exception(__('Destination does not exist', 'wp-rpg'));
         }
         
         // Prepare the spies list; nothing to exclude
@@ -51,12 +51,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_Spy extends Stephino_Rpg_Renderer_Ajax_A
         
         // City has no spies
         if (!isset($spiesList[$originCityId])) {
-            throw new Exception(__('Spy not available', 'stephino-rpg'));
+            throw new Exception(__('Spy not available', 'wp-rpg'));
         }
 
         // This spy does not exist
         if (!isset($spiesList[$originCityId][1][$originEntityId])) {
-            throw new Exception(__('Spy not initialized', 'stephino-rpg'));
+            throw new Exception(__('Spy not initialized', 'wp-rpg'));
         }
         
         // Get the spy information
@@ -64,7 +64,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Spy extends Stephino_Rpg_Renderer_Ajax_A
         
         // No more spies left
         if ($entityDbRow[Stephino_Rpg_Db_Table_Entities::COL_ENTITY_COUNT] < 1) {
-            throw new Exception(__('Spy not available', 'stephino-rpg'));
+            throw new Exception(__('Spy not available', 'wp-rpg'));
         }
         
         // Create the convoy

@@ -24,7 +24,7 @@ if (isset($premiumModifierConfig) && $premiumModifierConfig instanceof Stephino_
             $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($premiumModifierConfig, $premiumModifierCount);
 
             if (count($productionData)) {
-                $productionTitle = esc_html__('Production in all bases', 'stephino-rpg');
+                $productionTitle = esc_html__('Production in all bases', 'wp-rpg');
                 require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
                     Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_PRODUCTION
                 );
@@ -33,7 +33,7 @@ if (isset($premiumModifierConfig) && $premiumModifierConfig instanceof Stephino_
         
         // Prepare the cost layout
         if (!isset($premiumModifierDuration)) {
-            $costTitle = esc_html__('Cost', 'stephino-rpg');
+            $costTitle = esc_html__('Cost', 'wp-rpg');
             $costData = Stephino_Rpg_Renderer_Ajax_Action::getCostData(
                 $premiumModifierConfig,
                 $premiumModifierCount - 1
@@ -48,15 +48,15 @@ if (isset($premiumModifierConfig) && $premiumModifierConfig instanceof Stephino_
             <div class="icon"></div>
             <span>
                 <?php if (isset($premiuModifierRemaining) && isset($premiumModifierDuration)):?>
-                    <?php echo esc_html__('Remaining', 'stephino-rpg');?>:
+                    <?php echo esc_html__('Remaining', 'wp-rpg');?>:
                     <span 
                         class="font-weight-bold"
                         data-effect="countdownTime" 
                         data-effect-args="<?php echo ($premiuModifierRemaining . ',' . $premiumModifierDuration);?>">
                     </span>
                 <?php else:?>
-                    <?php echo esc_html__('Duration', 'stephino-rpg');?>: <b><?php echo $premiumModifierCount * $premiumModifierConfig->getDuration();?></b>
-                    <?php echo esc_html(_n('hour', 'hours', $premiumModifierCount * $premiumModifierConfig->getDuration(), 'stephino-rpg'));?>
+                    <?php echo esc_html__('Duration', 'wp-rpg');?>: <b><?php echo $premiumModifierCount * $premiumModifierConfig->getDuration();?></b>
+                    <?php echo esc_html(_n('hour', 'hours', $premiumModifierCount * $premiumModifierConfig->getDuration(), 'wp-rpg'));?>
                 <?php endif;?>
             </span>
         </div>
@@ -65,7 +65,7 @@ if (isset($premiumModifierConfig) && $premiumModifierConfig instanceof Stephino_
         <div class="col-12 justify-content-center text-center mb-4">
             <div 
                 class="item-level-uc-bar" 
-                title="<?php echo esc_attr__('Premium modifier expiration time', 'stephino-rpg');?>" 
+                title="<?php echo esc_attr__('Premium modifier expiration time', 'wp-rpg');?>"
                 data-effect="countdownBar" 
                 data-effect-args="<?php echo ($premiuModifierRemaining . ',' . $premiumModifierDuration);?>">
             </div>

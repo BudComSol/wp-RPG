@@ -13,6 +13,6 @@
 ?>
 <div class="row justify-content-center">
     <div class="col-12">
-        <?php echo esc_html__('This message was corrupted', 'stephino-rpg');?>
+        <?php echo esc_html__('This message was corrupted', 'wp-rpg');?>
     </div>
 </div>

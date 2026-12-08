@@ -75,7 +75,7 @@
                                         data-html="true"
                                         title="<?php 
                                             echo esc_attr(sprintf(
-                                                __('%s of %s total storage', 'stephino-rpg'), 
+                                                __('%s of %s total storage', 'wp-rpg'),
                                                 '<b>' . number_format($resInfoValue) . '</b>',
                                                 '<b>' . number_format($resInfoMax) . '</b>'
                                             ));
@@ -114,7 +114,7 @@
                                                 <?php if (null !== $bdSatValue[2]):?>
                                                     <ul>
                                                         <li><b title="<?php echo number_format($bdSatValue[0]);?>"><?php echo Stephino_Rpg_Utils_Lingo::isuFormat($bdSatValue[0]);?></b> /h</li>
-                                                        <li><?php echo esc_html__('from', 'stephino-rpg');?>
+                                                        <li><?php echo esc_html__('from', 'wp-rpg');?>
                                                             <?php switch($bdSatConfigKey): case Stephino_Rpg_Config_Buildings::KEY:?>
                                                                 <b><?php echo round($bdSatValue[2] * 100, 0);?></b>% 
                                                                 <?php
@@ -122,13 +122,13 @@
                                                                     echo (
                                                                         null !== $bdSatConfig && $bdSatConfig->isMainBuilding() && !$bdSatConfig->getUseWorkers() 
                                                                             ? Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true) 
-                                                                            : esc_html__('workforce', 'stephino-rpg')
+                                                                            : esc_html__('workforce', 'wp-rpg')
                                                                     );
                                                                 ?>
                                                             <?php break; 
                                                                 case Stephino_Rpg_Config_Units::KEY: 
                                                                 case Stephino_Rpg_Config_Ships::KEY: ?>
-                                                                <b><?php echo round($bdSatValue[2], 0);?></b> <?php echo esc_html(_n('entity', 'entities', $bdSatValue[2], 'stephino-rpg'));?>
+                                                                <b><?php echo round($bdSatValue[2], 0);?></b> <?php echo esc_html(_n('entity', 'entities', $bdSatValue[2], 'wp-rpg'));?>
                                                             <?php break; endswitch;?>
                                                         </li>
                                                         <?php 
@@ -144,7 +144,7 @@
                                                                 <span 
                                                                     data-effect="help"
                                                                     data-effect-args="<?php echo $abundanceConfigKey;?>,<?php echo $abundaceConfigId;?>">
-                                                                    <b><?php echo esc_html__('abundance', 'stephino-rpg');?></b>
+                                                                    <b><?php echo esc_html__('abundance', 'wp-rpg');?></b>
                                                                 </span>
                                                             </li>
                                                         <?php endif;?>
@@ -167,7 +167,7 @@
                                                                 <span 
                                                                     data-effect="help"
                                                                     data-effect-args="<?php echo $abundanceConfigKey;?>,<?php echo $abundaceConfigId;?>">
-                                                                    <b><?php echo esc_html__('abundance', 'stephino-rpg');?></b>
+                                                                    <b><?php echo esc_html__('abundance', 'wp-rpg');?></b>
                                                                 </span>
                                                             </li>
                                                         </ul>
@@ -180,7 +180,7 @@
                                     <?php endif;?>
                                 </ul>
                                 <div class="col-12 text-center">
-                                    <span><?php echo esc_html__('TOTAL', 'stephino-rpg');?>: 
+                                    <span><?php echo esc_html__('TOTAL', 'wp-rpg');?>:
                                         <b
                                             title="<?php echo number_format($metricTotal);?>"
                                             <?php if ($metricTotal <= 0):?>
@@ -198,7 +198,7 @@
                                             class="btn btn-default w-100" 
                                             data-click="dialog" 
                                             data-click-args="dialogPremiumPackageList">
-                                            <span><?php echo esc_html__('Buy', 'stephino-rpg');?> <b><?php echo $resInfoName;?></b></span>
+                                            <span><?php echo esc_html__('Buy', 'wp-rpg');?> <b><?php echo $resInfoName;?></b></span>
                                         </button>
                                     </div>
                                 <?php 
@@ -217,7 +217,7 @@
                                             class="btn btn-default w-100" 
                                             data-click="dialog" 
                                             data-click-args="dialogUserTrade,<?php echo $resKey;?>">
-                                            <span><?php echo esc_html__('Buy', 'stephino-rpg');?> <b><?php echo $resInfoName;?></b></span>
+                                            <span><?php echo esc_html__('Buy', 'wp-rpg');?> <b><?php echo $resInfoName;?></b></span>
                                         </button>
                                     </div>
                                 <?php endif; break; default:?>
@@ -227,7 +227,7 @@
                                                 class="btn btn-warning w-100 mb-3" 
                                                 data-click="buildingViewDialog" 
                                                 data-click-args="<?php echo Stephino_Rpg_Config::get()->core()->getMainBuilding()->getId();?>">
-                                                <span><?php echo esc_html__('Upgrade', 'stephino-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getMetricStorageName(true);?></b></span>
+                                                <span><?php echo esc_html__('Upgrade', 'wp-rpg');?> <b><?php echo Stephino_Rpg_Config::get()->core()->getMetricStorageName(true);?></b></span>
                                             </button>
                                         </div>
                                     <?php endif;?>
@@ -237,7 +237,7 @@
                                                 class="btn btn-default w-100" 
                                                 data-click="buildingTradeDialog" 
                                                 data-click-args="<?php echo $tradingBuilding->getId();?>">
-                                                <span><?php echo esc_html__('Trade', 'stephino-rpg');?> <b><?php echo $resInfoName;?></b></span>
+                                                <span><?php echo esc_html__('Trade', 'wp-rpg');?> <b><?php echo $resInfoName;?></b></span>
                                             </button>
                                         </div>
                                     <?php endif; ?>
@@ -254,7 +254,7 @@
                             class="btn btn-default float-right" 
                             data-click="navigate" 
                             data-click-args="city,<?php echo $cityId;?>">
-                            <span><?php echo esc_html__('Visit', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('Visit', 'wp-rpg');?></span>
                         </button>
                     </div>
                 </div>

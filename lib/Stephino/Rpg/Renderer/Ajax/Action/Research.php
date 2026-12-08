@@ -42,7 +42,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Research extends Stephino_Rpg_Renderer_A
         if (null === $researchFieldConfig = Stephino_Rpg_Config::get()->researchFields()->getById($researchFieldConfigId)) {
             throw new Exception(
                 sprintf(
-                    __('Invalid ID (%s)', 'stephino-rpg'),
+                    __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                 )
             );
@@ -52,7 +52,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Research extends Stephino_Rpg_Renderer_A
         if (null === $researchFieldConfig->getResearchArea()) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                 )
             );
@@ -72,12 +72,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_Research extends Stephino_Rpg_Renderer_A
         // Queue action
         if ($researchFieldQueue) {
             if (isset($researchQueue[$researchFieldConfigId])) {
-                throw new Exception(__('Research in progress', 'stephino-rpg'));
+                throw new Exception(__('Research in progress', 'wp-rpg'));
             }
         
             // Validate cost
             if (count($researchAffordList[$researchFieldConfigId]) && min($researchAffordList[$researchFieldConfigId]) < 1) {
-                throw new Exception(__('Not enough resources', 'stephino-rpg'));
+                throw new Exception(__('Not enough resources', 'wp-rpg'));
             }
 
             // Validate Research Area requirements, throwing an Exception on error
@@ -102,7 +102,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Research extends Stephino_Rpg_Renderer_A
 
                 // Max level reached
                 if (isset($researchFieldData[$researchFieldConfigId]) && $researchFieldData[$researchFieldConfigId][Stephino_Rpg_Db_Table_ResearchFields::COL_RESEARCH_FIELD_LEVEL] >= $researchFieldMaxLevel) {
-                    throw new Exception(__('Research maximum reached', 'stephino-rpg'));
+                    throw new Exception(__('Research maximum reached', 'wp-rpg'));
                 }
             }
         
@@ -130,7 +130,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Research extends Stephino_Rpg_Renderer_A
             if (!isset($researchQueue[$researchFieldConfigId])) {
                 throw new Exception(
                     sprintf(
-                        __('Not found (%s)', 'stephino-rpg'),
+                        __('Not found (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                     )
                 );

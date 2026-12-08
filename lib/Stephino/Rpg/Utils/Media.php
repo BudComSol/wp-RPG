@@ -292,7 +292,7 @@ class Stephino_Rpg_Utils_Media {
         return Stephino_Rpg::PLUGIN_VERSION . '/' . $hash . (
             Stephino_Rpg::get()->isPro() 
                 ? ('PRO' . ($includeProVersion ? '-' . Stephino_Rpg_Pro::PLUGIN_VERSION : '')) 
-                : __('Free', 'stephino-rpg')
+                : __('Free', 'wp-rpg')
         );
     }
     

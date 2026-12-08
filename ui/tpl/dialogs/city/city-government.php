@@ -51,7 +51,7 @@ foreach (Stephino_Rpg_Config::get()->governments()->getAll() as $governmentConfi
                 <?php if (strlen($governmentConfig->getDescription())):?>
                     <?php echo Stephino_Rpg_Utils_Lingo::markdown($governmentConfig->getDescription());?>
                 <?php else:?>
-                    <i class="w-100 text-center"><?php echo esc_html__('no details available', 'stephino-rpg');?></i>
+                    <i class="w-100 text-center"><?php echo esc_html__('no details available', 'wp-rpg');?></i>
                 <?php endif;?>
             </div>
         </div>
@@ -68,7 +68,7 @@ foreach (Stephino_Rpg_Config::get()->governments()->getAll() as $governmentConfi
                     </span>
                     <?php if ($governmentConfig->getId() == $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_GOVERNMENT_CONFIG_ID]):?>
                         <span class="label">
-                            <span><?php echo esc_html__('In power', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('In power', 'wp-rpg');?></span>
                         </span>
                     <?php endif;?>
                 </div>
@@ -80,7 +80,7 @@ foreach (Stephino_Rpg_Config::get()->governments()->getAll() as $governmentConfi
                             Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_PRODUCTION
                         );
                         if ($governmentConfig->getId() != $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_GOVERNMENT_CONFIG_ID]) {
-                            $costTitle = esc_html__('Coup costs', 'stephino-rpg');
+                            $costTitle = esc_html__('Coup costs', 'wp-rpg');
                             require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
                                 Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_COSTS
                             );
@@ -103,7 +103,7 @@ foreach (Stephino_Rpg_Config::get()->governments()->getAll() as $governmentConfi
                     data-click-args="<?php echo $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID];?>,<?php echo $governmentConfig->getId();?>">
                     <span><?php
                         echo sprintf(
-                            esc_html__('Institute %s', 'stephino-rpg'),
+                            esc_html__('Institute %s', 'wp-rpg'),
                             '<b>' . $governmentConfig->getName(true) . '</b>'
                         );
                     ?></span>

@@ -37,7 +37,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
         
         // Invalid password
         if (strlen($newPassword) < 6) {
-            throw new Exception(__('Passwords must be at least 6 characters long', 'stephino-rpg'));
+            throw new Exception(__('Passwords must be at least 6 characters long', 'wp-rpg'));
         }
 
         // Get the current user
@@ -45,7 +45,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
 
         // Invalid user
         if (0 == $currentUser->ID) {
-            throw new Exception(__('You are logged out', 'stephino-rpg'));
+            throw new Exception(__('You are logged out', 'wp-rpg'));
         }
 
         // Change password
@@ -57,7 +57,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
         do_action('wp_login', $currentUser->user_login, $currentUser);
         
         // Inform the user
-        return __('Password updated successfully', 'stephino-rpg');
+        return __('Password updated successfully', 'wp-rpg');
     }
     
     /**
@@ -71,17 +71,17 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
     public static function ajaxLanguage($data) {
         // Logged out
         if (0 == $wpUserId = get_current_user_id()) {
-            throw new Exception(__('You are logged out', 'stephino-rpg'));
+            throw new Exception(__('You are logged out', 'wp-rpg'));
         }
         
         // Sanitize the language
         if (!strlen($lang = isset($data[self::REQUEST_LANGUAGE]) ? trim($data[self::REQUEST_LANGUAGE]) : '')) {
-            throw new Exception(__('Language missing', 'stephino-rpg'));
+            throw new Exception(__('Language missing', 'wp-rpg'));
         }
         
         // Validate it
         if (!in_array($lang, array_keys(Stephino_Rpg_Utils_Lingo::getLanguages()))) {
-            throw new Exception(__('Language not defined', 'stephino-rpg'));
+            throw new Exception(__('Language not defined', 'wp-rpg'));
         }
         
         // Could be called from Admin before game init and the user cache is not available
@@ -114,19 +114,19 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
     public static function ajaxUpdate($data) {
         // Logged out
         if (0 == $wpUserId = get_current_user_id()) {
-            throw new Exception(__('You are logged out', 'stephino-rpg'));
+            throw new Exception(__('You are logged out', 'wp-rpg'));
         }
         
         // Sanitize the key
         $dataKey = isset($data[self::REQUEST_KEY]) ? trim($data[self::REQUEST_KEY]) : null;
         if (null === $dataKey || !strlen($dataKey)) {
-            throw new Exception(__('Setting key missing', 'stephino-rpg'));
+            throw new Exception(__('Setting key missing', 'wp-rpg'));
         }
         
         // Sanitize the value
         $dataValue = isset($data[self::REQUEST_VALUE]) ? trim($data[self::REQUEST_VALUE]) : null;
         if (null === $dataValue) {
-            throw new Exception(__('Setting value missing', 'stephino-rpg'));
+            throw new Exception(__('Setting value missing', 'wp-rpg'));
         }
 
         // Prepare the result
@@ -140,7 +140,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
                 
                 // The user nick-name is mandatory
                 if (Stephino_Rpg_WordPress::USER_META_NICKNAME === $dataKey && !strlen($dataValue)) {
-                    throw new Exception(__('Nickname is mandatory', 'stephino-rpg'));
+                    throw new Exception(__('Nickname is mandatory', 'wp-rpg'));
                 }
                 
                 // Validate the length
@@ -148,8 +148,8 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
                     ? Stephino_Rpg_Db_Model_Users::MAX_LENGTH_NAME : Stephino_Rpg_Db_Model_Users::MAX_LENGTH_BIO)) {
                     throw new Exception(
                         Stephino_Rpg_WordPress::USER_META_NICKNAME === $dataKey 
-                            ? __('Nickname is too long', 'stephino-rpg')
-                            : __('Biography is too long', 'stephino-rpg')
+                            ? __('Nickname is too long', 'wp-rpg')
+                            : __('Biography is too long', 'wp-rpg')
                     );
                 }
                 
@@ -169,7 +169,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
                 
                 // Range check
                 if ($dataValue < 0 || $dataValue > 100) {
-                    throw new Exception(__('Invalid volume specified. Expected [0, 100]', 'stephino-rpg'));
+                    throw new Exception(__('Invalid volume specified. Expected [0, 100]', 'wp-rpg'));
                 }
                 
                 // Update the user settings
@@ -180,7 +180,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
         
         // Unknown key
         if (null === $result) {
-            throw new Exception(__('Unknown setting', 'stephino-rpg'));
+            throw new Exception(__('Unknown setting', 'wp-rpg'));
         }
         
         return Stephino_Rpg_Renderer_Ajax::wrap($dataValue);
@@ -197,12 +197,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
     public static function ajaxConsole($data) {
         // Logged out
         if (0 == get_current_user_id()) {
-            throw new Exception(__('You are logged out', 'stephino-rpg'));
+            throw new Exception(__('You are logged out', 'wp-rpg'));
         }
         
         // Not allowed
         if (!Stephino_Rpg::get()->isDemo() && !Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_CLI)) {
-            throw new Exception(__('Insufficient privileges', 'stephino-rpg'));
+            throw new Exception(__('Insufficient privileges', 'wp-rpg'));
         }
         
         // Allowed methods for non-admins
@@ -210,7 +210,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
         
         // Console not enabled
         if (!Stephino_Rpg_Config::get()->core()->getConsoleEnabled()) {
-            throw new Exception(__('Console not enabled from Game Mechanics', 'stephino-rpg'));
+            throw new Exception(__('Console not enabled from Game Mechanics', 'wp-rpg'));
         }
         
         // Sanitize the key
@@ -218,7 +218,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
         
         // Invalid command
         if (!strlen($dataCommand)) {
-            throw new Exception(__('No command given', 'stephino-rpg'));
+            throw new Exception(__('No command given', 'wp-rpg'));
         }
         
         // Prepare the string placeholders
@@ -260,7 +260,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
 
         // Count the arguments
         if (!count($methodArguments)) {
-            throw new Exception(__('Invalid number of arguments', 'stephino-rpg'));
+            throw new Exception(__('Invalid number of arguments', 'wp-rpg'));
         }
         
         // Help menu
@@ -274,7 +274,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
         
         // Help mode for players
         if (Stephino_Rpg::get()->isDemo() && !Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_CLI) && !preg_match($allowedMethodsRegex, $methodArguments[0])) {
-            echo '<span class="badge badge-info">(DEMO) ' . esc_html__('Commands are read-only for non-admins', 'stephino-rpg') . '</span><br/>';
+            echo '<span class="badge badge-info">(DEMO) ' . esc_html__('Commands are read-only for non-admins', 'wp-rpg') . '</span><br/>';
             array_unshift($methodArguments, 'help');
         }
         
@@ -350,7 +350,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
             // Show the suggestions
             throw new Exception(
                 sprintf(
-                    __('Command not found, try %s', 'stephino-rpg'),
+                    __('Command not found, try %s', 'wp-rpg'),
                     count($suggestionList) ? implode(' or ', $suggestionList) : '`help`'
                 )
             );

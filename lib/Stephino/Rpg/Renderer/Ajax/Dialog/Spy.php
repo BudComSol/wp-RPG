@@ -30,7 +30,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Spy extends Stephino_Rpg_Renderer_Ajax_D
         
         // Get the destination city information
         if (null === $destinationCityInfo = Stephino_Rpg_Db::get()->tableCities()->getById($destinationCityId)) {
-            throw new Exception(__('Destination does not exist', 'stephino-rpg'));
+            throw new Exception(__('Destination does not exist', 'wp-rpg'));
         }
         
         // Prepare the spies list; nothing to exclude
@@ -47,7 +47,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Spy extends Stephino_Rpg_Renderer_Ajax_D
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Send a spy', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Send a spy', 'wp-rpg'),
             )
         );
     }

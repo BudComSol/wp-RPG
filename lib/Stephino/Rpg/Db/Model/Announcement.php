@@ -77,12 +77,13 @@ class Stephino_Rpg_Db_Model_Announcement extends Stephino_Rpg_Db_Model {
     public function set($annTitle, $annContent, $annDays) {
         // Sanitize and validate title
         if (!strlen($annTitle = Stephino_Rpg_Utils_Lingo::cleanup($annTitle))) {
-            throw new Exception(__('Announcement title is mandatory', 'stephino-rpg'));
+            throw new Exception(__('Announcement title is mandatory', 'wp-rpg'));
         }
         if (strlen($annTitle) > self::MAX_LENGTH_TITLE) {
             throw new Exception(
                 sprintf(
-                    __('Maximum title length is %d characters', 'stephino-rpg'),
+                    /* translators: %d: Maximum announcement title length in characters. */
+                    __('Maximum title length is %d characters', 'wp-rpg'),
                     self::MAX_LENGTH_TITLE
                 )
             );
@@ -90,12 +91,13 @@ class Stephino_Rpg_Db_Model_Announcement extends Stephino_Rpg_Db_Model {
         
         // Sanitize and validate content
         if (!strlen($annContent = Stephino_Rpg_Utils_Lingo::cleanup($annContent))) {
-            throw new Exception(__('Announcement content is mandatory', 'stephino-rpg'));
+            throw new Exception(__('Announcement content is mandatory', 'wp-rpg'));
         }
         if (strlen($annContent) > self::MAX_LENGTH_CONTENT) {
             throw new Exception(
                 sprintf(
-                    __('Maximum content length is %d characters', 'stephino-rpg'),
+                    /* translators: %d: Maximum announcement content length in characters. */
+                    __('Maximum content length is %d characters', 'wp-rpg'),
                     self::MAX_LENGTH_TITLE
                 )
             );
@@ -106,7 +108,8 @@ class Stephino_Rpg_Db_Model_Announcement extends Stephino_Rpg_Db_Model {
         if ($annDays < 1 || $annDays > self::MAX_DAYS) {
             throw new Exception(
                 sprintf(
-                    __('Announcements last between 1 and %d days', 'stephino-rpg'),
+                    /* translators: %d: Maximum announcement duration in days. */
+                    __('Announcements last between 1 and %d days', 'wp-rpg'),
                     self::MAX_LENGTH_TITLE
                 )
             );

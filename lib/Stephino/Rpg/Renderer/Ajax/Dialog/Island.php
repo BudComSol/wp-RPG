@@ -80,7 +80,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Island extends Stephino_Rpg_Renderer_Aja
         
         // Data not retrieved from time-lapse
         if (!isset($islandData[Stephino_Rpg_Db_Table_Users::COL_ID])) {
-            throw new Exception(__('Upgrade not allowed', 'stephino-rpg'));
+            throw new Exception(__('Upgrade not allowed', 'wp-rpg'));
         }
         
         // Show the dialog
@@ -88,7 +88,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Island extends Stephino_Rpg_Renderer_Aja
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Upgrade', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Upgrade', 'wp-rpg'),
             )
         );
     }
@@ -119,7 +119,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Island extends Stephino_Rpg_Renderer_Aja
         
         // Get the city index
         if (null === $cityIndex = Stephino_Rpg_Db::get()->modelIslands()->getCityIndex($islandConfig, $islandSlot)) {
-            throw new Exception(__('Invalid lot', 'stephino-rpg'));
+            throw new Exception(__('Invalid lot', 'wp-rpg'));
         }
         
         // This slot was occupied
@@ -141,7 +141,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Island extends Stephino_Rpg_Renderer_Aja
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Vacant slot', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Vacant slot', 'wp-rpg'),
             )
         );
     }
@@ -170,7 +170,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Island extends Stephino_Rpg_Renderer_Aja
         
         // Get the city index
         if (null === $cityIndex = Stephino_Rpg_Db::get()->modelIslands()->getCityIndex($islandConfig, $islandSlot)) {
-            throw new Exception(__('Invalid slot', 'stephino-rpg'));
+            throw new Exception(__('Invalid slot', 'wp-rpg'));
         }
         
         // This slot was occupied
@@ -198,7 +198,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Island extends Stephino_Rpg_Renderer_Aja
         
         return Stephino_Rpg_Renderer_Ajax::wrap(
             array(
-                self::RESULT_TITLE => __('Colonize', 'stephino-rpg'),
+                self::RESULT_TITLE => __('Colonize', 'wp-rpg'),
             )
         );
     }

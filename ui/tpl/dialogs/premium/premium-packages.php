@@ -38,7 +38,7 @@
                         <?php if (strlen($premiumPackageConfig->getDescription())):?>
                             <?php echo Stephino_Rpg_Utils_Lingo::markdown($premiumPackageConfig->getDescription());?>
                         <?php else:?>
-                            <i class="w-100 text-center"><?php echo esc_html__('no information', 'stephino-rpg');?></i>
+                            <i class="w-100 text-center"><?php echo esc_html__('no information', 'wp-rpg');?></i>
                         <?php endif;?>
                     </div>
                 </div>
@@ -65,7 +65,7 @@
                     </div>
                 <?php endif;?>
                 <?php if ($premiumPackageConfig->getCostGold() && $premiumPackageConfig->getCostResearch()):?>
-                    <div class="col-12 text-center">&dash; <?php echo esc_html__('OR', 'stephino-rpg');?> &dash;</div>
+                    <div class="col-12 text-center">&dash; <?php echo esc_html__('OR', 'wp-rpg');?> &dash;</div>
                 <?php endif;?>
                 <?php if ($premiumPackageConfig->getCostResearch()):?>
                     <div class="col-12">
@@ -93,7 +93,7 @@
                     && ($premiumPackageConfig->getCostGold() || $premiumPackageConfig->getCostResearch()) 
                     && $premiumPackageConfig->getCostFiat() 
                     && null !== Stephino_Rpg_Config::get()->core()->getPayPalClientId()):?>
-                    <div class="col-12 text-center">&dash; <?php echo esc_html__('OR', 'stephino-rpg');?> &dash;</div>
+                    <div class="col-12 text-center">&dash; <?php echo esc_html__('OR', 'wp-rpg');?> &dash;</div>
                 <?php endif;?>
                 <?php if (Stephino_Rpg::get()->isPro() && $premiumPackageConfig->getCostFiat() && null !== Stephino_Rpg_Config::get()->core()->getPayPalClientId()):?>
                     <div class="col-12">
@@ -113,7 +113,7 @@
                 <?php if (!$premiumPackageConfig->getCostGold() 
                     && !$premiumPackageConfig->getCostResearch() 
                     && (!$premiumPackageConfig->getCostFiat() || null === Stephino_Rpg_Config::get()->core()->getPayPalClientId())):?>
-                    <div class="col-12 text-center"><i><?php echo esc_html__('Coming soon...', 'stephino-rpg');?></i></div>
+                    <div class="col-12 text-center"><i><?php echo esc_html__('Coming soon...', 'wp-rpg');?></i></div>
                 <?php endif;?>
             </div>
         <?php endforeach; ?>

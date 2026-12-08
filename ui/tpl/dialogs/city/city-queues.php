@@ -22,7 +22,7 @@ foreach ($queueData as $queueType => $queueRows):
                 <?php switch ($queueType): case Stephino_Rpg_Db_Model_Buildings::NAME: ?>
                     <?php echo Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true);?>:
                 <?php break; case Stephino_Rpg_Db_Model_Entities::NAME: ?>
-                    <?php echo esc_html__('Entities', 'stephino-rpg');?>:
+                    <?php echo esc_html__('Entities', 'wp-rpg');?>:
                 <?php break; case Stephino_Rpg_Db_Model_ResearchFields::NAME: ?>
                     <?php echo Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true);?>:
                 <?php break; endswitch;?>
@@ -139,7 +139,7 @@ foreach ($queueData as $queueType => $queueRows):
                                         ?>
                                             &plus;<b><?php echo $entityDelta;?></b>
                                         <?php break; default:?>
-                                            &#x25B2; <?php echo esc_html__('Level', 'stephino-rpg');?> <b><?php echo $entityDelta;?></b>
+                                            &#x25B2; <?php echo esc_html__('Level', 'wp-rpg');?> <b><?php echo $entityDelta;?></b>
                                         <?php break; endswitch;?>
                                     </span>
                                 </span>
@@ -162,7 +162,7 @@ foreach ($queueData as $queueType => $queueRows):
                         </h6>
                         <div 
                             class="item-level-uc-bar" 
-                            title="<?php echo esc_attr__('Progress', 'stephino-rpg');?>" 
+                            title="<?php echo esc_attr__('Progress', 'wp-rpg');?>"
                             data-effect="countdownBar" 
                             data-effect-args="<?php echo ($queueLeft . ',' . $queueTotal);?>">
                         </div>
@@ -171,21 +171,21 @@ foreach ($queueData as $queueType => $queueRows):
                                 class="btn btn-default w-100" 
                                 data-click="buildingUpgradeCancelDialog"
                                 data-click-args="<?php echo $entityConfig->getId();?>">
-                                <span><b><?php echo esc_html__('Stop', 'stephino-rpg');?></b></span>
+                                <span><b><?php echo esc_html__('Stop', 'wp-rpg');?></b></span>
                             </button>
                         <?php break; case Stephino_Rpg_Db_Table_Queues::ITEM_TYPE_UNIT: case Stephino_Rpg_Db_Table_Queues::ITEM_TYPE_SHIP:?>
                             <button 
                                 class="btn btn-default w-100"
                                 data-click="entityDialog" 
                                 data-click-args="<?php echo $entityConfig->keyCollection();?>,<?php echo $entityConfig->getId();?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Entity::QUEUE_ACTION_DEQUEUE;?>">
-                                <span><b><?php echo esc_html__('Cancel', 'stephino-rpg');?></b></span>
+                                <span><b><?php echo esc_html__('Cancel', 'wp-rpg');?></b></span>
                             </button>
                         <?php break; case Stephino_Rpg_Db_Table_Queues::ITEM_TYPE_RESEARCH: ?>
                             <button 
                                 class="btn btn-warning w-100" 
                                 data-click="researchFieldQueue" 
                                 data-click-args="<?php echo $entityConfig->getId();?>,0">
-                                <span><b><?php echo esc_html__('Cancel', 'stephino-rpg');?></b></span>
+                                <span><b><?php echo esc_html__('Cancel', 'wp-rpg');?></b></span>
                             </button>
                         <?php break; endswitch;?>
                     </div>
@@ -193,7 +193,7 @@ foreach ($queueData as $queueType => $queueRows):
             <?php endforeach;?>
         <?php else:?>
             <div class="col-12 text-center">
-                <?php echo esc_html__('The queue is empty', 'stephino-rpg');?>
+                <?php echo esc_html__('The queue is empty', 'wp-rpg');?>
             </div>
         <?php endif;?>
     </div>

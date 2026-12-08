@@ -49,7 +49,7 @@ if (!is_array($userRatings)) {
         <meta name="copyright" content="(c) 2021, Stephino" />
         <meta name="generator" content="<?php echo Stephino_Rpg::PLUGIN_SLUG;?>" />
         <meta name="version" content="<?php echo Stephino_Rpg::PLUGIN_VERSION;?>" />
-        <meta name="description" content="<?php echo esc_html__('The first-ever RPG developed for WordPress', 'stephino-rpg');?>" />
+        <meta name="description" content="<?php echo esc_html__('The first-ever RPG developed for WordPress', 'wp-rpg');?>" />
     </head>
     <body oncontextmenu="return false;" data-id="<?php echo $gameId;?>" data-version="<?php echo $gameVersion;?>" data-plugin-version="<?php echo Stephino_Rpg::PLUGIN_VERSION;?>">
         <div class="panel">
@@ -63,26 +63,26 @@ if (!is_array($userRatings)) {
         <div data-btn="d"></div>
         <div id="stephino-rpg-ptf">
             <div class="not-found">
-                <?php echo esc_html__('Game not found', 'stephino-rpg');?>
+                <?php echo esc_html__('Game not found', 'wp-rpg');?>
             </div>
         </div>
         <div data-role="info"></div>
         <div class="framed active row" data-role="ptf-popup">
             <span class="col-12">
                 <span class="success">
-                    <h4><?php echo esc_html__('Congratulations!', 'stephino-rpg');?></h4>
+                    <h4><?php echo esc_html__('Congratulations!', 'wp-rpg');?></h4>
                     <div class="ptf-reward text-center mb-2 d-none">
                         <span class="res res-<?php echo Stephino_Rpg_Renderer_Ajax::RESULT_RES_GEM;?>">
                         <div class="icon"></div>
                             <span>
-                                <?php echo esc_html__('You have earned', 'stephino-rpg');?> <span class="value"></span> 
+                                <?php echo esc_html__('You have earned', 'wp-rpg');?> <span class="value"></span>
                                 <b><?php echo Stephino_Rpg_Config::get()->core()->getResourceGemName(true);?></b>
                             </span>
                         </span>
                     </div>
                 </span>
                 <span class="failure">
-                    <h4><?php echo esc_html__('Game over', 'stephino-rpg');?></h4>
+                    <h4><?php echo esc_html__('Game over', 'wp-rpg');?></h4>
                 </span>
             </span>
             <div class="col-12">
@@ -97,13 +97,13 @@ if (!is_array($userRatings)) {
             </div>
             <span class="col">
                 <button class="btn btn-info w-100" data-role="ptf-refresh">
-                    <span><?php echo esc_html__('Play again', 'stephino-rpg');?></span>
+                    <span><?php echo esc_html__('Play again', 'wp-rpg');?></span>
                 </button>
             </span>
             <?php if (null !== $nextGameId):?>
                 <span class="col">
                     <button class="btn btn-warning w-100" data-role="ptf-next" data-id="<?php echo $nextGameId;?>">
-                        <span><?php echo esc_html__('Next game', 'stephino-rpg');?></span>
+                        <span><?php echo esc_html__('Next game', 'wp-rpg');?></span>
                     </button>
                 </span>
             <?php endif;?>

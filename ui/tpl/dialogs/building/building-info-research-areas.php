@@ -68,7 +68,7 @@
                         <?php if (strlen($researchAreaConfig->getDescription())):?>
                             <?php echo Stephino_Rpg_Utils_Lingo::markdown($researchAreaConfig->getDescription());?>
                         <?php else:?>
-                            <i class="w-100 text-center"><?php echo esc_html__('no details available', 'stephino-rpg');?></i>
+                            <i class="w-100 text-center"><?php echo esc_html__('no details available', 'wp-rpg');?></i>
                         <?php endif;?>
                     </div>
                     <?php 
@@ -83,7 +83,7 @@
                             class="btn btn-default w-100" 
                             data-click="researchAreaInfo" 
                             data-click-args="<?php echo $researchAreaConfig->getId();?>">
-                            <span><?php echo esc_html__('Explore', 'stephino-rpg');?> <b><?php echo $researchAreaConfig->getName(true);?></b></span>
+                            <span><?php echo esc_html__('Explore', 'wp-rpg');?> <b><?php echo $researchAreaConfig->getName(true);?></b></span>
                         </button>
                     </div>
                 <?php endif;?>

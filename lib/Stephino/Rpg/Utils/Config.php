@@ -376,7 +376,7 @@ class Stephino_Rpg_Utils_Config {
                 if (!$configSetItem->getLevelsEnabled() && $configSetLevel > 1) {
                     throw new Exception(
                         sprintf(
-                            __('Requirements: %s does not allow multiple upgrades', 'stephino-rpg'),
+                            __('Requirements: %s does not allow multiple upgrades', 'wp-rpg'),
                             '<b>' . (null === $configSetItem->getName() ? $nodeKey : $configSetItem->getName()) . '</b>'
                         )
                     );
@@ -406,7 +406,7 @@ class Stephino_Rpg_Utils_Config {
                 // Stop here
                 throw new Exception(
                     sprintf(
-                        __('Requirements: infinite recursion on %s', 'stephino-rpg'),
+                        __('Requirements: infinite recursion on %s', 'wp-rpg'),
                         '[<b>' . implode(' › ', $infiniteLoop) . '</b>]'
                     )
                 );
@@ -475,7 +475,7 @@ class Stephino_Rpg_Utils_Config {
         
         // No starting point
         if (!count($unlockLevels)) {
-            throw new Exception(__('Requirements: all models are unreachable', 'stephino-rpg'));
+            throw new Exception(__('Requirements: all models are unreachable', 'wp-rpg'));
         }
         
         // Prepare the unlock stages
@@ -587,7 +587,7 @@ class Stephino_Rpg_Utils_Config {
             // Inform the user
             throw new Exception(
                 sprintf(
-                    __('Requirements: %s are unreachable', 'stephino-rpg'),
+                    __('Requirements: %s are unreachable', 'wp-rpg'),
                     '<b>' . implode(', ', $unreachableItems) . '</b>'
                 )
             );

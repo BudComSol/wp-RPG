@@ -75,17 +75,17 @@ class Stephino_Rpg_Renderer {
             
             // Invalid method
             if (!strlen($callMethod)) {
-                throw new Exception(__('Invalid method specified', 'stephino-rpg'));
+                throw new Exception(__('Invalid method specified', 'wp-rpg'));
             }
             
             // Only authenticated users are allowed; CSS and JS outputs are available after logout to prevent a layout crash
             if (!is_user_logged_in() && !in_array(strtolower($callMethod), Stephino_Rpg_Renderer_Ajax::PUBLIC_CONTROLLERS)) {
-                throw new Exception(__('You have logged out. Please refresh and try again', 'stephino-rpg'));
+                throw new Exception(__('You have logged out. Please refresh and try again', 'wp-rpg'));
             }
             
             // Admin method?
             if (preg_match('%^admin%i', $callMethod) && !Stephino_Rpg::get()->isDemo() && !Stephino_Rpg_Cache_User::get()->isGameAdmin()) {
-                throw new Exception(__('Insufficient privileges', 'stephino-rpg'));
+                throw new Exception(__('Insufficient privileges', 'wp-rpg'));
             }
             
             // Run the User-facing Cron Tasks, but only on the XHR and HTML threads
@@ -123,7 +123,7 @@ class Stephino_Rpg_Renderer {
                         }
                     }
                     
-                    throw new Exception(__('Method not implemented', 'stephino-rpg'));
+                    throw new Exception(__('Method not implemented', 'wp-rpg'));
                 } while(false);
             }
             

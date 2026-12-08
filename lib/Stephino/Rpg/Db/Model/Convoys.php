@@ -29,7 +29,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
     public function createSentryChallenge($fromUserId, $toUserId, $sentryChallenge) {
         // Validate the challenge type
         if (!in_array($sentryChallenge, array_keys($this->getDb()->modelSentries()->getColumns()))) {
-            throw new Exception(__('Invalid challenge type', 'stephino-rpg'));
+            throw new Exception(__('Invalid challenge type', 'wp-rpg'));
         }
         
         // Validate the user IDs
@@ -38,28 +38,28 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // Invalid IDs
         if (0 === $fromUserId || 0 === $toUserId || $fromUserId === $toUserId) {
-            throw new Exception(__('Invalid user ID', 'stephino-rpg'));
+            throw new Exception(__('Invalid user ID', 'wp-rpg'));
         }
         
         // Prepare the sentry info
         if (!is_array($fromUserData = $this->getDb()->tableUsers()->getById($fromUserId, true))) {
-            throw new Exception(__('Origin user not found', 'stephino-rpg'));
+            throw new Exception(__('Origin user not found', 'wp-rpg'));
         }
         
         // Sentry already in a challenge
         if (0 !== (int) $fromUserData[Stephino_Rpg_Db_Table_Users::COL_USER_SENTRY_ACTIVE]) {
-            throw new Exception(__('Challenge is in progress...', 'stephino-rpg'));
+            throw new Exception(__('Challenge is in progress...', 'wp-rpg'));
         }
         
         // Origin information
         if (!is_array($fromCities = $this->getDb()->tableCities()->getByUser($fromUserId))) {
-            throw new Exception(__('Origin not found', 'stephino-rpg'));
+            throw new Exception(__('Origin not found', 'wp-rpg'));
         }
         $challengeFromInfo = reset($fromCities);
         
         // Destination information
         if (!is_array($toCities = $this->getDb()->tableCities()->getByUser($toUserId))) {
-            throw new Exception(__('Destination not found', 'stephino-rpg'));
+            throw new Exception(__('Destination not found', 'wp-rpg'));
         }
         $challengeToInfo = reset($toCities);
         
@@ -96,7 +96,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // DB Error
         if (null === $convoyCreateResult) {
-            throw new Exception(__('Could not initiate the challenge', 'stephino-rpg'));
+            throw new Exception(__('Could not initiate the challenge', 'wp-rpg'));
         }
         
         return $convoyCreateResult[0];
@@ -117,12 +117,12 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
     public function createAttack($fromCityId, $toCityId, $convoyEntities) {
         // Origin information
         if (!is_array($fromInfo = $this->getDb()->tableCities()->getById($fromCityId))) {
-            throw new Exception(__('Origin not found', 'stephino-rpg'));
+            throw new Exception(__('Origin not found', 'wp-rpg'));
         }
         
         // Destination information
         if (!is_array($toInfo = $this->getDb()->tableCities()->getById($toCityId))) {
-            throw new Exception(__('Destination not found', 'stephino-rpg'));
+            throw new Exception(__('Destination not found', 'wp-rpg'));
         }
         
         // Prepare the entities
@@ -134,7 +134,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // Invalid entities count
         if (!count($convoyPayload)) {
-            throw new Exception(__('Your army has no troops', 'stephino-rpg'));
+            throw new Exception(__('Your army has no troops', 'wp-rpg'));
         }
         
         // Get the final travel information
@@ -160,7 +160,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // DB Error
         if (null === $convoyCreateResult) {
-            throw new Exception(__('Could not initiate the convoy', 'stephino-rpg'));
+            throw new Exception(__('Could not initiate the convoy', 'wp-rpg'));
         }
         
         // Get the sanitized data
@@ -176,7 +176,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         if (false === $this->getDb()->modelEntities()->move($troopMovements)) {
             // Cancel the convoy
             $this->getDb()->tableConvoys()->deleteById($newConvoyId);
-            throw new Exception(__('Could not update entities', 'stephino-rpg'));
+            throw new Exception(__('Could not update entities', 'wp-rpg'));
         }
         
         return $newConvoyId;
@@ -196,7 +196,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
     public function createColonizer($fromCityId, $fromEntityId, $toIslandId, $toIslandIndex, $colonizationTime) {
         // Origin information
         if (!is_array($fromInfo = $this->getDb()->tableCities()->getById($fromCityId))) {
-            throw new Exception(__('Origin not found', 'stephino-rpg'));
+            throw new Exception(__('Origin not found', 'wp-rpg'));
         }
         
         // Destination information
@@ -207,12 +207,12 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // Get the entity information
         if (null === $entityRow = $this->getDb()->tableEntities()->getById($fromEntityId)) {
-            throw new Exception(__('Colonizer entity not found', 'stephino-rpg'));
+            throw new Exception(__('Colonizer entity not found', 'wp-rpg'));
         }
         
         // Validate the city
         if ($entityRow[Stephino_Rpg_Db_Table_Entities::COL_ENTITY_CITY_ID] != $fromCityId) {
-            throw new Exception(__('Colonizer entity not present', 'stephino-rpg'));
+            throw new Exception(__('Colonizer entity not present', 'wp-rpg'));
         }
         
         /* @var $entityConfig Stephino_Rpg_Config_Unit|Stephino_Rpg_Config_Ship */
@@ -222,7 +222,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // Not a colonizer
         if (null === $entityConfig || !$entityConfig->getCivilian() || !$entityConfig->getAbilityColonize()) {
-            throw new Exception(__('This entity cannot colonize', 'stephino-rpg'));
+            throw new Exception(__('This entity cannot colonize', 'wp-rpg'));
         }
         
         // Prepare the entities
@@ -257,7 +257,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // DB Error
         if (null === $convoyCreateResult) {
-            throw new Exception(__('Could not initiate the convoy', 'stephino-rpg'));
+            throw new Exception(__('Could not initiate the convoy', 'wp-rpg'));
         }
         
         // Get the sanitized data
@@ -273,7 +273,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         if (false === $this->getDb()->modelEntities()->move($troopMovements)) {
             // Cancel the convoy
             $this->getDb()->tableConvoys()->deleteById($newConvoyId);
-            throw new Exception(__('Could not update entities', 'stephino-rpg'));
+            throw new Exception(__('Could not update entities', 'wp-rpg'));
         }
         
         return $newConvoyId;
@@ -293,27 +293,27 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
     public function createTransport($fromCityId, $toCityId, $payloadTransporters, $payloadEntities, $payloadResources) {
         // Origin information
         if (!is_array($fromInfo = $this->getDb()->tableCities()->getById($fromCityId))) {
-            throw new Exception(__('Origin not found', 'stephino-rpg'));
+            throw new Exception(__('Origin not found', 'wp-rpg'));
         }
         
         // Get the user informaiton
         if (!is_array($userInfo = $this->getDb()->tableUsers()->getById($fromInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_USER_ID]))) {
-            throw new Exception(__('Origin user not found', 'stephino-rpg'));
+            throw new Exception(__('Origin user not found', 'wp-rpg'));
         }
         
         // Destination information
         if (!is_array($toInfo = $this->getDb()->tableCities()->getById($toCityId))) {
-            throw new Exception(__('Destination not found', 'stephino-rpg'));
+            throw new Exception(__('Destination not found', 'wp-rpg'));
         }
         
         // Invalid IDs
         if ($fromCityId == $toCityId) {
-            throw new Exception(__('The origin must not be the same as the destination', 'stephino-rpg'));
+            throw new Exception(__('The origin must not be the same as the destination', 'wp-rpg'));
         }
         
         // Invalid entities count
         if (!count($payloadTransporters)) {
-            throw new Exception(__('Your convoy has no transporters', 'stephino-rpg'));
+            throw new Exception(__('Your convoy has no transporters', 'wp-rpg'));
         }
         
         // Prepare the entire entities payload (keeping the keys)
@@ -343,7 +343,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // DB Error
         if (null === $convoyCreateResult) {
-            throw new Exception(__('Could not initiate the convoy', 'stephino-rpg'));
+            throw new Exception(__('Could not initiate the convoy', 'wp-rpg'));
         }
         
         // Get the sanitized data
@@ -361,7 +361,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
             $this->getDb()->tableConvoys()->deleteById($newConvoyId);
             
             // Stop here
-            throw new Exception(__('Could not update entities', 'stephino-rpg'));
+            throw new Exception(__('Could not update entities', 'wp-rpg'));
         }
         
         return $newConvoyId;
@@ -379,22 +379,22 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
     public function createSpy($fromCityId, $fromEntityId, $toCityId) {
         // Origin information
         if (!is_array($fromInfo = $this->getDb()->tableCities()->getById($fromCityId))) {
-            throw new Exception(__('Origin not found', 'stephino-rpg'));
+            throw new Exception(__('Origin not found', 'wp-rpg'));
         }
         
         // Destination information
         if (!is_array($toInfo = $this->getDb()->tableCities()->getById($toCityId))) {
-            throw new Exception(__('Destination not found', 'stephino-rpg'));
+            throw new Exception(__('Destination not found', 'wp-rpg'));
         }
         
         // Get the entity information
         if (null === $entityRow = $this->getDb()->tableEntities()->getById($fromEntityId)) {
-            throw new Exception(__('Spy entity not found', 'stephino-rpg'));
+            throw new Exception(__('Spy entity not found', 'wp-rpg'));
         }
         
         // Validate the city
         if ($entityRow[Stephino_Rpg_Db_Table_Entities::COL_ENTITY_CITY_ID] != $fromCityId) {
-            throw new Exception(__('Spy entity not present', 'stephino-rpg'));
+            throw new Exception(__('Spy entity not present', 'wp-rpg'));
         }
         
         /* @var $entityConfig Stephino_Rpg_Config_Unit */
@@ -404,14 +404,14 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // Not a spy
         if (null === $entityConfig || !$entityConfig->getCivilian() || !$entityConfig->getAbilitySpy()) {
-            throw new Exception(__('This entity cannot spy', 'stephino-rpg'));
+            throw new Exception(__('This entity cannot spy', 'wp-rpg'));
         }
         
         // Entity cannot exist without a parent building
         if (null === $entityConfig->getBuilding()) {
             throw new Exception(
                 sprintf(
-                    __('Invalid configuration (%s)', 'stephino-rpg'),
+                    __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigUnitName()
                 )
             );
@@ -472,7 +472,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         
         // DB Error
         if (null === $convoyCreateResult) {
-            throw new Exception(__('Could not initiate the convoy', 'stephino-rpg'));
+            throw new Exception(__('Could not initiate the convoy', 'wp-rpg'));
         }
         
         // Get the sanitized data
@@ -488,7 +488,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         if (false === $this->getDb()->modelEntities()->move($troopMovements)) {
             // Cancel the convoy
             $this->getDb()->tableConvoys()->deleteById($newConvoyId);
-            throw new Exception(__('Could not update entities', 'stephino-rpg'));
+            throw new Exception(__('Could not update entities', 'wp-rpg'));
         }
         
         return $newConvoyId;
@@ -580,7 +580,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
             if (null === $islandConfig = Stephino_Rpg_Config::get()->islands()->getById($islandInfo[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_CONFIG_ID])) {
                 throw new Exception(
                     sprintf(
-                        __('Invalid configuration (%s)', 'stephino-rpg'),
+                        __('Invalid configuration (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                     )
                 );
@@ -593,7 +593,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
             if (null === $islandCitySlots) {
                 throw new Exception(
                     sprintf(
-                        __('Invalid slots configuration (%s)', 'stephino-rpg'),
+                        __('Invalid slots configuration (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigCityName()
                     )
                 );

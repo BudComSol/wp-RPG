@@ -21,12 +21,12 @@
     <div data-effect="typewriter" data-effect-args="ul ul li"><?php echo $about[1];?></div>
     <?php if (strlen(Stephino_Rpg::PLUGIN_URL_DISCORD)):?>
         <a rel="noreferrer" target="_blank" class="btn btn-info w-100" href="<?php echo esc_url(Stephino_Rpg::PLUGIN_URL_DISCORD);?>">
-            <span><?php echo esc_html__('Feedback', 'stephino-rpg');?></span>
+            <span><?php echo esc_html__('Feedback', 'wp-rpg');?></span>
         </a>
     <?php endif;?>
 </div>
 <div class="framed p-3">
-    <h4><?php echo esc_html__('Credits', 'stephino-rpg');?></h4>
+    <h4><?php echo esc_html__('Credits', 'wp-rpg');?></h4>
     <?php echo $about[0];?>
     <div data-effect="sign"></div>
 </div>

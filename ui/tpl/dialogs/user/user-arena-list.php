@@ -36,23 +36,23 @@
             </button>
             <span class="float-right">
                 <?php if ($authorId > 0):?>
-                    <?php echo esc_html__('Games by', 'stephino-rpg');?>
+                    <?php echo esc_html__('Games by', 'wp-rpg');?>
                     <span data-click="userViewProfile" data-click-args="<?php echo $authorId;?>">
                         <?php echo esc_html($authorName);?>
                     </span>
                     <button class="btn btn-info" data-click="dialog" data-click-args="dialogUserArenaList">
-                        <span><?php echo esc_html__('All games', 'stephino-rpg');?></span>
+                        <span><?php echo esc_html__('All games', 'wp-rpg');?></span>
                     </button>
                 <?php else:?>
                     <span 
                         data-effect="help"
                         data-effect-args="<?php echo Stephino_Rpg_Config_Core::KEY;?>,<?php echo Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_GAME_ARENA;?>">
-                        <?php echo esc_html__('Rules', 'stephino-rpg');?>
+                        <?php echo esc_html__('Rules', 'wp-rpg');?>
                     </span>
                     <?php if (Stephino_Rpg_Cache_User::get()->isElevated(Stephino_Rpg_Cache_User::PERM_MOD_PTFS) || Stephino_Rpg_Config::get()->core()->getPtfAuthorLimit() > 0):?>
                         <button 
                             class="btn btn-info" data-click="dialog" data-click-args="dialogUserArenaList,<?php echo $userId;?>">
-                            <span><?php echo esc_html__('My games', 'stephino-rpg');?></span>
+                            <span><?php echo esc_html__('My games', 'wp-rpg');?></span>
                         </button>
                     <?php endif;?>
                 <?php endif;?>
@@ -72,7 +72,7 @@
             <div class="col-12">
                 <button class="btn w-100" data-click="dialog" data-click-args="dialogUserArenaEdit">
                     <span>
-                        <?php echo esc_html__('Create game', 'stephino-rpg');?>
+                        <?php echo esc_html__('Create game', 'wp-rpg');?>
                         (<?php echo $userGamesCreated;?> / <b><?php echo Stephino_Rpg_Config::get()->core()->getPtfAuthorLimit();?></b>)
                     </span>
                 </button>

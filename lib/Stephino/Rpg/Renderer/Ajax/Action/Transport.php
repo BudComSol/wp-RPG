@@ -36,7 +36,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Transport extends Stephino_Rpg_Renderer_
         // Destination city info
         $destinationCityId = isset($data[self::REQUEST_TO_CITY_ID]) ? intval($data[self::REQUEST_TO_CITY_ID]) : null;
         if (null === $destinationCityInfo = Stephino_Rpg_Db::get()->tableCities()->getById($destinationCityId)) {
-            throw new Exception(__('Destination does not exist', 'stephino-rpg'));
+            throw new Exception(__('Destination does not exist', 'wp-rpg'));
         }
         
         // Origin city info
@@ -52,12 +52,12 @@ class Stephino_Rpg_Renderer_Ajax_Action_Transport extends Stephino_Rpg_Renderer_
         
         // The origin city has no transporters
         if (!is_array($transporterList)) {
-            throw new Exception(__('No transporters available', 'stephino-rpg'));
+            throw new Exception(__('No transporters available', 'wp-rpg'));
         }
         
         // Validate the source and destination
         if ($destinationCityId == $originCityId) {
-            throw new Exception(__('Origin and destination must differ', 'stephino-rpg'));
+            throw new Exception(__('Origin and destination must differ', 'wp-rpg'));
         }
         
         // Get the information and transporters
@@ -73,13 +73,13 @@ class Stephino_Rpg_Renderer_Ajax_Action_Transport extends Stephino_Rpg_Renderer_
         // Validate the transporters
         foreach (array_keys($transportTransportersInfo) as $trId) {
             if (!isset($originCityTransporters[$trId])) {
-                throw new Exception(__('Entity cannot perform transport tasks', 'stephino-rpg'));
+                throw new Exception(__('Entity cannot perform transport tasks', 'wp-rpg'));
             }
         }
         
         // No transporterts
         if (!count($transportTransportersInfo)) {
-            throw new Exception(__('No transporters available', 'stephino-rpg'));
+            throw new Exception(__('No transporters available', 'wp-rpg'));
         }
         
         // Get the entities payload
@@ -98,7 +98,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Transport extends Stephino_Rpg_Renderer_
         
         // Nothing to send
         if (!count($transportEntitiesInfo) && !count($transportResourcesInfo)) {
-            throw new Exception(__('The transport payload cannot be empty', 'stephino-rpg'));
+            throw new Exception(__('The transport payload cannot be empty', 'wp-rpg'));
         }
         
         // No point in sending gold to self
@@ -133,7 +133,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Transport extends Stephino_Rpg_Renderer_
         
         // Over capacity
         if ($payloadCurrent > $payloadMaximum) {
-            throw new Exception(__('Over capacity', 'stephino-rpg'));
+            throw new Exception(__('Over capacity', 'wp-rpg'));
         }
         
         // Reserve resources for transport

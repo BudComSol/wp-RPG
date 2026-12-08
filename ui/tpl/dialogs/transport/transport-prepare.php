@@ -64,7 +64,7 @@
                 <?php endforeach;?>
                 <div class="row p-2 text-center">
                     <div class="col-12">
-                        <?php echo esc_html__('Total capacity', 'stephino-rpg');?>: <b><span data-role="total-capacity">0</span></b>
+                        <?php echo esc_html__('Total capacity', 'wp-rpg');?>: <b><span data-role="total-capacity">0</span></b>
                     </div>
                 </div>
             </div>
@@ -74,7 +74,7 @@
                         class="btn w-100 d-none"
                         data-click="cityTransportReviewButton"
                         data-click-args="<?php echo $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID];?>,<?php echo $destinationCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
-                        <span><?php echo esc_html__('Prepare payload', 'stephino-rpg');?></span>
+                        <span><?php echo esc_html__('Prepare payload', 'wp-rpg');?></span>
                     </button>
                 </div>
             </div>
@@ -84,9 +84,9 @@
     <?php 
         // Template variables
         $entityPrepareCapability = Stephino_Rpg_Db_Table_Convoys::CONVOY_TYPE_TRANSPORTER;
-        $entityPrepareSingular   = esc_html__('Begin transporting goods with:', 'stephino-rpg');
-        $entityPreparePlural     = esc_html__('Begin transporting goods with one of the following:', 'stephino-rpg');
-        $entityPrepareNotAllowed = esc_html__('This game does not allow transporters', 'stephino-rpg');
+        $entityPrepareSingular   = esc_html__('Begin transporting goods with:', 'wp-rpg');
+        $entityPreparePlural     = esc_html__('Begin transporting goods with one of the following:', 'wp-rpg');
+        $entityPrepareNotAllowed = esc_html__('This game does not allow transporters', 'wp-rpg');
 
         require Stephino_Rpg_Renderer_Ajax_Dialog::dialogTemplatePath(
             Stephino_Rpg_Renderer_Ajax_Dialog::TEMPLATE_COMMON_ENTITY_PREPARE
