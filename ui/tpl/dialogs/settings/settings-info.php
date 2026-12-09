@@ -33,6 +33,7 @@
             <span>
                 &#x1F512; <?php 
                     echo sprintf(
+                        /* translators: %s: configured name for buildings. */
                         esc_html__('Music, ambience, sounds (%s), sound effects, animations, videos and themes are unlocked with the PRO version', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true)
                     );
@@ -65,12 +66,14 @@
             <label for="input_<?php echo Stephino_Rpg_Cache_User::KEY_VOL_CELLS;?>">
                 <h4 class="text-left p-0 mb-0"><?php 
                     echo sprintf(
+                        /* translators: %s: configured name for buildings. */
                         esc_html__('Sounds (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true)
                     );
                 ?></h4>
                 <div class="param-desc"><?php 
                     echo sprintf(
+                        /* translators: %s: configured name for buildings. */
                         esc_html__('Set the volume for the sound effects - %s', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true)
                     );
@@ -207,7 +210,8 @@
                             <?php endif;?>
                         </span>
                     </h4>
-                    <div class="param-desc"><?php echo sprintf(esc_html__('Show the in-game console %s', 'wp-rpg'), '(<b>Alt+Ctrl+C</b>)');?></div>
+                    <div class="param-desc"><?php echo sprintf(/* translators: %s: keyboard shortcut. */
+                    esc_html__('Show the in-game console %s', 'wp-rpg'), '(<b>Alt+Ctrl+C</b>)');?></div>
                 </label>
             </div>
             <div class="col-12 col-lg-8 param-input">
@@ -225,6 +229,7 @@
                 <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Unlock Game', 'wp-rpg');?></h4>
                 <div class="param-desc"><?php 
                     echo sprintf(
+                        /* translators: %s: Pro plugin name. */
                         esc_html__('Buy %s to unlock the Game Mechanics, enable PayPal micro-transactions and more!', 'wp-rpg'),
                         '<b>' . Stephino_Rpg::PLUGIN_NAME . ' Pro</b>'
                     );

@@ -83,6 +83,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         if ($userData[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM] < $resGem) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured gem resource name. */
                     __('Insufficient resources (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getResourceGemName()
                 )
@@ -298,6 +299,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_User extends Stephino_Rpg_Renderer_Ajax_
         
         // Message
         echo sprintf(
+            /* translators: %s: rating with the number of stars. */
             __('Rated %s', 'wp-rpg'),
             '<b>' . $ptfRating . '</b> ' . _n('star', 'stars', $ptfRating, 'wp-rpg')
         );

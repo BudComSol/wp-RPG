@@ -181,6 +181,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
             if ($entityCount <= 0) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: entity name. */
                         __('%s: No entities left in the queue', 'wp-rpg'),
                         $entityConfig->getName()
                     )
@@ -309,6 +310,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
         if (!$entityConfig->getDisbandable()) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: entity name. */
                     __('%s: Cannot disband', 'wp-rpg'),
                     $entityConfig->getName()
                 )
@@ -319,6 +321,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Entity extends Stephino_Rpg_Renderer_Aja
         if ($entityData[Stephino_Rpg_Db_Table_Entities::COL_ENTITY_COUNT] < $entityCount) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: entity name. */
                     __('%s: No entities left', 'wp-rpg'),
                     $entityConfig->getName()
                 )

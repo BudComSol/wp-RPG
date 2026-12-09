@@ -27,6 +27,7 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
                 <span>
                     <?php 
                         echo sprintf(
+                            /* translators: %s: configured name for city. */
                             esc_html__('%s: level', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                         );
@@ -54,6 +55,7 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
     <ul>
         <li><?php 
             echo sprintf(
+                /* translators: %s: configured name for government. */
                 esc_html__('%s: changes are instantaneous', 'wp-rpg'),
                 Stephino_Rpg_Config::get()->core()->getConfigGovernmentName(true)
             );
@@ -61,6 +63,7 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
         <?php if (count($costData) || count($productionData)):?>
             <li><?php 
                 echo sprintf(
+                    /* translators: %s: configured name for government. */
                     esc_html__('%s: changes are more expensive as the base advances', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigGovernmentName(true)
                 );

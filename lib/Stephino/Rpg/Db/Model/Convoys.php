@@ -411,6 +411,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
         if (null === $entityConfig->getBuilding()) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for unit. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigUnitName()
                 )
@@ -580,6 +581,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
             if (null === $islandConfig = Stephino_Rpg_Config::get()->islands()->getById($islandInfo[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_CONFIG_ID])) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: configured name for island. */
                         __('Invalid configuration (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                     )
@@ -593,6 +595,7 @@ class Stephino_Rpg_Db_Model_Convoys extends Stephino_Rpg_Db_Model {
             if (null === $islandCitySlots) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: configured name for city. */
                         __('Invalid slots configuration (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigCityName()
                     )

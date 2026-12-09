@@ -566,6 +566,7 @@ class Stephino_Rpg_Theme {
         if (strlen($themeName) > self::MAX_LENGTH_NAME) {
             throw new Exception(
                 sprintf(
+                    /* translators: %d: maximum theme name length in characters. */
                     __('Theme name should have less than %d characters', 'wp-rpg'),
                     self::MAX_LENGTH_NAME
                 )

@@ -31,6 +31,7 @@ class Stephino_Rpg_Db_Model_ResearchFields extends Stephino_Rpg_Db_Model {
         if (null === Stephino_Rpg_Config::get()->researchFields()->getById($researchFieldConfigId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: name of the research field type. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                 )
@@ -58,6 +59,7 @@ class Stephino_Rpg_Db_Model_ResearchFields extends Stephino_Rpg_Db_Model {
             if (null === $researchFieldDbId) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: name of the research field type. */
                         __('Could not create (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                     )
@@ -73,6 +75,7 @@ class Stephino_Rpg_Db_Model_ResearchFields extends Stephino_Rpg_Db_Model {
             )) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: name of the research field type. */
                         __('Could not update (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                     )

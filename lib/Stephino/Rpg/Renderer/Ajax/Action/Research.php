@@ -42,6 +42,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Research extends Stephino_Rpg_Renderer_A
         if (null === $researchFieldConfig = Stephino_Rpg_Config::get()->researchFields()->getById($researchFieldConfigId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for research field. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                 )
@@ -52,6 +53,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Research extends Stephino_Rpg_Renderer_A
         if (null === $researchFieldConfig->getResearchArea()) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for research field. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                 )
@@ -130,6 +132,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Research extends Stephino_Rpg_Renderer_A
             if (!isset($researchQueue[$researchFieldConfigId])) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: configured name for research field. */
                         __('Not found (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                     )

@@ -44,8 +44,10 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 2)):
                 . '</span>';
                 $i18nResearchLevel = '<b>' . abs((int) $researchFieldLevel) . '</b>';
                 echo $researchFieldConfig->getLevelsEnabled()
-                    ? sprintf(esc_html__('Research %s level %s complete', 'wp-rpg'), $i18nResearchName, $i18nResearchLevel)
-                    : sprintf(esc_html__('Research %s complete', 'wp-rpg'), $i18nResearchName);
+                    ? sprintf(/* translators: 1: research name, 2: completed level. */
+                    esc_html__('Research %1$s level %2$s complete', 'wp-rpg'), $i18nResearchName, $i18nResearchLevel)
+                    : sprintf(/* translators: %s: research name. */
+                    esc_html__('Research %s complete', 'wp-rpg'), $i18nResearchName);
             ?>
         </div>
     <?php else:?>

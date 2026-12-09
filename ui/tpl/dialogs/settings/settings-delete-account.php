@@ -26,7 +26,8 @@
             class="form-control" 
             name="confirm" 
             id="input-confirm" 
-            placeholder="<?php echo sprintf(esc_html__('Type %s to continue', 'wp-rpg'), 'CONFIRM');?>"/>
+            placeholder="<?php echo sprintf(/* translators: %s: confirmation text required to delete the account. */
+            esc_html__('Type %s to continue', 'wp-rpg'), 'CONFIRM');?>"/>
     </div>
 </div>
 <div class="row">

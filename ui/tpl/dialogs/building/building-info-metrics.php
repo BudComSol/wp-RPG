@@ -35,6 +35,7 @@
                             <?php else:?>
                                 <i><?php 
                                     echo sprintf(
+                                        /* translators: %s: configured government name. */
                                         esc_html__('%s: not set', 'wp-rpg'),
                                         $coreConfig->getConfigGovernmentName(true)
                                     );
@@ -57,6 +58,7 @@
                                         <?php if (isset($governmentConfig) && null !== $governmentConfig):?>
                                             <?php 
                                                 echo sprintf(
+                                                    /* translators: %s: configured government name. */
                                                     esc_html__('Change %s', 'wp-rpg'),
                                                     $coreConfig->getConfigGovernmentName(true)
                                                 );
@@ -64,6 +66,7 @@
                                         <?php else:?>
                                             <?php 
                                                 echo sprintf(
+                                                    /* translators: %s: configured government name. */
                                                     esc_html__('Set %s', 'wp-rpg'),
                                                     $coreConfig->getConfigGovernmentName(true)
                                                 );
@@ -163,7 +166,8 @@
                                         data-html="true"
                                         title="<?php 
                                             echo sprintf(
-                                                esc_attr__('%s of %s by base level', 'wp-rpg'),
+                                                /* translators: 1: current metric value, 2: maximum metric value. */
+                                                esc_attr__('%1$s of %2$s by base level', 'wp-rpg'),
                                                 '<b>' . number_format($buildingData[$mbdKey]) . '</b>',
                                                 '<b>' . number_format($mbdMaxValue) . '</b>'
                                             );
@@ -292,7 +296,8 @@
                                             <?php elseif($metricTotal <= 0): ?>
                                                 title="<?php 
                                                     echo sprintf(
-                                                        esc_attr__('Fix %s to prevent further %s loss', 'wp-rpg'),
+                                                        /* translators: 1: configured satisfaction metric name, 2: configured population metric name. */
+                                                        esc_attr__('Fix %1$s to prevent further %2$s loss', 'wp-rpg'),
                                                         $coreConfig->getMetricSatisfactionName(true),
                                                         $coreConfig->getMetricPopulationName(true)
                                                     );

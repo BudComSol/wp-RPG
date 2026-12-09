@@ -170,6 +170,7 @@ foreach (Stephino_Rpg_Config::get()->ships()->getAll() as $shipConfig) {
                     <span title="<?php echo esc_attr__('Damage', 'wp-rpg') . ' &times; ' . esc_attr__('Ammo', 'wp-rpg');?>">
                         <?php 
                             echo sprintf(
+                                /* translators: %s: configured attack metric name. */
                                 esc_html__('%s points', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getMilitaryAttackName(true)
                             );
@@ -193,6 +194,7 @@ foreach (Stephino_Rpg_Config::get()->ships()->getAll() as $shipConfig) {
                     <span title="<?php echo esc_attr__('Armour', 'wp-rpg') . ' &times; ' . esc_attr__('Agility', 'wp-rpg');?>">
                         <?php 
                             echo sprintf(
+                                /* translators: %s: configured defense metric name. */
                                 esc_html__('%s points', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getMilitaryDefenseName(true)
                             );
@@ -225,7 +227,8 @@ foreach (Stephino_Rpg_Config::get()->ships()->getAll() as $shipConfig) {
                     <b><?php echo esc_html__('Mass', 'wp-rpg');?></b>: <b><?php echo $configObject->getTransportMass();?> </b>
                     <?php 
                         echo sprintf(
-                            esc_html__('when carried with a transporter (%s) between %s', 'wp-rpg'),
+                            /* translators: 1: configured ship name, 2: configured name for cities. */
+                            esc_html__('when carried with a transporter (%1$s) between %2$s', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigShipName(true),
                             Stephino_Rpg_Config::get()->core()->getConfigCitiesName(true)
                         );
@@ -237,6 +240,7 @@ foreach (Stephino_Rpg_Config::get()->ships()->getAll() as $shipConfig) {
                     <b><?php echo esc_html__('Disbandable', 'wp-rpg');?></b>:
                     <?php 
                         echo sprintf(
+                            /* translators: %s: amount and configured name of the population metric. */
                             esc_html__('generates %s when disbanded', 'wp-rpg'),
                             '+<b>' . $configObject->getDisbandablePopulation() . '</b> ' . Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true)
                         );

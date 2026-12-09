@@ -75,6 +75,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!$cityBuildingSlotsValid) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for building. */
                     __('Invalid slots configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
@@ -85,6 +86,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!is_array($islandDbRow = $this->getDb()->tableIslands()->getById($islandId))) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
@@ -101,6 +103,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!is_array($islandCitySlots)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid slots configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -126,6 +129,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
             // Stop here
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island. */
                     __('%s at maximum capacity', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
@@ -171,6 +175,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (false === $cityId) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Could not create (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -339,6 +344,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!is_array($cityData = $this->getDb()->tableCities()->getById($cityId))) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -349,6 +355,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (null === Stephino_Rpg_Config::get()->governments()->getById($governmentConfigId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for government. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigGovernmentName()
                 )
@@ -362,6 +369,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         )) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for government. */
                     __('Could not update (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigGovernmentName()
                 )
@@ -405,6 +413,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
         if (!is_array($cityData = $this->getDb()->tableCities()->getById($cityId))) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -427,6 +436,7 @@ class Stephino_Rpg_Db_Model_Cities extends Stephino_Rpg_Db_Model {
             if (null === $cityConfig) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: configured name for city. */
                         __('Invalid configuration (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigCityName()
                     )

@@ -16,6 +16,7 @@
 ?>
 <?php 
     $costTitle = sprintf(
+        /* translators: %s: next island statue level. */
         esc_html__('Upgrade costs for level %s', 'wp-rpg'),
         '<b>' . ($islandData[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_STATUE_LEVEL] + 1) . '</b>'
     );

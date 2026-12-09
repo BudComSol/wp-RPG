@@ -376,6 +376,7 @@ class Stephino_Rpg_Utils_Config {
                 if (!$configSetItem->getLevelsEnabled() && $configSetLevel > 1) {
                     throw new Exception(
                         sprintf(
+                            /* translators: %s: configuration item's name or key. */
                             __('Requirements: %s does not allow multiple upgrades', 'wp-rpg'),
                             '<b>' . (null === $configSetItem->getName() ? $nodeKey : $configSetItem->getName()) . '</b>'
                         )
@@ -406,6 +407,7 @@ class Stephino_Rpg_Utils_Config {
                 // Stop here
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: chain of configuration items with circular requirements. */
                         __('Requirements: infinite recursion on %s', 'wp-rpg'),
                         '[<b>' . implode(' › ', $infiniteLoop) . '</b>]'
                     )
@@ -587,6 +589,7 @@ class Stephino_Rpg_Utils_Config {
             // Inform the user
             throw new Exception(
                 sprintf(
+                    /* translators: %s: names of unreachable configuration items. */
                     __('Requirements: %s are unreachable', 'wp-rpg'),
                     '<b>' . implode(', ', $unreachableItems) . '</b>'
                 )

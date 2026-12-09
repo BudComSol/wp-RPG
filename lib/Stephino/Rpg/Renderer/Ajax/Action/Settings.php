@@ -350,6 +350,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Settings extends Stephino_Rpg_Renderer_A
             // Show the suggestions
             throw new Exception(
                 sprintf(
+                    /* translators: %s: suggested console commands. */
                     __('Command not found, try %s', 'wp-rpg'),
                     count($suggestionList) ? implode(' or ', $suggestionList) : '`help`'
                 )

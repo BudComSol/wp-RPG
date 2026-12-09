@@ -28,6 +28,7 @@
         <h5>
             <?php 
                 echo sprintf(
+                    /* translators: %s: configured gold resource name. */
                     esc_html__('Buy resources with %s', 'wp-rpg'),
                     '<span data-effect="help" data-effect-args="' . $buildingConfig->keyCollection() . ',' . $buildingConfig->getId() . '">'
                         . '<b>' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
@@ -40,6 +41,7 @@
         <div class="col-12 text-center mb-4">
             <?php 
                 echo sprintf(
+                    /* translators: %s: configured gold resource name. */
                     esc_html__('No %s to trade for resources', 'wp-rpg'),
                     '<b>' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
                 );
@@ -101,6 +103,7 @@
                         <?php else:?>
                             <div class="text-center">
                                 <i><?php echo sprintf(
+                                    /* translators: %s: configured storage metric name. */
                                     esc_html__('Maximum %s reached', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getMetricStorageName(true)
                                 );?></i>
@@ -117,6 +120,7 @@
                         data-role="gold-preview-bar"
                         title="<?php 
                             echo sprintf(
+                                /* translators: %s: configured gold resource name. */
                                 esc_attr__('Available %s', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getResourceGoldName(true)
                             );
@@ -146,6 +150,7 @@
                 data-click-args="buy">
                 <span><?php
                     echo sprintf(
+                        /* translators: %s: amount and configured name of the gold resource. */
                         esc_html__('Buy resources with %s', 'wp-rpg'),
                         '<b><span data-role="gold-preview-label">0</span> ' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
                     );
@@ -163,6 +168,7 @@
         <h5>
             <?php 
                 echo sprintf(
+                    /* translators: %s: configured gold resource name. */
                     esc_html__('Sell resources for %s', 'wp-rpg'),
                     '<span data-effect="help" data-effect-args="' . $buildingConfig->keyCollection() . ',' . $buildingConfig->getId() . '">'
                         . '<b>' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
@@ -211,6 +217,7 @@
             data-click-args="sell">
             <span><?php
                 echo sprintf(
+                    /* translators: %s: amount and configured name of the gold resource. */
                     esc_html__('Sell resources for %s', 'wp-rpg'),
                     '<b><span data-role="gold-preview-label">0</span> ' . Stephino_Rpg_Config::get()->core()->getResourceGoldName(true) . '</b>'
                 );

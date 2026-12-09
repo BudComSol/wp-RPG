@@ -16,7 +16,8 @@
         <h5>
             <?php 
                 echo sprintf(
-                    esc_html__('Attack from %s on %s', 'wp-rpg'),
+                    /* translators: 1: attacking city, 2: target city. */
+                    esc_html__('Attack from %1$s on %2$s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . $attackerCityData[Stephino_Rpg_Db_Table_Cities::COL_ID] . '">'
                         . Stephino_Rpg_Utils_Lingo::getCityName($attackerCityData)
                     . '</span>',

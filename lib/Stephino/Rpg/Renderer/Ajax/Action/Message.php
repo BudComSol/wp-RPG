@@ -99,6 +99,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Message extends Stephino_Rpg_Renderer_Aj
         if (strlen($messageSubject) > Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT) {
             throw new Exception(
                 sprintf(
+                    /* translators: %d: maximum subject length in characters. */
                     __('Subject maximum lenght of %d characters exceeded', 'wp-rpg'),
                     Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT
                 )
@@ -109,6 +110,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Message extends Stephino_Rpg_Renderer_Aj
         if (strlen($messageContent) > Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT) {
             throw new Exception(
                 sprintf(
+                    /* translators: %d: maximum message length in characters. */
                     __('Content maximum lenght of %d characters exceeded', 'wp-rpg'),
                     Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT
                 )

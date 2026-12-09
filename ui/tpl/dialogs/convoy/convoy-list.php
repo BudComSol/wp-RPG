@@ -13,10 +13,12 @@
 
 // Prepare the labels
 $unknownCityLabel = sprintf(
+    /* translators: %s: configured name for city. */
     esc_html__('%s: Unknown', 'wp-rpg'),
     Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
 );
 $unknownIslandLabel = sprintf(
+    /* translators: %s: configured name for island. */
     esc_html__('%s: Unknown', 'wp-rpg'),
     Stephino_Rpg_Config::get()->core()->getConfigIslandName(true)
 );
@@ -34,8 +36,10 @@ $unknownIslandLabel = sprintf(
                         <?php
                             echo sprintf(
                                 $convoyRow[Stephino_Rpg_Db_Table_Convoys::COL_CONVOY_RETREAT_TIME]
-                                    ? esc_html__('%s: returning to %s from %s', 'wp-rpg')
-                                    : esc_html__('%s: from %s to %s', 'wp-rpg'),
+                                    ? /* translators: 1: convoy type, 2: home city, 3: city the convoy is returning from. */
+                                    esc_html__('%1$s: returning to %2$s from %3$s', 'wp-rpg')
+                                    : /* translators: 1: convoy type, 2: origin city, 3: destination city. */
+                                    esc_html__('%1$s: from %2$s to %3$s', 'wp-rpg'),
                                 esc_html__('Army', 'wp-rpg'),
                                 is_array($fromCityInfo)
                                     ? '<span data-click="dialog" data-click-args="dialogCityInfo,' . $fromCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID] . '">'
@@ -53,8 +57,10 @@ $unknownIslandLabel = sprintf(
                         <?php
                             echo sprintf(
                                 $convoyRow[Stephino_Rpg_Db_Table_Convoys::COL_CONVOY_RETREAT_TIME]
-                                    ? esc_html__('%s: returning to %s from %s', 'wp-rpg')
-                                    : esc_html__('%s: from %s to %s', 'wp-rpg'),
+                                    ? /* translators: 1: convoy type, 2: home city, 3: city the convoy is returning from. */
+                                    esc_html__('%1$s: returning to %2$s from %3$s', 'wp-rpg')
+                                    : /* translators: 1: convoy type, 2: origin city, 3: destination city. */
+                                    esc_html__('%1$s: from %2$s to %3$s', 'wp-rpg'),
                                 esc_html__('Transporter', 'wp-rpg'),
                                 is_array($fromCityInfo)
                                     ? '<span data-click="dialog" data-click-args="dialogCityInfo,' . $fromCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID] . '">'
@@ -72,8 +78,10 @@ $unknownIslandLabel = sprintf(
                         <?php
                             echo sprintf(
                                 $convoyRow[Stephino_Rpg_Db_Table_Convoys::COL_CONVOY_RETREAT_TIME]
-                                    ? esc_html__('%s: returning to %s from %s', 'wp-rpg')
-                                    : esc_html__('%s: from %s to %s', 'wp-rpg'),
+                                    ? /* translators: 1: convoy type, 2: home city, 3: city the convoy is returning from. */
+                                    esc_html__('%1$s: returning to %2$s from %3$s', 'wp-rpg')
+                                    : /* translators: 1: convoy type, 2: origin city, 3: destination city. */
+                                    esc_html__('%1$s: from %2$s to %3$s', 'wp-rpg'),
                                 esc_html__('Spy', 'wp-rpg'),
                                 is_array($fromCityInfo)
                                     ? '<span data-click="dialog" data-click-args="dialogCityInfo,' . $fromCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID] . '">'
@@ -91,8 +99,10 @@ $unknownIslandLabel = sprintf(
                         <?php
                             echo sprintf(
                                 $convoyRow[Stephino_Rpg_Db_Table_Convoys::COL_CONVOY_RETREAT_TIME]
-                                    ? esc_html__('%s: returning to %s from %s', 'wp-rpg')
-                                    : esc_html__('%s: from %s to %s', 'wp-rpg'),
+                                    ? /* translators: 1: convoy type, 2: home city, 3: city the convoy is returning from. */
+                                    esc_html__('%1$s: returning to %2$s from %3$s', 'wp-rpg')
+                                    : /* translators: 1: convoy type, 2: origin city, 3: destination city. */
+                                    esc_html__('%1$s: from %2$s to %3$s', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getConfigSentryName(true),
                                 is_array($fromCityInfo)
                                     ? '<span data-click="dialog" data-click-args="dialogCityInfo,' . $fromCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID] . '">'
@@ -119,7 +129,8 @@ $unknownIslandLabel = sprintf(
                             }
                             
                             echo sprintf(
-                                esc_html__('Colonizer from %s to vacant lot on %s', 'wp-rpg'),
+                                /* translators: 1: origin city, 2: destination island. */
+                                esc_html__('Colonizer from %1$s to vacant lot on %2$s', 'wp-rpg'),
                                 is_array($fromCityInfo)
                                     ? '<span data-click="dialog" data-click-args="dialogCityInfo,' . $fromCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID] . '">'
                                             . Stephino_Rpg_Utils_Lingo::getCityName($fromCityInfo)
@@ -136,8 +147,10 @@ $unknownIslandLabel = sprintf(
                         <?php
                             echo sprintf(
                                 $convoyRow[Stephino_Rpg_Db_Table_Convoys::COL_CONVOY_RETREAT_TIME]
-                                    ? esc_html__('Convoy returning to %s from %s', 'wp-rpg')
-                                    : esc_html__('Convoy from %s to %s', 'wp-rpg'),
+                                    ? /* translators: 1: home city, 2: city the convoy is returning from. */
+                                    esc_html__('Convoy returning to %1$s from %2$s', 'wp-rpg')
+                                    : /* translators: 1: origin city, 2: destination city. */
+                                    esc_html__('Convoy from %1$s to %2$s', 'wp-rpg'),
                                 is_array($fromCityInfo)
                                     ? '<span data-click="dialog" data-click-args="dialogCityInfo,' . $fromCityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID] . '">'
                                             . Stephino_Rpg_Utils_Lingo::getCityName($fromCityInfo)

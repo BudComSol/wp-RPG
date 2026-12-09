@@ -15,6 +15,7 @@
 <?php 
     // Prepare the title
     $costTitle = sprintf(
+        /* translators: %s: base level. */
         esc_html__('Metropolis change cost for base level %s', 'wp-rpg'),
         '<b>' . $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_CITY_LEVEL] . '</b>'
     );

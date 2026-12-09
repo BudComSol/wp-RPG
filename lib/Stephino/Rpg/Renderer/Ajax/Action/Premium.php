@@ -56,6 +56,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
                 if ($packageConfig->getCostGold() <= 0) {
                     throw new Exception(
                         sprintf(
+                            /* translators: %s: configured gold resource name. */
                             __('You cannot buy this package with %s', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getResourceGoldName()
                         )
@@ -79,6 +80,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
                 if ($packageConfig->getCostResearch() <= 0) {
                     throw new Exception(
                         sprintf(
+                            /* translators: %s: configured research resource name. */
                             __('You cannot buy this package with %s', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getResourceResearchName()
                         )
@@ -102,6 +104,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
                 if ($packageConfig->getCostFiat() <= 0) {
                     throw new Exception(
                         sprintf(
+                            /* translators: %s: PayPal currency. */
                             __('You cannot buy this package with %s', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getPayPalCurrency()
                         )
@@ -199,6 +202,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
         
         // Inform the user
         echo sprintf(
+            /* translators: %s: premium modifier name. */
             esc_html__('Premium modifier "%s" enabled', 'wp-rpg'),
             '<b>' . $premiumModifierConfig->getName(true) . '</b>'
         );
@@ -308,6 +312,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Premium extends Stephino_Rpg_Renderer_Aj
 
         // Inform the user
         echo sprintf(
+            /* translators: %s: quantity and configured name of the purchased gem resource. */
             esc_html__('Thank you for buying %s!', 'wp-rpg'),
             '<b>' . number_format($gemReward) . '</b> ' . Stephino_Rpg_Config::get()->core()->getResourceGemName(true)
         );

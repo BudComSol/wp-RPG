@@ -21,8 +21,10 @@ $buildingLevel = is_array($buildingData) ? intval($buildingData[Stephino_Rpg_Db_
         // Prepare the title
         $costTitle = sprintf(
             0 == $buildingLevel 
-                ? esc_html__('Build costs for level %s', 'wp-rpg')
-                : esc_html__('Upgrade costs for level %s', 'wp-rpg'),
+                ? /* translators: %s: next building level. */
+                esc_html__('Build costs for level %s', 'wp-rpg')
+                : /* translators: %s: next building level. */
+                esc_html__('Upgrade costs for level %s', 'wp-rpg'),
             '<b>' . ($buildingLevel + 1) . '</b>'
         );
         $costDiscount = Stephino_Rpg_Renderer_Ajax_Action::getDiscount($buildingConfig);

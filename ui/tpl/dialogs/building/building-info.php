@@ -133,7 +133,8 @@ list($requirements, $requirementsMet) = Stephino_Rpg_Renderer_Ajax_Action::getRe
                         data-html="true"
                         title="<?php 
                             echo sprintf(
-                                esc_attr__('Dependant on population, %s of %s by base level', 'wp-rpg'),
+                                /* translators: 1: current population, 2: maximum population. */
+                                esc_attr__('Dependant on population, %1$s of %2$s by base level', 'wp-rpg'),
                                 '<b>' . number_format($cityData[Stephino_Rpg_Db_Table_Cities::COL_CITY_METRIC_POPULATION]) . '</b>',
                                 '<b>' . number_format($cityMaxPopulation) . '</b>'
                             );

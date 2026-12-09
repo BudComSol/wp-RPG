@@ -23,6 +23,7 @@
                 <span>
                     <?php 
                         echo sprintf(
+                            /* translators: %s: configured gem resource name. */
                             esc_html__('Get %s', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceGemName(true) . '</b>'
                         );
@@ -70,7 +71,8 @@
                                 <span>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s: abundance of %s for all bases', 'wp-rpg'),
+                                            /* translators: 1: resource name, 2: abundance percentage. */
+                                            esc_html__('%1$s: abundance of %2$s for all bases', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra1Name(true). '</b>',
                                             '<b>100</b>%'
                                         );
@@ -86,7 +88,8 @@
                                 <span>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s: abundance of %s for all bases', 'wp-rpg'),
+                                            /* translators: 1: resource name, 2: abundance percentage. */
+                                            esc_html__('%1$s: abundance of %2$s for all bases', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra2Name(true). '</b>',
                                             '<b>100</b>%'
                                         );
@@ -160,7 +163,8 @@
                                 <li>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s - Queues per %s', 'wp-rpg'),
+                                            /* translators: 1: configured name for buildings, 2: configured name for a city. */
+                                            esc_html__('%1$s - Queues per %2$s', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true) . '</b>',
                                             Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                                         );
@@ -173,7 +177,8 @@
                                 <li>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s - Queues per %s', 'wp-rpg'),
+                                            /* translators: 1: configured names for units and ships, 2: configured name for a city. */
+                                            esc_html__('%1$s - Queues per %2$s', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getConfigUnitsName(true) . '/' . Stephino_Rpg_Config::get()->core()->getConfigShipsName(true) . '</b>',
                                             Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                                         );
@@ -186,7 +191,8 @@
                                 <li>
                                     <?php 
                                         echo sprintf(
-                                            esc_html__('%s - Queues in %s (total)', 'wp-rpg'),
+                                            /* translators: 1: configured name for research fields, 2: configured name for cities. */
+                                            esc_html__('%1$s - Queues in %2$s (total)', 'wp-rpg'),
                                             '<b>' . Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true) . '</b>',
                                             Stephino_Rpg_Config::get()->core()->getConfigCitiesName(true)
                                         );
@@ -213,6 +219,7 @@
                                 <li>
                                     <?php 
                                         echo sprintf(
+                                            /* translators: %s: configured name for buildings. */
                                             esc_html__('%s - construction', 'wp-rpg'),
                                             Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true)
                                         );
@@ -223,6 +230,7 @@
                                 <li>
                                     <?php 
                                         echo sprintf(
+                                            /* translators: %s: configured name for units. */
                                             esc_html__('%s - production', 'wp-rpg'),
                                             Stephino_Rpg_Config::get()->core()->getConfigUnitsName(true) . '/'
                                             . Stephino_Rpg_Config::get()->core()->getConfigShipsName(true)
@@ -234,6 +242,7 @@
                                 <li>
                                     <?php 
                                         echo sprintf(
+                                            /* translators: %s: configured name for research fields. */
                                             esc_html__('%s - completion', 'wp-rpg'),
                                             Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true)
                                         );

@@ -20,7 +20,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
     <div class="col-12">
         <?php 
             echo sprintf(
-                esc_html__('Army has returned to %s from attack on %s', 'wp-rpg'),
+                /* translators: 1: city the army returned to, 2: city it attacked. */
+                esc_html__('Army has returned to %1$s from attack on %2$s', 'wp-rpg'),
                 '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                     . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                 . '</span>',

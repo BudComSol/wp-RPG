@@ -303,6 +303,7 @@ class Stephino_Rpg_Config {
             foreach ($collection->getAll() as $item) {
                 if (!array_key_exists($item->getId(), $proposed)) {
                     throw new Exception(sprintf(
+                        /* translators: 1: configuration collection key, 2: object ID. */
                         __('Cannot remove configuration object %1$s #%2$d; object removal is currently disabled to protect game data.', 'wp-rpg'),
                         $key,
                         $item->getId()

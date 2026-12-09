@@ -60,7 +60,8 @@
                         <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Width', 'wp-rpg');?></h4>
                         <div class="param-desc">
                             <?php echo esc_html__('Game width', 'wp-rpg');?> |
-                            <?php echo sprintf(esc_html__('Navigate with %s', 'wp-rpg'), '<b>WASD</b>');?>
+                            <?php echo sprintf(/* translators: %s: navigation keys. */
+                            esc_html__('Navigate with %s', 'wp-rpg'), '<b>WASD</b>');?>
                         </div>
                     </label>
                 </div>
@@ -82,7 +83,8 @@
                         <h4 class="text-left p-0 mb-0"><?php echo esc_html__('Height', 'wp-rpg');?></h4>
                         <div class="param-desc">
                             <?php echo esc_html__('Game height', 'wp-rpg');?> |
-                            <?php echo sprintf(esc_html__('Navigate with %s', 'wp-rpg'), '<b>WASD</b>');?>
+                            <?php echo sprintf(/* translators: %s: navigation keys. */
+                            esc_html__('Navigate with %s', 'wp-rpg'), '<b>WASD</b>');?>
                         </div>
                     </label>
                 </div>

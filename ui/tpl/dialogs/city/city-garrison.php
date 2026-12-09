@@ -125,7 +125,8 @@ $totalDefense = 0;
         <div class="row justify-content-center">
             <i><?php 
                 echo sprintf(
-                    esc_html__('There are no %s or %s garrisoned in this %s', 'wp-rpg'),
+                    /* translators: 1: configured name for units, 2: configured name for ships, 3: configured name for a city. */
+                    esc_html__('There are no %1$s or %2$s garrisoned in this %3$s', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigUnitsName(true),
                     Stephino_Rpg_Config::get()->core()->getConfigShipsName(true),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
@@ -137,6 +138,7 @@ $totalDefense = 0;
 <?php if (count($militaryBuildings)):?>
     <h5><span><?php 
         echo sprintf(
+            /* translators: %s: configured name for buildings. */
             esc_html__('%s (military)', 'wp-rpg'),
             Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true)
         );
@@ -207,6 +209,7 @@ $totalDefense = 0;
                             data-click-args="<?php echo $buildingConfig->getId();?>">
                             <span><?php 
                                 echo sprintf(
+                                    /* translators: %s: configured name for building. */
                                     esc_html__('Visit %s', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName(true)
                                 );

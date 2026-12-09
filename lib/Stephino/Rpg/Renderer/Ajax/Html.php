@@ -117,6 +117,7 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                 if (null === $islandData = Stephino_Rpg_Db::get()->tableIslands()->getById($viewData)) {
                     throw new Exception(
                         sprintf(
+                            /* translators: %s: configured name for island. */
                             __('Invalid ID (%s)', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                         )
@@ -154,6 +155,7 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                 if (null === $cityData) {
                     throw new Exception(
                         sprintf(
+                            /* translators: %s: configured name for city. */
                             __('Invalid ID (%s)', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigCityName()
                         )
@@ -359,12 +361,14 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                         'ajax_timeout'         => esc_html__('Request timed out. Please try again later.', 'wp-rpg'),
                         'ajax_no_net_title'    => esc_html__('No Internet', 'wp-rpg'),
                         'ajax_no_net_content'  => esc_html__('Please check your Internet connection and try again!', 'wp-rpg'),
-                        'console_help'         => esc_html__('Type "%s" to list all available commands', 'wp-rpg'),
+                        'console_help'         => /* translators: %s: command that lists available commands. */
+                        esc_html__('Type "%s" to list all available commands', 'wp-rpg'),
                         'console_hint'         => esc_html__('Type a command and press Enter', 'wp-rpg'),
                         'chat_hint'            => esc_html__('Type and press Enter', 'wp-rpg'),
                         'chat_title'           => esc_html__('Chat Room', 'wp-rpg'),
                         'chat_welcome'         => esc_html__('Welcome to our chat room!', 'wp-rpg'),
-                        'chat_discord'         => esc_html__('For more features and feedback, please visit %s', 'wp-rpg'),
+                        'chat_discord'         => /* translators: %s: Discord link. */
+                        esc_html__('For more features and feedback, please visit %s', 'wp-rpg'),
                         'paypal_validating'    => esc_html__('Validating payment...', 'wp-rpg'),
                         'paypal_preparing'     => esc_html__('Preparing payment...', 'wp-rpg'),
                         'pwa_installed'        => esc_html__('App installed successfully!', 'wp-rpg'),
@@ -377,7 +381,8 @@ class Stephino_Rpg_Renderer_Ajax_Html {
                         'nav_prev'             => esc_html__('Previous', 'wp-rpg'),
                         'nav_next'             => esc_html__('Next', 'wp-rpg'),
                         'acc_del_toast'        => esc_html__('Sorry to see you go!', 'wp-rpg'),
-                        'acc_del_confirm'      => esc_html__('Please type "%s" to continue. This action is permanent and irreversible!', 'wp-rpg'),
+                        'acc_del_confirm'      => /* translators: %s: confirmation text required to delete the account. */
+                        esc_html__('Please type "%s" to continue. This action is permanent and irreversible!', 'wp-rpg'),
                         'acc_logout'           => esc_html__('See you soon!', 'wp-rpg'),
                         'modal_loading'        => esc_html__('Loading...', 'wp-rpg'),
                         'modal_error'          => esc_html__('Error', 'wp-rpg'),

@@ -103,6 +103,7 @@ foreach (Stephino_Rpg_Config::get()->governments()->getAll() as $governmentConfi
                     data-click-args="<?php echo $cityInfo[Stephino_Rpg_Db_Table_Cities::COL_ID];?>,<?php echo $governmentConfig->getId();?>">
                     <span><?php
                         echo sprintf(
+                            /* translators: %s: government name. */
                             esc_html__('Institute %s', 'wp-rpg'),
                             '<b>' . $governmentConfig->getName(true) . '</b>'
                         );

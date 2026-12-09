@@ -320,7 +320,8 @@ class Stephino_Rpg_WordPress {
                 if (strlen(Stephino_Rpg::PLUGIN_URL_PRO)) {
                     // Prepare the unlock text
                     $unlockText = class_exists('Stephino_Rpg_Pro') && version_compare(Stephino_Rpg_Pro::PLUGIN_VERSION, Stephino_Rpg::PLUGIN_VERSION_PRO) < 0
-                        ? sprintf(esc_html__('Upgrade Pro to version %s', 'wp-rpg'), Stephino_Rpg::PLUGIN_VERSION_PRO . '+')
+                        ? sprintf(/* translators: %s: minimum required Pro version. */
+                        esc_html__('Upgrade Pro to version %s', 'wp-rpg'), Stephino_Rpg::PLUGIN_VERSION_PRO . '+')
                         : esc_html__('Unlock Game', 'wp-rpg');
 
                     // Append the install URL

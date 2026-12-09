@@ -54,8 +54,10 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 6)):
             <?php 
                 echo sprintf(
                     $cityWalls
-                        ? __('%s: defenses remained intact', 'wp-rpg')
-                        : __('%s: defenses were destroyed', 'wp-rpg'),
+                        ? /* translators: %s: configured city name. */
+                        __('%s: defenses remained intact', 'wp-rpg')
+                        : /* translators: %s: configured city name. */
+                        __('%s: defenses were destroyed', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                 );
             ?>
@@ -65,7 +67,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 6)):
         <?php if ($attacker):?>
             <?php 
                 echo sprintf(
-                    esc_html__('Our army from %s has attacked %s', 'wp-rpg'),
+                    /* translators: 1: attacking army's city, 2: attacked city. */
+                    esc_html__('Our army from %1$s has attacked %2$s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                     . '</span>',
@@ -77,7 +80,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 6)):
         <?php else:?>
             <?php 
                 echo sprintf(
-                    esc_html__('A rival army from %s has attacked %s', 'wp-rpg'),
+                    /* translators: 1: attacking army's city, 2: attacked city. */
+                    esc_html__('A rival army from %1$s has attacked %2$s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                     . '</span>',

@@ -85,6 +85,7 @@ $depResearchAreas = array_filter(
                     <br/>
                     <?php
                         echo sprintf(
+                            /* translators: %s: additional cost percentage. */
                             esc_html__('Buying resources costs %s more', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getMarketGain() . '</b>%'
                         );
@@ -173,11 +174,13 @@ $depResearchAreas = array_filter(
                     
                     // Display the result
                     echo sprintf(
+                        /* translators: %s: number of workers required. */
                         esc_html__('Requires %s workers to function at full capacity', 'wp-rpg'),
                         '<b>' . $buildingWorkersPoly . '</b>'
                     );
                 } else {
                     echo sprintf(
+                        /* translators: %s: configured population metric name. */
                         esc_html__('Requires maximum %s to function at full capacity', 'wp-rpg'),
                         '<b>' . Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true) . '</b>'
                     );
@@ -215,6 +218,7 @@ $depResearchAreas = array_filter(
                     echo esc_html__('You will not be reimbursed when canceling an upgrade', 'wp-rpg');
                 } else {
                     echo sprintf(
+                        /* translators: %s: refund percentage. */
                         esc_html__('You will receive a %s refund when canceling an upgrade', 'wp-rpg'),
                         '<b>' . $configObject->getRefundPercent() . '</b>%'
                     );
@@ -238,6 +242,7 @@ $depResearchAreas = array_filter(
                         <span>
                             <?php 
                                 echo sprintf(
+                                    /* translators: %s: configured attack metric name. */
                                     esc_html__('%s points', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getMilitaryAttackName(true)
                                 );
@@ -262,6 +267,7 @@ $depResearchAreas = array_filter(
                         <span>
                             <?php 
                                 echo sprintf(
+                                    /* translators: %s: configured defense metric name. */
                                     esc_html__('%s points', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getMilitaryDefenseName(true)
                                 );

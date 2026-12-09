@@ -33,6 +33,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
                 <?php echo Stephino_Rpg_Db::get()->modelCities()->getName($newCityId);?>
             </span>
             <?php echo sprintf(
+                /* translators: %s: configured name of the newly acquired city type. */
                 esc_html__('%s is now part of our empire!', 'wp-rpg'),
                 '(<b>' . $newCityConfigName . '</b>)'
             );?>
