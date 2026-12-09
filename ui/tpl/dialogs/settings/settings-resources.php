@@ -75,7 +75,8 @@
                                         data-html="true"
                                         title="<?php 
                                             echo esc_attr(sprintf(
-                                                __('%s of %s total storage', 'wp-rpg'),
+                                                /* translators: 1: amount stored, 2: storage capacity. */
+                                                __('%1$s of %2$s total storage', 'wp-rpg'),
                                                 '<b>' . number_format($resInfoValue) . '</b>',
                                                 '<b>' . number_format($resInfoMax) . '</b>'
                                             ));

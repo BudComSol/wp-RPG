@@ -37,6 +37,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Attack extends Stephino_Rpg_Renderer_Aja
         if (null === $defenderCityInfo = Stephino_Rpg_Db::get()->tableCities()->getById($defenderCityId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -87,6 +88,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_Attack extends Stephino_Rpg_Renderer_Aja
         if (null === $defenderCityData = Stephino_Rpg_Db::get()->tableCities()->getById($defenderCityId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )

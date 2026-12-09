@@ -35,6 +35,7 @@ class Stephino_Rpg_Db_Model_Entities extends Stephino_Rpg_Db_Model {
         if (!is_array($cityData = $this->getDb()->tableCities()->getById($cityId))) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: name of the city type. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -68,6 +69,7 @@ class Stephino_Rpg_Db_Model_Entities extends Stephino_Rpg_Db_Model {
         if (null === $buildingConfiguration = $entityConfiguration->getBuilding()) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: name of the building type. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )

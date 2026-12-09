@@ -51,7 +51,8 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
             <li><?php echo esc_html__('Upgrades are instantaneous', 'wp-rpg');?></li>
             <li><?php 
                 echo sprintf(
-                    esc_html__('%s: Players can anonymously upgrade them where they have established at least one %s', 'wp-rpg'),
+                    /* translators: 1: configured name for island statues, 2: configured name for a city. */
+                    esc_html__('%1$s: Players can anonymously upgrade them where they have established at least one %2$s', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandStatuesName(true),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                 );

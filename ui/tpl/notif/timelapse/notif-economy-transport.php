@@ -22,7 +22,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
         <?php if ($transportReturned):?>
             <?php 
                 echo sprintf(
-                    esc_html__('Transport returned from %s to %s', 'wp-rpg'),
+                    /* translators: 1: city the transport returned from, 2: city it returned to. */
+                    esc_html__('Transport returned from %1$s to %2$s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . $toCityId . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($toCityId)
                     . '</span>',
@@ -34,7 +35,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
         <?php else:?>
             <?php 
                 echo sprintf(
-                    esc_html__('Transport from %s arrived at %s', 'wp-rpg'),
+                    /* translators: 1: city the transport left, 2: destination city. */
+                    esc_html__('Transport from %1$s arrived at %2$s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . $fromCityId . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                     . '</span>',

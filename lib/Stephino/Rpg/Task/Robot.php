@@ -632,6 +632,7 @@ class Stephino_Rpg_Task_Robot {
             if ($costValue > $costBalance) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: name of the missing resource. */
                         __('More %s needed', 'wp-rpg'),
                         $costName
                     )

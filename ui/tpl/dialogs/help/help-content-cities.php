@@ -54,6 +54,7 @@
             <p>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: configured name for city. */
                         esc_html__('You may not choose this type of %s as your empire\'s metropolis', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                     );
@@ -67,6 +68,7 @@
     <h6 class="heading">
         <span><?php 
             echo sprintf(
+                /* translators: %s: configured name for city. */
                 esc_html__('Metrics: %s', 'wp-rpg'),
                 Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
             );

@@ -41,6 +41,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
             <?php echo esc_html__('Congratulations!', 'wp-rpg');?>
             <?php 
                 echo sprintf(
+                    /* translators: %s: tutorial step number and name. */
                     esc_html__('For reaching step %s of the tutorial, you have received', 'wp-rpg'),
                     '<b>' . intval($tutorialConfigId) . '</b> (<i>' . $tutorialName . '</i>)'
                 );

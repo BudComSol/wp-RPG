@@ -46,8 +46,10 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
         <?php 
             echo '<b>' . $entityName . '</b>: ' . sprintf(
                 Stephino_Rpg_Db_Table_Queues::ITEM_TYPE_UNIT == $entityType
-                    ? esc_html__('recruitment finished in %s', 'wp-rpg')
-                    : esc_html__('construction finished in %s', 'wp-rpg'),
+                    ? /* translators: %s: city where recruitment finished. */
+                    esc_html__('recruitment finished in %s', 'wp-rpg')
+                    : /* translators: %s: city where construction finished. */
+                    esc_html__('construction finished in %s', 'wp-rpg'),
                 '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $entityCityId) . '">'
                     . Stephino_Rpg_Db::get()->modelCities()->getName($entityCityId)
                 . '</span>'

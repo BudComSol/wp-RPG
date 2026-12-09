@@ -57,6 +57,7 @@ $configUnlocks = Stephino_Rpg_Utils_Config::getUnlocks($configObject);
                         </span>
                         <?php 
                             echo sprintf(
+                                /* translators: %s: required level. */
                                 esc_html__('at level %s', 'wp-rpg'),
                                 '<b>' . $configUnlockedLevel . '</b>'
                             );

@@ -49,6 +49,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         if (!is_array($buildingData)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for building. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
@@ -74,6 +75,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         if ($workersAllotted > $workersCapacity) {
             throw new Exception(
                 sprintf(
+                    /* translators: %d: maximum number of workers. */
                     __('Cannot assign more than %d workers', 'wp-rpg'),
                     $workersCapacity
                 )
@@ -138,6 +140,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         if (!is_array($buildingData)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for building. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
@@ -436,6 +439,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Building extends Stephino_Rpg_Renderer_A
         if (!is_array($buildingData)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for building. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )

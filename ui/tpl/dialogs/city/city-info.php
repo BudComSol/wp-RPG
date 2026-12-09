@@ -62,6 +62,7 @@
                         <?php else:?>
                             <?php 
                                 echo sprintf(
+                                    /* translators: %s: player name. */
                                     esc_html__('Profile of %s', 'wp-rpg'),
                                     '<b>' . esc_html(Stephino_Rpg_Utils_Lingo::getUserName($userInfo)) . '</b>'
                                 );
@@ -76,6 +77,7 @@
                         data-click-args="city,<?php echo $cityData[Stephino_Rpg_Db_Table_Cities::COL_ID];?>">
                         <span><?php 
                             echo sprintf(
+                                /* translators: %s: configured name for city. */
                                 esc_html__('Visit %s', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                             );
@@ -89,6 +91,7 @@
                             data-click-args="<?php echo intval($cityData[Stephino_Rpg_Db_Table_Cities::COL_ID]);?>">
                             <span><?php 
                                 echo sprintf(
+                                    /* translators: %s: configured name for city. */
                                     esc_html__('Attack %s', 'wp-rpg'),
                                     Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                                 );

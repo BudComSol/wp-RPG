@@ -41,6 +41,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: configured name for research fields. */
                         esc_html__('%s: affect all bases regardless of where they were completed', 'wp-rpg'),
                         '<b>' . Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true) . '</b>'
                     );

@@ -41,7 +41,8 @@
     <p>
         <?php 
             echo sprintf(
-                esc_html__('Buy %s version %s to unlock the Game Mechanics, enable PayPal micro-transactions and more!', 'wp-rpg'),
+                /* translators: 1: Pro plugin name, 2: minimum Pro version. */
+                esc_html__('Buy %1$s version %2$s to unlock the Game Mechanics, enable PayPal micro-transactions and more!', 'wp-rpg'),
                 '<b>' . Stephino_Rpg::PLUGIN_NAME . ' Pro</b>',
                 '<b>' . Stephino_Rpg::PLUGIN_VERSION_PRO . '+</b>'
             );

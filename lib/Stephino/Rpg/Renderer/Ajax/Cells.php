@@ -185,6 +185,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
         if (!isset($data[self::REQUEST_ISLAND_ID])) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
@@ -196,6 +197,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
         if (null === $islandData = Stephino_Rpg_Db::get()->tableIslands()->getById($islandId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
@@ -211,6 +213,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
             ->getById($islandData[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_CONFIG_ID])) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
@@ -223,6 +226,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
             ->getById($islandData[Stephino_Rpg_Db_Table_Islands::COL_ISLAND_STATUE_CONFIG_ID])) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island statue. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandStatueName()
                 )
@@ -463,6 +467,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
         if (!count($buildingsData)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -473,6 +478,7 @@ class Stephino_Rpg_Renderer_Ajax_Cells {
         if (null === $configCity) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )

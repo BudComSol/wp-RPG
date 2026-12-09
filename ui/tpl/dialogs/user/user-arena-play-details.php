@@ -107,7 +107,8 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
         <div class="col-12 col-lg-6">
             <span class="label" data-html="true" title="<?php 
                 echo esc_attr(sprintf(
-                    __('Started %s, finished %s', 'wp-rpg'),
+                    /* translators: 1: number of times started, 2: number of times finished. */
+                    __('Started %1$s, finished %2$s', 'wp-rpg'),
                     '<b>' . number_format($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_STARTED] + 1) . '</b>&times;',
                     '<b>' . number_format($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED]) . '</b>&times;'
                 ));
@@ -121,6 +122,7 @@ $ptfApproved = (Stephino_Rpg_Db_Table_Ptfs::PTF_REVIEW_APPROVED === $ptfRow[Step
         <div class="col-12 col-lg-6">
             <span class="label" data-html="true" title="<?php 
                 echo esc_attr(sprintf(
+                    /* translators: %s: number of times won. */
                     __('Won %s', 'wp-rpg'),
                     '<b>' . number_format($ptfRow[Stephino_Rpg_Db_Table_Ptfs::COL_PTF_FINISHED_WON]) . '</b>&times;'
                 ));

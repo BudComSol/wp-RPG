@@ -91,7 +91,8 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
                     <li>
                         <?php 
                             echo sprintf(
-                                esc_html__('%s - Queues per %s', 'wp-rpg'),
+                                /* translators: 1: configured name for buildings, 2: configured name for a city. */
+                                esc_html__('%1$s - Queues per %2$s', 'wp-rpg'),
                                 '<b>' . Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true) . '</b>',
                                 Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                             );
@@ -104,7 +105,8 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
                     <li>
                         <?php 
                             echo sprintf(
-                                esc_html__('%s - Queues per %s', 'wp-rpg'),
+                                /* translators: 1: configured names for units and ships, 2: configured name for a city. */
+                                esc_html__('%1$s - Queues per %2$s', 'wp-rpg'),
                                 '<b>' . Stephino_Rpg_Config::get()->core()->getConfigUnitsName(true) . '/'  . Stephino_Rpg_Config::get()->core()->getConfigShipsName(true) . '</b>',
                                 Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                             );
@@ -117,7 +119,8 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
                     <li>
                         <?php 
                         echo sprintf(
-                                esc_html__('%s - Queues in %s (total)', 'wp-rpg'),
+                                /* translators: 1: configured name for research fields, 2: configured name for cities. */
+                                esc_html__('%1$s - Queues in %2$s (total)', 'wp-rpg'),
                                 '<b>' . Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true) . '</b>',
                                 Stephino_Rpg_Config::get()->core()->getConfigCitiesName(true)
                             );
@@ -144,6 +147,7 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
                     <li>
                         <?php 
                             echo sprintf(
+                                /* translators: %s: configured name for buildings. */
                                 esc_html__('%s - construction', 'wp-rpg'),
                                 '<b>' . Stephino_Rpg_Config::get()->core()->getConfigBuildingsName(true) . '</b>'
                             );
@@ -154,6 +158,7 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
                     <li>
                         <?php 
                             echo sprintf(
+                                /* translators: %s: configured names for units and ships. */
                                 esc_html__('%s - production', 'wp-rpg'),
                                 '<b>' . Stephino_Rpg_Config::get()->core()->getConfigUnitsName(true) . '/' . Stephino_Rpg_Config::get()->core()->getConfigShipsName(true) . '</b>'
                             );
@@ -164,6 +169,7 @@ $productionData = Stephino_Rpg_Renderer_Ajax_Action::getProductionData($configOb
                     <li>
                         <?php 
                             echo sprintf(
+                                /* translators: %s: configured name for research fields. */
                                 esc_html__('%s - completion', 'wp-rpg'),
                                 '<b>' . Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true) . '</b>'
                             );

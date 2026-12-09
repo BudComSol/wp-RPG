@@ -172,7 +172,7 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                                     name="themeName" 
                                     id="themeName" 
                                     autocomplete="off"
-                                    placeholder="<?php echo esc_attr__('Theme name');?>..." />
+                                    placeholder="<?php echo esc_attr__('Theme name', 'wp-rpg');?>..." />
                             </div>
                         </div>
                         <div class="row form-row">
@@ -181,6 +181,7 @@ $themeSlug = Stephino_Rpg_Utils_Sanitizer::getTheme();
                                     <h4><?php echo esc_html__('License', 'wp-rpg');?></h4>
                                     <div class="param-desc">
                                         <?php echo sprintf(
+                                            /* translators: %s: theme license name. */
                                             esc_html__('All themes are licensed under %s', 'wp-rpg'),
                                             Stephino_Rpg_Theme::LICENSE_NAME
                                         );?>

@@ -54,6 +54,7 @@ class Stephino_Rpg_Renderer_Ajax_Action_Sentry extends Stephino_Rpg_Renderer_Aja
         if (strlen($newSentryName) > Stephino_Rpg_Db_Model_Sentries::MAX_LENGTH_NAME) {
             throw new Exception(
                 sprintf(
+                    /* translators: %d: maximum name length in characters. */
                     __('The name is too long, please keep it shorter than %d characters', 'wp-rpg'),
                     Stephino_Rpg_Db_Model_Sentries::MAX_LENGTH_NAME
                 )

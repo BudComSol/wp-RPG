@@ -16,6 +16,7 @@
         <div class="text-center">
             <?php 
                 echo sprintf(
+                    /* translators: %s: configured name of the traded resource. */
                     esc_html__(
                         'You have no %s to trade', 
                         'wp-rpg'

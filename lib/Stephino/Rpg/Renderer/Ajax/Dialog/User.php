@@ -153,6 +153,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         if (floor($userData[Stephino_Rpg_Db_Table_Users::COL_USER_RESOURCE_GEM]) <= 0) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured gem resource name. */
                     __('Insufficient resources (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getResourceGemName()
                 )
@@ -163,6 +164,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_User extends Stephino_Rpg_Renderer_Ajax_
         if ($tradeRatio <= 0) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: name of the item being traded. */
                     __('Buying %s is not allowed', 'wp-rpg'),
                     $tradeName
                 )

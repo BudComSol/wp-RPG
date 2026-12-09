@@ -24,7 +24,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
             <?php if ($currentUser && !is_array($payloadArray)):?>
                 <?php 
                     echo sprintf(
-                        esc_html__('A spy from %s tried to infiltrate %s', 'wp-rpg'),
+                        /* translators: 1: spy's origin city, 2: target city. */
+                        esc_html__('A spy from %1$s tried to infiltrate %2$s', 'wp-rpg'),
                         '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                             . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                         . '</span>',
@@ -37,7 +38,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
                 <?php if (is_array($payloadArray)):?>
                     <?php 
                         echo sprintf(
-                            esc_html__('Our spy managed to infiltrate into %s and will return to %s with details', 'wp-rpg'),
+                            /* translators: 1: infiltrated city, 2: spy's home city. */
+                            esc_html__('Our spy managed to infiltrate into %1$s and will return to %2$s with details', 'wp-rpg'),
                             '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $toCityId) . '">'
                                 . Stephino_Rpg_Db::get()->modelCities()->getName($toCityId)
                             . '</span>',
@@ -49,6 +51,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
                 <?php else:?>
                     <?php 
                         echo sprintf(
+                            /* translators: %s: city where the spy was caught. */
                             esc_html__('Our spy was caught in %s', 'wp-rpg'),
                             '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $toCityId) . '">'
                                 . Stephino_Rpg_Db::get()->modelCities()->getName($toCityId)
@@ -60,6 +63,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
         <?php else:?>
             <?php 
                 echo sprintf(
+                    /* translators: %s: city targeted by the spy. */
                     esc_html__('Spy mission report for %s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $toCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($toCityId)

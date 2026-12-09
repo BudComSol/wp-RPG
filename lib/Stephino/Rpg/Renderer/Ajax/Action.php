@@ -582,6 +582,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $islandId || $islandId <= 0) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
@@ -611,6 +612,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $islandData) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
@@ -623,6 +625,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         )) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
@@ -635,6 +638,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         )) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for island statue. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandStatueName()
                 )
@@ -914,6 +918,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
                 if ($exceptionOnFail) {
                     throw new Exception(
                         sprintf(
+                            /* translators: %s: configuration object's PHP class. */
                             __('No traits defined for "%s"', 'wp-rpg'),
                             get_class($configObject)
                         )
@@ -1341,6 +1346,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityId || $cityId <= 0) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -1365,6 +1371,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityInfo) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -1447,6 +1454,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityId || $cityId <= 0) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -1455,6 +1463,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $buildingConfigId || $buildingConfigId <= 0) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for building. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
@@ -1465,6 +1474,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $buildingConfig = Stephino_Rpg_Config::get()->buildings()->getById($buildingConfigId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for building. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
@@ -1500,6 +1510,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityData) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -2154,6 +2165,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityId || $cityId <= 0) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -2172,6 +2184,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $entityConfigId || $entityConfigId <= 0) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: entity type. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     __('entity', 'wp-rpg')
                 )
@@ -2236,6 +2249,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $cityData) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Not found (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -2472,6 +2486,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
         if (null === $researchAreaConfig = Stephino_Rpg_Config::get()->researchAreas()->getById($researchAreaConfigId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for research area. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigResearchAreaName()
                 )
@@ -3193,6 +3208,7 @@ class Stephino_Rpg_Renderer_Ajax_Action {
             if (!$refund && $costValue > $costBalance) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: name of the missing resource. */
                         __('Insufficient resources (%s)', 'wp-rpg'),
                         $costName
                     )

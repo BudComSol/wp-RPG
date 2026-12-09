@@ -352,6 +352,7 @@ class Stephino_Rpg_Renderer_Ajax_Admin {
         if (!preg_match('%\.' . $matches[1] . '$%i', $_FILES['file']['name'])) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: expected file extension. */
                     __('Invalid file extension, expecting "%s"', 'wp-rpg'),
                     '.' . strtolower($matches[1])
                 )

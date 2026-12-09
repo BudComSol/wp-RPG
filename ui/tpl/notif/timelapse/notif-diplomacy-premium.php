@@ -35,14 +35,16 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
             echo (
                 null !== $premiumModifierConfig
                     ? sprintf(
-                        esc_html__('Premium modifier %s has expired after %s', 'wp-rpg'),
+                        /* translators: 1: premium modifier name and quantity, 2: duration. */
+                        esc_html__('Premium modifier %1$s has expired after %2$s', 'wp-rpg'),
                         '<b><span data-effect="help" data-effect-args="' . $premiumModifierConfig->keyCollection() . ',' . $premiumModifierConfig->getId() . '">'
                             . $premiumModifierConfig->getName(true)
                             . '</span></b> <b>&times;' . abs((int) $premiumQuantity) . '</b>',
                         $premiumModiferExpire
                     )
                     : sprintf(
-                        esc_html__('Unknown premium modifier %s has expired after %s', 'wp-rpg'),
+                        /* translators: 1: premium modifier quantity, 2: duration. */
+                        esc_html__('Unknown premium modifier %1$s has expired after %2$s', 'wp-rpg'),
                         '<b>&times;'. abs((int) $premiumQuantity) . '</b>',
                         $premiumModiferExpire
                     )

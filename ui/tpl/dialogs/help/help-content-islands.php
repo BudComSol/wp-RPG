@@ -53,6 +53,7 @@ $costTitle = esc_html__('Colonization costs', 'wp-rpg');
             <?php 
                 if ($citySlotsCount > 0) {
                     echo sprintf(
+                        /* translators: %s: maximum number and configured name of cities. */
                         esc_html__('This can host a maximum of %s', 'wp-rpg'),
                         '<b>' . $citySlotsCount . '</b> ' . Stephino_Rpg_Config::get()->core()->getConfigCitiesName(true)
                     );

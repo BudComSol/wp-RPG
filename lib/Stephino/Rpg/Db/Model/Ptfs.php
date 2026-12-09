@@ -347,6 +347,7 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
         if ($preDefPtfWidth < self::PTF_MIN_WIDTH) {
             throw new Exception(
                 sprintf(
+                    /* translators: %d: minimum tile set width. */
                     __('Width must be greater than %d', 'wp-rpg'),
                     self::PTF_MIN_WIDTH
                 )
@@ -358,6 +359,7 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
         if ($preDefPtfHeight < self::PTF_MIN_HEIGHT) {
             throw new Exception(
                 sprintf(
+                    /* translators: %d: minimum tile set height. */
                     __('Height must be greater than %d', 'wp-rpg'),
                     self::PTF_MIN_HEIGHT
                 )
@@ -386,7 +388,8 @@ class Stephino_Rpg_Db_Model_Ptfs extends Stephino_Rpg_Db_Model {
         if (count($tileSetC) !== $preDefPtfWidth * $preDefPtfHeight) {
             throw new Exception(
                 sprintf(
-                    __('Invalid tile set size (%d instead of %d)', 'wp-rpg'),
+                    /* translators: 1: actual number of tiles, 2: expected number of tiles. */
+                    __('Invalid tile set size (%1$d instead of %2$d)', 'wp-rpg'),
                     count($tileSetC),
                     $preDefPtfWidth * $preDefPtfHeight
                 )

@@ -49,6 +49,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         if (null === $cityConfig) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -111,6 +112,7 @@ class Stephino_Rpg_Renderer_Ajax_Dialog_City extends Stephino_Rpg_Renderer_Ajax_
         if (null === $cityConfig) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )

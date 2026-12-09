@@ -274,14 +274,16 @@
                             name="message-subject" 
                             class="form-control mb-2" 
                             placeholder="<?php echo esc_attr__('Subject', 'wp-rpg');?> (<?php
-                                    echo sprintf(esc_attr__('max. %d characters', 'wp-rpg'), Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT);
+                                    echo sprintf(/* translators: %d: maximum subject length in characters. */
+                                    esc_attr__('max. %d characters', 'wp-rpg'), Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT);
                             ?>)" 
                             maxlength="<?php echo Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_SUBJECT;?>" />
                         <textarea 
                             name="message-content" 
                             class="form-control mb-2" 
                             placeholder="<?php echo esc_html__('Message', 'wp-rpg');?> (<?php
-                                    echo sprintf(esc_attr__('max. %d characters', 'wp-rpg'), Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT);
+                                    echo sprintf(/* translators: %d: maximum message length in characters. */
+                                    esc_attr__('max. %d characters', 'wp-rpg'), Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT);
                                ?>), **Markdown**" 
                             maxlength="<?php echo Stephino_Rpg_Db_Model_Messages::MAX_LENGTH_CONTENT;?>"></textarea>
                         <button

@@ -65,6 +65,7 @@ class Stephino_Rpg_Db_Model_Islands extends Stephino_Rpg_Db_Model {
         if (!$islandCitySlotsValid) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: name of the city type. */
                     __('Invalid slots configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -82,6 +83,7 @@ class Stephino_Rpg_Db_Model_Islands extends Stephino_Rpg_Db_Model {
         if (null === $configIslandStatueObject) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: name of the island statue type. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandStatueName()
                 )
@@ -95,6 +97,7 @@ class Stephino_Rpg_Db_Model_Islands extends Stephino_Rpg_Db_Model {
         )) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: name of the island type. */
                     __('Could not create (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )
@@ -125,6 +128,7 @@ class Stephino_Rpg_Db_Model_Islands extends Stephino_Rpg_Db_Model {
             // Inform the user
             throw new Exception(
                 sprintf(
+                    /* translators: %s: name of the island type. */
                     __('Could not update name (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                 )

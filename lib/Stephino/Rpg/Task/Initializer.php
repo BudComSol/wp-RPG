@@ -137,6 +137,7 @@ class Stephino_Rpg_Task_Initializer {
                 if (null === $islandConfig) {
                     throw new Exception(
                         sprintf(
+                            /* translators: %s: configured name for island. */
                             __('Invalid configuration (%s)', 'wp-rpg'),
                             Stephino_Rpg_Config::get()->core()->getConfigIslandName()
                         )

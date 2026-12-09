@@ -46,8 +46,10 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
             <?php 
                 echo sprintf(
                     $challengeSuccessful
-                        ? __('We were successful in defeating our opponent in %s and improved %s', 'wp-rpg')
-                        : __('We could not defeat our opponent in %s and improve %s', 'wp-rpg'),
+                        ? /* translators: 1: challenged city, 2: improved challenge ability. */
+                        __('We were successful in defeating our opponent in %1$s and improved %2$s', 'wp-rpg')
+                        : /* translators: 1: challenged city, 2: challenge ability that would have improved. */
+                        __('We could not defeat our opponent in %1$s and improve %2$s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $toCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($toCityId)
                     . '</span>',
@@ -73,8 +75,10 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 4)):
             <?php 
                 echo sprintf(
                     !$challengeSuccessful
-                        ? __('We were successful in defending against a challenger from %s', 'wp-rpg')
-                        : __('We could not defend against a challenger from %s', 'wp-rpg'),
+                        ? /* translators: %s: challenger's city. */
+                        __('We were successful in defending against a challenger from %s', 'wp-rpg')
+                        : /* translators: %s: challenger's city. */
+                        __('We could not defend against a challenger from %s', 'wp-rpg'),
                     '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $fromCityId) . '">'
                         . Stephino_Rpg_Db::get()->modelCities()->getName($fromCityId)
                     . '</span>'

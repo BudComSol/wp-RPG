@@ -250,8 +250,10 @@ class Stephino_Rpg_WordPress_RestApi extends WP_REST_Controller {
         if ($resultUser instanceof WP_User) {
             echo sprintf(
                 null !== $resultPassword
-                    ? __('Welcome to %s!', 'wp-rpg')
-                    : __('Welcome back to %s!', 'wp-rpg'),
+                    ? /* translators: %s: game name. */
+                    __('Welcome to %s!', 'wp-rpg')
+                    : /* translators: %s: game name. */
+                    __('Welcome back to %s!', 'wp-rpg'),
                 '<b>' . Stephino_Rpg_Config::get()->core()->getName(true) . '</b>'
             );
         } else {

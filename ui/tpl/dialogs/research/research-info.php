@@ -112,7 +112,8 @@
                                         <span>
                                             <?php 
                                                 echo sprintf(
-                                                    esc_html__('Sets %s abundance to %s for all bases', 'wp-rpg'),
+                                                    /* translators: 1: resource name, 2: abundance percentage. */
+                                                    esc_html__('Sets %1$s abundance to %2$s for all bases', 'wp-rpg'),
                                                     '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra1Name(true). '</b>',
                                                     '<b>100</b>%'
                                                 );
@@ -128,7 +129,8 @@
                                         <span>
                                             <?php 
                                                 echo sprintf(
-                                                    esc_html__('Sets %s abundance to %s for all bases', 'wp-rpg'),
+                                                    /* translators: 1: resource name, 2: abundance percentage. */
+                                                    esc_html__('Sets %1$s abundance to %2$s for all bases', 'wp-rpg'),
                                                     '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra2Name(true). '</b>',
                                                     '<b>100</b>%'
                                                 );
@@ -207,7 +209,8 @@
     <div class="alert alert-warning">
         <?php 
             echo sprintf(
-                esc_html__('%: none defined for this %s', 'wp-rpg'),
+                /* translators: 1: research fields, 2: research area. */
+                esc_html__('%1$s: none defined for this %2$s', 'wp-rpg'),
                 Stephino_Rpg_Config::get()->core()->getConfigResearchFieldsName(true),
                 Stephino_Rpg_Config::get()->core()->getConfigResearchAreaName(true)
             );

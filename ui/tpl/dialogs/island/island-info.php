@@ -61,7 +61,8 @@
                 <span>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s abundance: %s', 'wp-rpg'),
+                            /* translators: 1: resource name, 2: abundance percentage. */
+                            esc_html__('%1$s abundance: %2$s', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra1Name(true). '</b>',
                             '<b>' . $islandConfig->getResourceExtra1Abundance() . '</b>%'
                         );
@@ -75,7 +76,8 @@
                 <span>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s abundance: %s', 'wp-rpg'),
+                            /* translators: 1: resource name, 2: abundance percentage. */
+                            esc_html__('%1$s abundance: %2$s', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getResourceExtra2Name(true). '</b>',
                             '<b>' . $islandConfig->getResourceExtra2Abundance() . '</b>%'
                         );

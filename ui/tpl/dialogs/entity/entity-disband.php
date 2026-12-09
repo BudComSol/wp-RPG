@@ -35,8 +35,10 @@
                     <?php 
                         echo sprintf(
                             $entityConfig->getDisbandablePopulation() > 0
-                                ? __('Disbanding these entities will generate %s in this %s', 'wp-rpg')
-                                : __('Disbanding these entities will not generate %s in this %s', 'wp-rpg'),
+                                ? /* translators: 1: configured population metric name, 2: configured city name. */
+                                __('Disbanding these entities will generate %1$s in this %2$s', 'wp-rpg')
+                                : /* translators: 1: configured population metric name, 2: configured city name. */
+                                __('Disbanding these entities will not generate %1$s in this %2$s', 'wp-rpg'),
                             '<b>' . Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true) . '</b>',
                             Stephino_Rpg_Config::get()->core()->getConfigCityName(true)
                         );
@@ -63,6 +65,7 @@
                 <?php if ($entityConfig->getDisbandablePopulation() > 0):?>
                     <span><?php
                         echo sprintf(
+                            /* translators: %s: amount and configured name of the population metric. */
                             esc_html__('Disband for %s', 'wp-rpg'),
                             '<b data-role="populationReward">0</b> ' . Stephino_Rpg_Config::get()->core()->getMetricPopulationName(true)
                         );

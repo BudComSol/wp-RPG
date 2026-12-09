@@ -86,7 +86,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
                         title="<?php 
                             echo esc_attr(
                                 sprintf(
-                                    __('%s unlocked in %s', 'wp-rpg'),
+                                    /* translators: 1: unlocked object name, 2: city name. */
+                                    __('%1$s unlocked in %2$s', 'wp-rpg'),
                                     '<b>' . $unlockObject->getName(true) . '</b>',
                                     '<b>' . $unlockCityName . '</b>'
                                 )

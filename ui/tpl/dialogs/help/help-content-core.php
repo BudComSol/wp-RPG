@@ -37,6 +37,7 @@
         <li>
             <?php 
                 echo sprintf(
+                    /* translators: %s: link to the game master help section. */
                     esc_html__('They have full control over all players and %s', 'wp-rpg'),
                     '<span'
                         . ' data-effect="helpMenuItem"'
@@ -102,6 +103,7 @@
                 <?php 
                     echo $configObject->getSentryMaxLevel() > 0
                         ? sprintf(
+                            /* translators: %s: maximum ability level. */
                             __('The maximum level you can achieve for each ability is %s', 'wp-rpg'),
                             '<b>' . $configObject->getSentryMaxLevel() . '</b>'
                         )
@@ -116,6 +118,7 @@
             <?php if ($configObject->getSentryReward() > 0):?>
                 <li>
                     <?php echo sprintf(
+                        /* translators: %s: configured gem resource name. */
                         esc_html__('You will also earn rewards (%s)', 'wp-rpg'),
                         '<b>' . $configObject->getResourceGemName(true) . '</b>'
                     );?>
@@ -125,12 +128,14 @@
                 <li>
                     <?php 
                         echo sprintf(
+                            /* translators: %s: success probability. */
                             esc_html__('%s chance of success or lower: you will receive the entire reward', 'wp-rpg'),
                             '<b>50%</b>'
                         );?><br/>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s chance of success: your final reward will be reduced to %s', 'wp-rpg'),
+                            /* translators: 1: success probability, 2: reward percentage. */
+                            esc_html__('%1$s chance of success: your final reward will be reduced to %2$s', 'wp-rpg'),
                             '<b>100%</b>',
                             '<b>' . $configObject->getSentryOPYield() . '%</b>'
                         );
@@ -188,6 +193,7 @@
 <div class="col-12 p-2 <?php echo (Stephino_Rpg_Renderer_Ajax_Dialog_Help::CORE_SECTION_CITY_RES == $itemId ? 'framed active' : '');?>">
     <h6 class="heading"><span><?php 
         echo sprintf(
+            /* translators: %s: configured name for a city. */
             esc_html__('%s: resources', 'wp-rpg'),
             $configObject->getConfigCityName(true)
         );
@@ -195,6 +201,7 @@
     <div class="col-12 text-center">
         <?php 
             echo sprintf(
+                /* translators: %s: configured name for cities. */
                 esc_html__('These resources are generated and stored in: %s', 'wp-rpg'),
                 $configObject->getConfigCitiesName(true)
             );
@@ -260,6 +267,7 @@
     <h6 class="heading">
         <span><?php 
             echo sprintf(
+                /* translators: %s: configured name for a city. */
                 esc_html__('%s: metrics', 'wp-rpg'),
                 $configObject->getConfigCityName(true)
             );
@@ -268,6 +276,7 @@
     <div class="col-12 text-center">
         <?php 
             echo sprintf(
+                /* translators: %s: configured name for a city. */
                 esc_html__('%s: these metrics are not affected by workers', 'wp-rpg'),
                 $configObject->getConfigCityName(true)
             );
@@ -314,6 +323,7 @@
         <li>
             <?php 
                 echo sprintf(
+                    /* translators: %s: keyboard shortcut. */
                     esc_html__('You can toggle the game console visibility with %s', 'wp-rpg'),
                     '<b>Alt+Ctrl+C</b>'
                 );
@@ -335,7 +345,8 @@
             <li>
                 <?php 
                     echo sprintf(
-                        esc_html__('%s for each upgrade (%s) multiplied by level', 'wp-rpg'),
+                        /* translators: 1: points gained or lost, 2: configured building name. */
+                        esc_html__('%1$s for each upgrade (%2$s) multiplied by level', 'wp-rpg'),
                         '<b>' . ($configObject->getScoreQueueBuilding() > 0 ? '+' : '') . $configObject->getScoreQueueBuilding() . '</b> ' 
                             . _n('point', 'points', $configObject->getScoreQueueBuilding(), 'wp-rpg'),
                         $configObject->getConfigBuildingName(true)
@@ -347,6 +358,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: points gained or lost. */
                         esc_html__('%s for each entity recruited', 'wp-rpg'),
                         '<b>' . ($configObject->getScoreQueueEntity() > 0 ? '+' : '') . $configObject->getScoreQueueEntity() . '</b> '
                             . _n('point', 'points', $configObject->getScoreQueueEntity(), 'wp-rpg')
@@ -358,7 +370,8 @@
             <li>
                 <?php 
                     echo sprintf(
-                        esc_html__('%s for each upgrade (%s) multiplied by level', 'wp-rpg'),
+                        /* translators: 1: points gained or lost, 2: configured research field name. */
+                        esc_html__('%1$s for each upgrade (%2$s) multiplied by level', 'wp-rpg'),
                         '<b>' . ($configObject->getScoreQueueResearch() > 0 ? '+' : '') . $configObject->getScoreQueueResearch() . '</b> ' 
                             . _n('point', 'points', $configObject->getScoreQueueResearch(), 'wp-rpg'),
                         $configObject->getConfigResearchFieldName(true)
@@ -370,6 +383,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: points gained or lost. */
                         esc_html__('%s for each defeat', 'wp-rpg'),
                         '<b>' . ($configObject->getScoreBattleDefeat() > 0 ? '+' : '') . $configObject->getScoreBattleDefeat() . '</b> '
                             . _n('point', 'points', $configObject->getScoreBattleDefeat(), 'wp-rpg')
@@ -381,6 +395,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: points gained or lost. */
                         esc_html__('%s for each impasse', 'wp-rpg'),
                         '<b>' . ($configObject->getScoreBattleDraw() > 0 ? '+' : '') . $configObject->getScoreBattleDraw() . '</b> '
                             . _n('point', 'points', $configObject->getScoreBattleDraw(), 'wp-rpg')
@@ -392,6 +407,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: points gained or lost. */
                         esc_html__('%s for each victory', 'wp-rpg'),
                         '<b>' . ($configObject->getScoreBattleVictory() > 0 ? '+' : '') . $configObject->getScoreBattleVictory() . '</b> '
                             . _n('point', 'points', $configObject->getScoreBattleVictory(), 'wp-rpg')
@@ -403,6 +419,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: points gained or lost. */
                         esc_html__('%s for each game arena victory', 'wp-rpg'),
                         '<b>' . ($configObject->getPtfScore() > 0 ? '+' : '') . $configObject->getPtfScore() . '</b> '
                             . _n('point', 'points', $configObject->getPtfScore(), 'wp-rpg')
@@ -414,7 +431,8 @@
             <li>
                 <?php 
                     echo sprintf(
-                        esc_html__('%s for each challenge you win (%s)', 'wp-rpg'),
+                        /* translators: 1: points gained or lost, 2: configured name for sentries. */
+                        esc_html__('%1$s for each challenge you win (%2$s)', 'wp-rpg'),
                         '<b>' . ($configObject->getSentryScore() > 0 ? '+' : '') . $configObject->getSentryScore() . '</b> '
                             . _n('point', 'points', $configObject->getSentryScore(), 'wp-rpg'),
                         '<b>' . $configObject->getConfigSentriesName(true) . '</b>'
@@ -445,6 +463,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: reward amount and configured gem resource name. */
                         esc_html__('Win to get %s', 'wp-rpg'),
                         '<b>' . $configObject->getPtfRewardPlayer() . '</b> ' . $configObject->getResourceGemName(true)
                     );
@@ -456,6 +475,7 @@
                 <li>
                     <?php 
                         echo sprintf(
+                            /* translators: %s: reward amount and configured gem resource name. */
                             esc_html__('Earn %s each time a game you created is won', 'wp-rpg'),
                             '<b>' . $configObject->getPtfRewardAuthor() . '</b> ' . $configObject->getResourceGemName(true)
                         );
@@ -465,6 +485,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: maximum number of games. */
                         esc_html__('Each player can create a maximum of %s', 'wp-rpg'),
                         '<b>' . $configObject->getPtfAuthorLimit() . '</b> ' 
                             . esc_html(_n('game', 'games', $configObject->getPtfAuthorLimit(), 'wp-rpg'))
@@ -477,6 +498,7 @@
                 <?php 
                     if ($configObject->getPtfRewardResetHours() > 0) {
                         echo sprintf(
+                            /* translators: %s: reset period in hours. */
                             esc_html__('Rewards reset after %s', 'wp-rpg'),
                             '<b>' . $configObject->getPtfRewardResetHours() . '</b> ' 
                                 . esc_html(_n('hour', 'hours', $configObject->getPtfRewardResetHours(), 'wp-rpg'))
@@ -491,6 +513,7 @@
         <li><?php 
             echo $configObject->getPtfStrikes() > 1
                 ? sprintf(
+                    /* translators: %s: strike limit. */
                     esc_html__('Players are not allowed to edit or create games after %s strikes (suspended games)', 'wp-rpg'),
                     '<b>' . $configObject->getPtfStrikes() . '</b>'
                 )
@@ -507,7 +530,8 @@
                 <?php
                     if ($configObject->getInitialRobotsPerUser() > 0) {
                         echo sprintf(
-                            esc_html__('%s new %s are spawned for each player', 'wp-rpg'),
+                            /* translators: 1: number of robots, 2: singular or plural word for robots. */
+                            esc_html__('%1$s new %2$s are spawned for each player', 'wp-rpg'),
                             '<b>' . $configObject->getInitialRobotsPerUser() . '</b>',
                             _n('robot', 'robots', $configObject->getInitialRobotsPerUser(), 'wp-rpg')
                         );
@@ -519,6 +543,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: waiting period in hours. */
                         esc_html__('Robots wait for %s between attacks', 'wp-rpg'),
                         '<b>' . $configObject->getRobotsTimeout() . '</b> ' 
                             . esc_html(_n('hour', 'hours', $configObject->getRobotsTimeout(), 'wp-rpg'))
@@ -563,7 +588,8 @@
             <li>
                 <?php 
                     echo sprintf(
-                        esc_html__('Robots will challenge other players with %s'),
+                        /* translators: %s: name of the sentry type. */
+                        esc_html__('Robots will challenge other players with %s', 'wp-rpg'),
                         '</b>' . $configObject->getConfigSentriesName(true) . '</b>'
                     );
                 ?>
@@ -586,7 +612,8 @@
                 <?php if (count($configObject->cityInitialBuildings()) > 1):?>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s: when newly founded, they get the following %s:', 'wp-rpg'),
+                            /* translators: 1: configured name for cities, 2: configured name for buildings. */
+                            esc_html__('%1$s: when newly founded, they get the following %2$s:', 'wp-rpg'),
                             $configObject->getConfigCitiesName(true),
                             $configObject->getConfigBuildingsName(true)
                         );
@@ -611,7 +638,8 @@
                 ?>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s: Initialized with a level 1 %s', 'wp-rpg'),
+                            /* translators: 1: configured name for cities, 2: initial building name. */
+                            esc_html__('%1$s: Initialized with a level 1 %2$s', 'wp-rpg'),
                             $configObject->getConfigCitiesName(true),
                             '<span data-effect="helpMenuItem" data-effect-args="' . $cityInitialBuilding->keyCollection() . ',' . $cityInitialBuilding->getId() . '">'
                                 . $cityInitialBuilding->getName(true)
@@ -630,7 +658,8 @@
                     echo esc_html__('Contact between players is forbidden', 'wp-rpg');
                 } else {
                     echo sprintf(
-                        esc_html__('Each player can send a maximum of %s %s per day', 'wp-rpg'),
+                        /* translators: 1: message limit, 2: singular or plural word for messages. */
+                        esc_html__('Each player can send a maximum of %1$s %2$s per day', 'wp-rpg'),
                         '<b>' . $configObject->getMessageDailyLimit() . '</b>',
                         _n('message', 'messages', $configObject->getMessageDailyLimit(), 'wp-rpg')
                     );
@@ -640,6 +669,7 @@
         <li>
             <?php 
                 echo sprintf(
+                    /* translators: %s: maximum number of messages. */
                     esc_html__('Your inbox can hold a maximum of %s messages', 'wp-rpg'),
                     '<b>' . $configObject->getMessageInboxLimit() . '</b>'
                 );
@@ -648,7 +678,8 @@
         <li>
             <?php
                 echo sprintf(
-                    esc_html__('Messages are automatically deleted after %s %s', 'wp-rpg'),
+                    /* translators: 1: number of days, 2: singular or plural word for days. */
+                    esc_html__('Messages are automatically deleted after %1$s %2$s', 'wp-rpg'),
                     '<b>' . $configObject->getMessageMaxAge() . '</b>',
                     _n('day', 'days', $configObject->getMessageMaxAge(), 'wp-rpg')
                 );
@@ -658,7 +689,8 @@
             <?php 
                 if ($configObject->getTravelTime() > 0) {
                     echo sprintf(
-                        esc_html__('The distance between %s is traveled in %s seconds', 'wp-rpg'),
+                        /* translators: 1: configured name for cities, 2: travel time in seconds. */
+                        esc_html__('The distance between %1$s is traveled in %2$s seconds', 'wp-rpg'),
                         $configObject->getConfigCitiesName(true),
                         '<b>' . $configObject->getTravelTime() . '</b>'
                     );
@@ -671,7 +703,8 @@
             <?php 
                 if ($configObject->getInitialIslandsCount() > 0) {
                     echo sprintf(
-                        esc_html__('The game world was initialized with %s %s (empty)', 'wp-rpg'),
+                        /* translators: 1: number of islands, 2: configured singular or plural name for islands. */
+                        esc_html__('The game world was initialized with %1$s %2$s (empty)', 'wp-rpg'),
                         '<b>' . $configObject->getInitialIslandsCount() . '</b>',
                         1 == $configObject->getInitialIslandsCount()
                             ? $configObject->getConfigIslandName()
@@ -679,6 +712,7 @@
                     );
                 } else {
                     echo sprintf(
+                        /* translators: %s: configured name for islands. */
                         esc_html__('The game world was initialized with no %s', 'wp-rpg'),
                         $configObject->getConfigIslandsName()
                     );
@@ -689,12 +723,14 @@
             <?php 
                 if ($configObject->getInitialIslandsPerUser() > 0) {
                     echo sprintf(
-                        esc_html__('%s new %s are created for each player', 'wp-rpg'),
+                        /* translators: 1: number of islands, 2: configured name for islands. */
+                        esc_html__('%1$s new %2$s are created for each player', 'wp-rpg'),
                         '<b>' . $configObject->getInitialIslandsPerUser() . '</b>',
                         $configObject->getConfigIslandsName()
                     );
                 } else {
                     echo sprintf(
+                        /* translators: %s: configured name for islands. */
                         esc_html__('No new %s are created with new players', 'wp-rpg'),
                         $configObject->getConfigIslandsName()
                     );
@@ -705,7 +741,8 @@
             <?php 
                 if ($configObject->getRobotTimeLapsesPerRequest() > 0) {
                     echo sprintf(
-                        esc_html__('Each player action triggers %s %s by robots', 'wp-rpg'),
+                        /* translators: 1: number of actions, 2: singular or plural word for actions. */
+                        esc_html__('Each player action triggers %1$s %2$s by robots', 'wp-rpg'),
                         '<b>' . $configObject->getRobotTimeLapsesPerRequest() . '</b>',
                         _n('action', 'actions', $configObject->getRobotTimeLapsesPerRequest(), 'wp-rpg')
                     );
@@ -718,6 +755,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: cooldown in seconds. */
                         esc_html__('The cool-down period between time-lapse procedures is %s seconds for each player', 'wp-rpg'),
                         '<b>' . $configObject->getTimeLapseCooldown() . '</b>'
                     );
@@ -727,7 +765,8 @@
         <li>
             <?php 
                 echo sprintf(
-                    esc_html__('%s needs to be higher than %s to ensure growth of our bases (%s)', 'wp-rpg'),
+                    /* translators: 1: satisfaction metric name, 2: population metric name, 3: configured name for cities. */
+                    esc_html__('%1$s needs to be higher than %2$s to ensure growth of our bases (%3$s)', 'wp-rpg'),
                     '<b>' . $configObject->getMetricSatisfactionName(true) . '</b>',
                     '<b>' . $configObject->getMetricPopulationName(true) . '</b>',
                     $configObject->getConfigCitiesName(true)
@@ -757,6 +796,7 @@
         <li>
             <?php
                 echo sprintf(
+                    /* translators: %s: metropolis symbol. */
                     esc_html__('Metropolises are marked with "%s"', 'wp-rpg'),
                     '<b>' . Stephino_Rpg_Renderer_Ajax_Html::SYMBOL_CAPITAL . '</b>'
                 );
@@ -766,7 +806,8 @@
             <li>
                 <?php 
                     echo sprintf(
-                        esc_html__('Metropolises get a %s boost of %s', 'wp-rpg'),
+                        /* translators: 1: satisfaction metric name, 2: bonus percentage. */
+                        esc_html__('Metropolises get a %1$s boost of %2$s', 'wp-rpg'),
                         '<b>' . $configObject->getMetricSatisfactionName(true) . '</b>',
                         '<b>' . $configObject->getCapitalSatisfactionBonus() . '</b>%'
                     );
@@ -777,6 +818,7 @@
             <li>
                 <?php 
                     echo sprintf(
+                        /* translators: %s: configured name for a city. */
                         esc_html__('Players get the following resources with their first base (%s)', 'wp-rpg'),
                         $configObject->getConfigCityName()
                     );
@@ -798,7 +840,8 @@
             <li>
                 <?php 
                     echo sprintf(
-                        esc_html__('Players can trade %s for %s', 'wp-rpg'),
+                        /* translators: 1: amount and name of the gem resource, 2: amount and name of the gold resource. */
+                        esc_html__('Players can trade %1$s for %2$s', 'wp-rpg'),
                         '<b>' . number_format(1, 2) . '</b> ' . $configObject->getResourceGemName(true),
                         '<b>' . number_format($configObject->getGemToGoldRatio(), 2) . '</b> ' . $configObject->getResourceGoldName(true)
                     );
@@ -809,7 +852,8 @@
             <li>
                 <?php 
                     echo sprintf(
-                        esc_html__('Players can trade %s for %s', 'wp-rpg'),
+                        /* translators: 1: amount and name of the gem resource, 2: amount and name of the research resource. */
+                        esc_html__('Players can trade %1$s for %2$s', 'wp-rpg'),
                         '<b>' . number_format(1, 2) . '</b> ' . $configObject->getResourceGemName(true),
                         '<b>' . number_format($configObject->getGemToResearchRatio(), 2) . '</b> ' . $configObject->getResourceResearchName(true)
                     );
@@ -822,7 +866,8 @@
                 <li>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s - Queues per %s', 'wp-rpg'),
+                            /* translators: 1: configured name for buildings, 2: configured name for a city. */
+                            esc_html__('%1$s - Queues per %2$s', 'wp-rpg'),
                             '<b>' . $configObject->getConfigBuildingsName(true) . '</b>',
                             $configObject->getConfigCityName(true)
                         );
@@ -831,7 +876,8 @@
                 <li>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s - Queues per %s', 'wp-rpg'),
+                            /* translators: 1: configured names for units and ships, 2: configured name for a city. */
+                            esc_html__('%1$s - Queues per %2$s', 'wp-rpg'),
                             '<b>' . $configObject->getConfigUnitsName(true) . '/' . $configObject->getConfigShipsName(true) . '</b>',
                             $configObject->getConfigCityName(true)
                         );
@@ -840,7 +886,8 @@
                 <li>
                     <?php 
                         echo sprintf(
-                            esc_html__('%s - Queues in %s (total)', 'wp-rpg'),
+                            /* translators: 1: configured name for research fields, 2: configured name for cities. */
+                            esc_html__('%1$s - Queues in %2$s (total)', 'wp-rpg'),
                             '<b>' . $configObject->getConfigResearchFieldsName(true) . '</b>',
                             $configObject->getConfigCitiesName(true)
                         );

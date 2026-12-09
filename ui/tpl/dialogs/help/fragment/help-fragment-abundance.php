@@ -24,6 +24,7 @@
                         <b><?php echo Stephino_Rpg_Config::get()->core()->getResourceExtra1Name(true);?></b>
                         <?php 
                             echo sprintf(
+                                /* translators: %s: abundance percentage. */
                                 esc_html__('abundance of %s for all bases', 'wp-rpg'),
                                 '<b class="text-muted">100</b>%'
                             );
@@ -40,6 +41,7 @@
                         <b><?php echo Stephino_Rpg_Config::get()->core()->getResourceExtra2Name(true);?></b>
                         <?php 
                             echo sprintf(
+                                /* translators: %s: abundance percentage. */
                                 esc_html__('abundance of %s for all bases', 'wp-rpg'),
                                 '<b class="text-muted">100</b>%'
                             );

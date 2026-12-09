@@ -24,7 +24,8 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 5)):
             <div class="col-12">
                 <?php 
                     echo sprintf(
-                        esc_html__('%s has won your game, %s', 'wp-rpg'),
+                        /* translators: 1: player name, 2: game name. */
+                        esc_html__('%1$s has won your game, %2$s', 'wp-rpg'),
                         '<span data-click="userViewProfile" data-click-args="' . abs((int) $playerId) . '"><b>' . esc_html($playerName) . '</b></span>',
                         '<span data-click="dialog" data-click-args="dialogUserArenaPlay,' . abs((int) $ptfId) . '">'
                             . esc_html($ptfName)

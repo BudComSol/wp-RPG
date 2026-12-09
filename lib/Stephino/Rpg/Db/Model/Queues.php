@@ -73,6 +73,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         if (null === $buildingConfig = Stephino_Rpg_Config::get()->buildings()->getById($buildingConfigId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for building. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
@@ -114,6 +115,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         if (!is_array($cityRow)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for city. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigCityName()
                 )
@@ -132,6 +134,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
             if (null === $buildingId) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: configured name for building. */
                         __('Could not create (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                     )
@@ -175,6 +178,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         if (null === $researchFieldConfig = Stephino_Rpg_Config::get()->researchFields()->getById($researchFieldConfigId)) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for research field. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                 )
@@ -207,6 +211,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
             if (null === $researchFieldId) {
                 throw new Exception(
                     sprintf(
+                        /* translators: %s: configured name for research field. */
                         __('Could not create (%s)', 'wp-rpg'),
                         Stephino_Rpg_Config::get()->core()->getConfigResearchFieldName()
                     )
@@ -274,6 +279,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         if (null === $configBuilding = $configEntity->getBuilding()) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for building. */
                     __('Invalid configuration (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )
@@ -300,6 +306,7 @@ class Stephino_Rpg_Db_Model_Queues extends Stephino_Rpg_Db_Model {
         if (null === $buildingRow) {
             throw new Exception(
                 sprintf(
+                    /* translators: %s: configured name for building. */
                     __('Invalid ID (%s)', 'wp-rpg'),
                     Stephino_Rpg_Config::get()->core()->getConfigBuildingName()
                 )

@@ -40,14 +40,16 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 3)):
             echo (
                 $buildingLevel <= 1 
                     ? sprintf(
-                        esc_html__('%s constructed in %s', 'wp-rpg'),
+                        /* translators: 1: building name, 2: city name. */
+                        esc_html__('%1$s constructed in %2$s', 'wp-rpg'),
                         '<b>' . $buildingConfigName . '</b>',
                         '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $buildingCityId) . '">'
                             . Stephino_Rpg_Db::get()->modelCities()->getName($buildingCityId)
                         . '</span>'
                     )
                     : sprintf(
-                        esc_html__('%s upgraded to level %s in %s', 'wp-rpg'),
+                        /* translators: 1: building name, 2: level, 3: city name. */
+                        esc_html__('%1$s upgraded to level %2$s in %3$s', 'wp-rpg'),
                         '<b>' . $buildingConfigName . '</b>',
                         abs((int) $buildingLevel),
                         '<span data-click="dialog" data-click-args="dialogCityInfo,' . abs((int) $buildingCityId) . '">'

@@ -79,6 +79,7 @@
                     <div class="col-6 col-lg-4 mb-2">
                         <h5 class="heading"><span><?php 
                             echo sprintf(
+                                /* translators: %s: configured name for ships. */
                                 esc_html__('%s: total capacity', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getConfigShipsName()
                             );
@@ -88,6 +89,7 @@
                     <div class="col-6 col-lg-4 mb-2">
                         <h5 class="heading"><span><?php 
                             echo sprintf(
+                                /* translators: %s: configured name for units. */
                                 esc_html__('%s: total mass', 'wp-rpg'),
                                 Stephino_Rpg_Config::get()->core()->getConfigUnitsName()
                             );
@@ -106,6 +108,7 @@
                 <div class="col-6 col-lg-4 mb-2">
                     <h5 class="heading"><span><?php 
                         echo sprintf(
+                            /* translators: %s: configured name for attack. */
                             esc_html__('Total %s points', 'wp-rpg'),
                             strtolower(Stephino_Rpg_Config::get()->core()->getMilitaryAttackName(true))
                         );
@@ -115,6 +118,7 @@
                 <div class="col-6 col-lg-4 mb-2">
                     <h5 class="heading"><span><?php 
                         echo sprintf(
+                            /* translators: %s: configured name for defense. */
                             esc_html__('Total %s points', 'wp-rpg'),
                             strtolower(Stephino_Rpg_Config::get()->core()->getMilitaryDefenseName(true))
                         );

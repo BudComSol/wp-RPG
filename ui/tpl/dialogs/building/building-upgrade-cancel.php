@@ -28,6 +28,7 @@
                     <div class="col-12 text-center p-2">
                         <?php 
                             echo sprintf(
+                                /* translators: %s: refund percentage. */
                                 esc_html__('Cancel the upgrade and receive a %s refund', 'wp-rpg'),
                                 '<b>' . $buildingConfig->getRefundPercent() . '</b>%'
                             );

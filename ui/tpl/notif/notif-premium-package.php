@@ -30,6 +30,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
     <div class="col-12">
         <?php 
             echo sprintf(
+                /* translators: %s: purchased premium package name. */
                 esc_html__('Thank you for purchasing %s', 'wp-rpg'),
                 '<span data-click="dialog" data-click-args="dialogPremiumPackageList">'
                     . esc_html($premiumPackageName)
@@ -39,6 +40,7 @@ if (Stephino_Rpg_Db_Model_Messages::isValidNotifData($notifData, 1)):
         <br/>
         <?php 
             echo sprintf(
+                /* translators: %s: quantity and configured name of the acquired gem resource. */
                 esc_html__('You have acquired %s', 'wp-rpg'),
                 '<div class="res res-' . Stephino_Rpg_Renderer_Ajax::RESULT_RES_GEM . '">'
                     . '<div class="icon"></div>'
