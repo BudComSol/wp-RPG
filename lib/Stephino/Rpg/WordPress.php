@@ -178,7 +178,7 @@ class Stephino_Rpg_WordPress {
             // Game
             add_menu_page(
                 Stephino_Rpg::PLUGIN_NAME, 
-                Stephino_Rpg::PLUGIN_NAME, 
+                'wp-RPG',
                 'read', // Subscriber
                 Stephino_Rpg::PLUGIN_SLUG, 
                 array(Stephino_Rpg_Renderer::class, Stephino_Rpg_Renderer::INTERFACE_HTML),
