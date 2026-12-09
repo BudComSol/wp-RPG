@@ -110,6 +110,7 @@ All themes are licensed under Creative Commons Attribution Share-Alike 4.0
 3. Go to 'after activation' below
 
 When using a GitHub source download, rename the extracted folder (for example, `wp-rpg-master`) to `wp-rpg` before uploading it. Plugin Check uses the installed folder name as the expected text domain; this plugin and its bundled translations use `wp-rpg`.
+Alternatively, download the `wp-rpg.zip` asset from a GitHub release and upload it through Plugins > Add New > Upload Plugin. This ZIP already contains the correctly named folder.
 
 = Upgrading from the old plugin folder =
 
